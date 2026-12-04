@@ -1,0 +1,49 @@
+# Copy new company log entries from the Director's office into this repo.
+#
+# The office serves its log at /entries; cmd/mirror fetches what this repo is missing and writes
+# nothing unless the whole log, existing files plus new entries, passes the hash chain and
+# signature check. This job holds no special trust: it can delay entries but cannot change one
+# without detection, and anyone can run the same mirror elsewhere.
+#
+# Actions and the mirror tool are pinned; update them deliberately, never automatically.
+name: mirror
+on:
+  schedule:
+    - cron: "*/10 * * * *"
+  workflow_dispatch:
+concurrency: mirror
+permissions:
+  contents: write
+env:
+  OFFICE_URL: https://3e3b98d2063fe0568e0ad99763e49527023dac72-8080.dstack-base-prod5.phala.network
+  # director-office commit that cmd/mirror is built from
+  MIRROR_VERSION: d2a13310a900923434e2821d39b4f8540f3a0469
+jobs:
+  mirror:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+      - uses: actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff # v5.6.0
+        with:
+          go-version: "1.25.14"
+          cache: false
+      - run: go install "github.com/Coeternal-LLC/director-office/cmd/mirror@$MIRROR_VERSION"
+      - name: Mirror
+        run: |
+          set +e
+          "$(go env GOPATH)/bin/mirror" -source "$OFFICE_URL" -repo . | tee mirror.out
+          code=${PIPESTATUS[0]}
+          set -e
+          case $code in
+            0) ;;
+            3) echo "::notice::office unreachable; nothing mirrored"; exit 0 ;;
+            *) echo "::error::mirror refused or failed (exit $code); see the log above"; exit 1 ;;
+          esac
+      - name: Commit
+        run: |
+          git add entries 2>/dev/null || exit 0
+          git diff --cached --quiet && exit 0
+          git config user.name "coeternal-mirror[bot]"
+          git config user.email "noreply@github.com"
+          git commit -q -m "$(cat mirror.out)"
+          git push
