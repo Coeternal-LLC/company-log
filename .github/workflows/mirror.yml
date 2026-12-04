@@ -27,11 +27,17 @@ jobs:
         with:
           go-version: "1.25.14"
           cache: false
-      - run: go install "github.com/Coeternal-LLC/director-office/cmd/mirror@$MIRROR_VERSION"
+      # Build from the pinned commit's source; go.sum pins every dependency.
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          repository: Coeternal-LLC/director-office
+          ref: ${{ env.MIRROR_VERSION }}
+          path: .mirror-src
+      - run: cd .mirror-src && go build -trimpath -o "$RUNNER_TEMP/mirror" ./cmd/mirror && cd .. && rm -rf .mirror-src
       - name: Mirror
         run: |
           set +e
-          "$(go env GOPATH)/bin/mirror" -source "$OFFICE_URL" -repo . | tee mirror.out
+          "$RUNNER_TEMP/mirror" -source "$OFFICE_URL" -repo . | tee mirror.out
           code=${PIPESTATUS[0]}
           set -e
           case $code in
