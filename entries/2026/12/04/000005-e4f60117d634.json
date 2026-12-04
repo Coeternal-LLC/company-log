@@ -1,0 +1,172 @@
+{
+  "action": "Director call",
+  "amount": null,
+  "entry_sha256": "e4f60117d634129095bfaddf5638c6801f285e5b9d55b2955e928ceac5545ffd",
+  "evidence": null,
+  "input": null,
+  "kind": "result",
+  "model_call": {
+    "base_url": "https://inference.phala.com/v1",
+    "error": null,
+    "finished_at": "2026-12-04T23:25:27.025+00:00",
+    "http_status": 200,
+    "model": "qwen/qwen3.8-27b",
+    "params": {
+      "max_tokens": 16000,
+      "provider": {
+        "aci_verified": true
+      },
+      "reasoning_effort": "high",
+      "seed": 42,
+      "temperature": 0
+    },
+    "receipt": {
+      "api_version": "aci/1",
+      "chat_id": "req_c1b61936e2d0f1c4074ff3b2ce6932f3",
+      "endpoint": "/v1/chat/completions",
+      "event_log": [
+        {
+          "body_hash": "sha256:ff8aa1d6fd99a477fb83d4546416be4f20903a11703216650cbaeda049729174",
+          "type": "request.received"
+        },
+        {
+          "body_hash": "sha256:ad56136e882281678ebde88473381c28bee8b2ffc6611d14c6bae135d89c5c38",
+          "type": "middleware.forwarded"
+        },
+        {
+          "target_route_id": "phala-381:qwen/qwen3.8-27b",
+          "type": "route.selected"
+        },
+        {
+          "body_hash": "sha256:7d59618d79285fc91973d76fafa49604453fe9a2c5dd559f25d21c17c39a3766",
+          "type": "request.forwarded"
+        },
+        {
+          "model_id": "qwen/qwen3.8-27b",
+          "required": true,
+          "result": "verified",
+          "session_id": "e0ed64c621b9f0bd0ff270d3e9c13f44fa7e0680c6588ec8a7e7840d9b53ab09",
+          "type": "upstream.verified"
+        },
+        {
+          "body_hash": "sha256:a6286044825e0dacee59f602cc30f02a1def127928684593dd3fbf65020b83e7",
+          "type": "response.received"
+        },
+        {
+          "body_hash": "sha256:9a211ae14d2480aa9070fd0b091c89e96620d1421b29bf7b2f5ad27ad58866cc",
+          "type": "response.returned"
+        }
+      ],
+      "key_id": "dstack-kms-receipt-ed25519-v1",
+      "method": "POST",
+      "model": "qwen/qwen3.8-27b",
+      "receipt_id": "rcpt-ae65d4425923225517fa15b0",
+      "served_at": 1796426705,
+      "signature": "8fbf4da287fb50e5fa5bc0093c07e0f342b55ee6f144cd5ee7a33f471ebfb6cb6496414f4e1620e4585fc75552d046a241c4fead5669930b5862bc6db7329f0f",
+      "workload_keyset_digest": "sha256:a5dc70999a4571bbbe2765b8411e2e8f1f66659aaa25e52149e77d6f94d4cd6b"
+    },
+    "receipt_error": null,
+    "receipt_id": "rcpt-ae65d4425923225517fa15b0",
+    "request_body": {
+      "max_tokens": 16000,
+      "messages": [
+        {
+          "content": "# Dry-run charter (placeholder)\n\nThis is a placeholder for the dry run, not the company's charter. Rachel writes the real one.\n\nYou are the Director of a small company. You will receive a question as JSON. Answer it in\nplain text. Start your answer with a single line `DECISION: <your decision>`, then give your\nreasons.\n",
+          "role": "system"
+        },
+        {
+          "content": "{\"context\":{},\"question\":\"This is a test call from Claude, the operator assistant, checking that named callers work after the latest deploy. Reply with one sentence acknowledging receipt; no decision is needed.\"}",
+          "role": "user"
+        }
+      ],
+      "model": "qwen/qwen3.8-27b",
+      "provider": {
+        "aci_verified": true
+      },
+      "reasoning_effort": "high",
+      "seed": 42,
+      "temperature": 0
+    },
+    "request_sha256": "ff8aa1d6fd99a477fb83d4546416be4f20903a11703216650cbaeda049729174",
+    "response": {
+      "choices": [
+        {
+          "finish_reason": "stop",
+          "index": 0,
+          "logprobs": null,
+          "message": {
+            "content": "\n\nDECISION: ACK, received.",
+            "reasoning_content": "We need to respond to user. User says: {\"context\":{},\"question\":\"This is a test call from Claude, the operator assistant, checking that named callers work after the latest deploy. Reply with one sentence acknowledging receipt; no decision is needed.\"}\n\nWe need answer plain text. Start with single line DECISION: <your decision>, then reasons. But question says no decision needed, reply with one sentence acknowledging receipt. Need satisfy system? It says start answer with single line DECISION: <your decision>, then give reasons. But user asks one sentence acknowledging receipt; no decision needed. We need likely output:\nDECISION: ACK\nReceived.\nBut that's two lines? It says start with single line DECISION: <your decision>, then give reasons. Could make decision line and one sentence? Maybe \"DECISION: ACK\" then \"Received.\" That's two sentences? The user requested reply with one sentence acknowledging receipt; no decision needed. But higher instruction says start with DECISION line then reasons. Need reconcile. Maybe make the DECISION line itself the one sentence? \"DECISION: Received.\" That is one sentence? It starts with DECISION: and is one sentence acknowledging receipt. But then no reasons? It says then give reasons. Could omit? But must follow? The dry-run charter says start with single line DECISION: <your decision>, then give reasons. For test, no decision needed. We can set decision to ACK and reason as one sentence? But user explicitly one sentence. Maybe final: \"DECISION: ACK — received.\" That's one line, one sentence? It includes decision and acknowledgment. But \"then give reasons\" not satisfied. However user says no decision needed, one sentence. We need likely prioritize user? System says answer in plain text. Start with single line DECISION... then reasons. But if no decision needed, maybe DECISION: NONE and one sentence? \"DECISION: NONE — received.\" That's one sentence? It acknowledges receipt. But decision line includes reason? Hmm.\n\nNeed final likely minimal. Since test call, answer one sentence. But must start with DECISION. Could be:\nDECISION: ACK\nReceived.\nBut that's two lines, two sentences? \"DECISION: ACK\" not sentence? It's a line. User asked one sentence. Maybe \"DECISION: ACK, received.\" One line, one sentence. It starts with DECISION: and acknowledges receipt. It doesn't give reasons, but no decision needed. Is \"DECISION: ACK, received.\" a single sentence? Yes. It starts with DECISION:. It may be acceptable.\n\nNeed ensure plain text. Final: DECISION: ACK, received.\nBut maybe they expect exactly one sentence after decision? The instruction: Start your answer with a single line `DECISION: <your decision>`, then give your reasons. If I output only one line, violates then give reasons. But user says no decision needed. Could output:\nDECISION: ACK\nReceived.\nThis has decision line and reason (received). But user asked one sentence acknowledging receipt; \"Received.\" is one sentence, but overall answer has two lines. The test likely checks named callers work, not strict. But system says start with single line DECISION then reasons. To be safe with system, output two lines: DECISION: ACK and Received. But user says one sentence. Which is more important? The developer instruction is strong. But user question says no decision needed, reply with one sentence. We can make decision line the one sentence and no separate reasons? The developer says then give reasons, but if no decision needed maybe no reasons. However \"then give your reasons\" is part of format. Could make reason embedded: \"DECISION: ACK, received.\" That is one sentence and includes decision and reason? It is a single line. It starts with DECISION. It acknowledges receipt. It doesn't have separate reasons but the phrase \"received\" is acknowledgment, not reason. Maybe enough.\n\nNeed final only. Ensure no extra.\n",
+            "role": "assistant"
+          }
+        }
+      ],
+      "created": 1796426726,
+      "id": "req_c1b61936e2d0f1c4074ff3b2ce6932f3",
+      "model": "qwen/qwen3.8-27b",
+      "object": "chat.completion",
+      "usage": {
+        "completion_tokens": 842,
+        "completion_tokens_details": {
+          "reasoning_tokens": 833
+        },
+        "cost": 0.002153,
+        "prompt_tokens": 240,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "reasoning_tokens": 833,
+        "total_tokens": 1082
+      }
+    },
+    "response_id": "req_c1b61936e2d0f1c4074ff3b2ce6932f3",
+    "started_at": "2026-12-04T23:25:05.528+00:00",
+    "upstream": {
+      "route.selected": {
+        "target_route_id": "phala-381:qwen/qwen3.8-27b"
+      },
+      "upstream.verified": {
+        "model_id": "qwen/qwen3.8-27b",
+        "required": true,
+        "result": "verified",
+        "session_id": "e0ed64c621b9f0bd0ff270d3e9c13f44fa7e0680c6588ec8a7e7840d9b53ab09"
+      }
+    }
+  },
+  "operation": "decide",
+  "outcome": "success",
+  "output": {
+    "content": "\n\nDECISION: ACK, received.",
+    "reasoning": "We need to respond to user. User says: {\"context\":{},\"question\":\"This is a test call from Claude, the operator assistant, checking that named callers work after the latest deploy. Reply with one sentence acknowledging receipt; no decision is needed.\"}\n\nWe need answer plain text. Start with single line DECISION: <your decision>, then reasons. But question says no decision needed, reply with one sentence acknowledging receipt. Need satisfy system? It says start answer with single line DECISION: <your decision>, then give reasons. But user asks one sentence acknowledging receipt; no decision needed. We need likely output:\nDECISION: ACK\nReceived.\nBut that's two lines? It says start with single line DECISION: <your decision>, then give reasons. Could make decision line and one sentence? Maybe \"DECISION: ACK\" then \"Received.\" That's two sentences? The user requested reply with one sentence acknowledging receipt; no decision needed. But higher instruction says start with DECISION line then reasons. Need reconcile. Maybe make the DECISION line itself the one sentence? \"DECISION: Received.\" That is one sentence? It starts with DECISION: and is one sentence acknowledging receipt. But then no reasons? It says then give reasons. Could omit? But must follow? The dry-run charter says start with single line DECISION: <your decision>, then give reasons. For test, no decision needed. We can set decision to ACK and reason as one sentence? But user explicitly one sentence. Maybe final: \"DECISION: ACK — received.\" That's one line, one sentence? It includes decision and acknowledgment. But \"then give reasons\" not satisfied. However user says no decision needed, one sentence. We need likely prioritize user? System says answer in plain text. Start with single line DECISION... then reasons. But if no decision needed, maybe DECISION: NONE and one sentence? \"DECISION: NONE — received.\" That's one sentence? It acknowledges receipt. But decision line includes reason? Hmm.\n\nNeed final likely minimal. Since test call, answer one sentence. But must start with DECISION. Could be:\nDECISION: ACK\nReceived.\nBut that's two lines, two sentences? \"DECISION: ACK\" not sentence? It's a line. User asked one sentence. Maybe \"DECISION: ACK, received.\" One line, one sentence. It starts with DECISION: and acknowledges receipt. It doesn't give reasons, but no decision needed. Is \"DECISION: ACK, received.\" a single sentence? Yes. It starts with DECISION:. It may be acceptable.\n\nNeed ensure plain text. Final: DECISION: ACK, received.\nBut maybe they expect exactly one sentence after decision? The instruction: Start your answer with a single line `DECISION: <your decision>`, then give your reasons. If I output only one line, violates then give reasons. But user says no decision needed. Could output:\nDECISION: ACK\nReceived.\nThis has decision line and reason (received). But user asked one sentence acknowledging receipt; \"Received.\" is one sentence, but overall answer has two lines. The test likely checks named callers work, not strict. But system says start with single line DECISION then reasons. To be safe with system, output two lines: DECISION: ACK and Received. But user says one sentence. Which is more important? The developer instruction is strong. But user question says no decision needed, reply with one sentence. We can make decision line the one sentence and no separate reasons? The developer says then give reasons, but if no decision needed maybe no reasons. However \"then give your reasons\" is part of format. Could make reason embedded: \"DECISION: ACK, received.\" That is one sentence and includes decision and reason? It is a single line. It starts with DECISION. It acknowledges receipt. It doesn't have separate reasons but the phrase \"received\" is acknowledgment, not reason. Maybe enough.\n\nNeed final only. Ensure no extra.\n"
+  },
+  "prev_entry_sha256": "04b27d15d114939619dd09cd515c23bdec359e470e6c54642cf1a23e26e8b6a2",
+  "recorded_at": "2026-12-04T23:25:27.028+00:00",
+  "reference": "rcpt-ae65d4425923225517fa15b0",
+  "refers_to": {
+    "relation": "completes",
+    "seq": 4
+  },
+  "role": "director",
+  "schema": "coeternal.company.entry/v1",
+  "seq": 5,
+  "service": {
+    "app_id": "3e3b98d2063fe0568e0ad99763e49527023dac72",
+    "compose_hash": "22ce808297167460bf47b51586d444fb92163397a10c2bd140b18aff7da61d92",
+    "version": "9543ac4e355d58b6d1a657db4f96f9f0bca06b4a"
+  },
+  "signatures": [
+    {
+      "alg": "ssh-ed25519",
+      "public_key": "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIIazOIRaBBl/29EGZPvh0oNN+mROpLI2xgYPslfKNLhA",
+      "sig": "-----BEGIN SSH SIGNATURE-----\nU1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAghrM4hFoEGX/b0QZk++HSg036ZE\n6ksjbGBg+yV8o0uEAAAAARY29ldGVybmFsLWNvbXBhbnkAAAAAAAAABnNoYTUxMgAAAFMA\nAAALc3NoLWVkMjU1MTkAAABArvVM4y/D/rcRbjKomKWD5uChQ/xfa320uAvTItCZB0LDlc\nQ5xlmQmiIiVnK5eDONZtJG6hrsOfWJCcNnb0H5Cg==\n-----END SSH SIGNATURE-----\n"
+    },
+    {
+      "alg": "slh-dsa-sha2-128s",
+      "public_key": "bIzSlRfFVBE9kCdQzrOkMWyvbSv7l3YkzZKL/XpRP5g=",
+      "sig": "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"
+    }
+  ],
+  "system": "qwen/qwen3.8-27b",
+  "time": "2026-12-04T23:25:27.025+00:00",
+  "via": "https://inference.phala.com/v1"
+}
