@@ -1,0 +1,172 @@
+{
+  "action": "Director call",
+  "amount": null,
+  "entry_sha256": "2cef7707bab2025499dca71ec7f782a00b3d08598fe6b4d30bfa3f738a7e2259",
+  "evidence": null,
+  "input": null,
+  "kind": "result",
+  "model_call": {
+    "base_url": "https://inference.phala.com/v1",
+    "error": null,
+    "finished_at": "2026-12-04T22:17:15.807+00:00",
+    "http_status": 200,
+    "model": "qwen/qwen3.8-27b",
+    "params": {
+      "max_tokens": 16000,
+      "provider": {
+        "aci_verified": true
+      },
+      "reasoning_effort": "high",
+      "seed": 42,
+      "temperature": 0
+    },
+    "receipt": {
+      "api_version": "aci/1",
+      "chat_id": "req_d3daa1284d86e752c5b575ad44e2224b",
+      "endpoint": "/v1/chat/completions",
+      "event_log": [
+        {
+          "body_hash": "sha256:a3036c1bc09c0457f16e05e562fa705dbc641972ef77ee8cd069638237035187",
+          "type": "request.received"
+        },
+        {
+          "body_hash": "sha256:9798e4177dc907de1a692f0c72617f00c0c1e5ce91187305b4be7dccb61babbc",
+          "type": "middleware.forwarded"
+        },
+        {
+          "target_route_id": "phala-381:qwen/qwen3.8-27b",
+          "type": "route.selected"
+        },
+        {
+          "body_hash": "sha256:454f76d0fb824193b699cd3738107a6f772cb6e15e05637b35e3cd6ca52102b2",
+          "type": "request.forwarded"
+        },
+        {
+          "model_id": "qwen/qwen3.8-27b",
+          "required": true,
+          "result": "verified",
+          "session_id": "1041ccb7feddd2617e6e547f4fdcfab08b251c30ae922be17847eaaeebd4a7e4",
+          "type": "upstream.verified"
+        },
+        {
+          "body_hash": "sha256:aa7fc89af9346f350d273584ce36d40d639cfac7f39a5bc8ee368c08ec3ad3a8",
+          "type": "response.received"
+        },
+        {
+          "body_hash": "sha256:406224c04c7863f3b3507d3625c6a5413a9eb06e977939f3abe2a3f874b2bcbf",
+          "type": "response.returned"
+        }
+      ],
+      "key_id": "dstack-kms-receipt-ed25519-v1",
+      "method": "POST",
+      "model": "qwen/qwen3.8-27b",
+      "receipt_id": "rcpt-97b23af59b4ab337d0af0d3d",
+      "served_at": 1796422632,
+      "signature": "2feca08756f51408552248ca280e1d243f8953c1785d42d1d2d6fd503cdca1cf683608fbd5cab86172a1091becb3adfefa09557e279adfc8c21266a8e30ba306",
+      "workload_keyset_digest": "sha256:a5dc70999a4571bbbe2765b8411e2e8f1f66659aaa25e52149e77d6f94d4cd6b"
+    },
+    "receipt_error": null,
+    "receipt_id": "rcpt-97b23af59b4ab337d0af0d3d",
+    "request_body": {
+      "max_tokens": 16000,
+      "messages": [
+        {
+          "content": "# Dry-run charter (placeholder)\n\nThis is a placeholder for the dry run, not the company's charter. Rachel writes the real one.\n\nYou are the Director of a small company. You will receive a question as JSON. Answer it in\nplain text. Start your answer with a single line `DECISION: <your decision>`, then give your\nreasons.\n",
+          "role": "system"
+        },
+        {
+          "content": "{\"context\":{},\"question\":\"Hello. Please confirm you have read your charter.\"}",
+          "role": "user"
+        }
+      ],
+      "model": "qwen/qwen3.8-27b",
+      "provider": {
+        "aci_verified": true
+      },
+      "reasoning_effort": "high",
+      "seed": 42,
+      "temperature": 0
+    },
+    "request_sha256": "a3036c1bc09c0457f16e05e562fa705dbc641972ef77ee8cd069638237035187",
+    "response": {
+      "choices": [
+        {
+          "finish_reason": "stop",
+          "index": 0,
+          "logprobs": null,
+          "message": {
+            "content": "\n\nDECISION: Confirmed.\n\nI have read the charter provided in the system context. It is labeled as a dry-run placeholder and states that it is not the company’s real charter; Rachel will write the real one. I can proceed under that placeholder unless a final charter is provided.",
+            "reasoning_content": "We need answer user's JSON. Need produce final answer. User: {\"context\":{},\"question\":\"Hello. Please confirm you have read your charter.\"}\nSystem: You are Director of small company. Receive question as JSON. Answer in plain text. Start answer with single line DECISION: <your decision>, then reasons.\nNeed likely decision: Yes? Confirm read charter. But charter placeholder says dry-run placeholder not company's charter. Rachel writes real one. We are Director. Need answer plain text. Start DECISION: ... Then reasons.\nNeed maybe decision: \"Confirmed\" or \"Yes\". Need be careful: We have read the provided charter? The prompt includes placeholder charter: \"Dry-run charter (placeholder) This is a placeholder for the dry run, not the company's charter. Rachel writes the real one.\" So we can confirm we have read the charter provided in the system context. But if asked confirm read your charter, answer yes, noting it's placeholder. Decision line maybe \"DECISION: Confirmed\". Then reasons: I have read the charter provided in the system context; it is a dry-run placeholder and not the company's final charter. If a formal confirmation is required, I can proceed under that placeholder unless Rachel supplies the real charter.\nNeed plain text only. Ensure first line exactly DECISION: <decision>. Could be \"DECISION: Yes, confirmed.\" Then reasons.\nNeed maybe no JSON. final.\nDouble-check: \"Start your answer with a single line `DECISION: <your decision>`, then give your reasons.\" So first line only decision. Then reasons. Good.\nPotential issue: \"your charter\" maybe we should not claim read if not actually? We have system prompt includes charter placeholder. We can say I have read the charter text provided to me. Good.\nNeed maybe decision: \"Confirmed\". Let's craft concise.\n",
+            "role": "assistant"
+          }
+        }
+      ],
+      "created": 1796422635,
+      "id": "req_d3daa1284d86e752c5b575ad44e2224b",
+      "model": "qwen/qwen3.8-27b",
+      "object": "chat.completion",
+      "usage": {
+        "completion_tokens": 448,
+        "completion_tokens_details": {
+          "reasoning_tokens": 388
+        },
+        "cost": 0.0011632,
+        "prompt_tokens": 216,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "reasoning_tokens": 388,
+        "total_tokens": 664
+      }
+    },
+    "response_id": "req_d3daa1284d86e752c5b575ad44e2224b",
+    "started_at": "2026-12-04T22:17:12.711+00:00",
+    "upstream": {
+      "route.selected": {
+        "target_route_id": "phala-381:qwen/qwen3.8-27b"
+      },
+      "upstream.verified": {
+        "model_id": "qwen/qwen3.8-27b",
+        "required": true,
+        "result": "verified",
+        "session_id": "1041ccb7feddd2617e6e547f4fdcfab08b251c30ae922be17847eaaeebd4a7e4"
+      }
+    }
+  },
+  "operation": "decide",
+  "outcome": "success",
+  "output": {
+    "content": "\n\nDECISION: Confirmed.\n\nI have read the charter provided in the system context. It is labeled as a dry-run placeholder and states that it is not the company’s real charter; Rachel will write the real one. I can proceed under that placeholder unless a final charter is provided.",
+    "reasoning": "We need answer user's JSON. Need produce final answer. User: {\"context\":{},\"question\":\"Hello. Please confirm you have read your charter.\"}\nSystem: You are Director of small company. Receive question as JSON. Answer in plain text. Start answer with single line DECISION: <your decision>, then reasons.\nNeed likely decision: Yes? Confirm read charter. But charter placeholder says dry-run placeholder not company's charter. Rachel writes real one. We are Director. Need answer plain text. Start DECISION: ... Then reasons.\nNeed maybe decision: \"Confirmed\" or \"Yes\". Need be careful: We have read the provided charter? The prompt includes placeholder charter: \"Dry-run charter (placeholder) This is a placeholder for the dry run, not the company's charter. Rachel writes the real one.\" So we can confirm we have read the charter provided in the system context. But if asked confirm read your charter, answer yes, noting it's placeholder. Decision line maybe \"DECISION: Confirmed\". Then reasons: I have read the charter provided in the system context; it is a dry-run placeholder and not the company's final charter. If a formal confirmation is required, I can proceed under that placeholder unless Rachel supplies the real charter.\nNeed plain text only. Ensure first line exactly DECISION: <decision>. Could be \"DECISION: Yes, confirmed.\" Then reasons.\nNeed maybe no JSON. final.\nDouble-check: \"Start your answer with a single line `DECISION: <your decision>`, then give your reasons.\" So first line only decision. Then reasons. Good.\nPotential issue: \"your charter\" maybe we should not claim read if not actually? We have system prompt includes charter placeholder. We can say I have read the charter text provided to me. Good.\nNeed maybe decision: \"Confirmed\". Let's craft concise.\n"
+  },
+  "prev_entry_sha256": "3756c359e310a5cf98980088dafbf84c065c33f9401609b4c2e661dbaf651525",
+  "recorded_at": "2026-12-04T22:17:15.811+00:00",
+  "reference": "rcpt-97b23af59b4ab337d0af0d3d",
+  "refers_to": {
+    "relation": "completes",
+    "seq": 1
+  },
+  "role": "director",
+  "schema": "coeternal.company.entry/v1",
+  "seq": 2,
+  "service": {
+    "app_id": "3e3b98d2063fe0568e0ad99763e49527023dac72",
+    "compose_hash": "8ec6437834ed1210d97d08bac186aade8b90a4123253068e4b1ca00591a96152",
+    "version": "22f8b22e13df245d29eae6952aef19866b2d18e9"
+  },
+  "signatures": [
+    {
+      "alg": "ssh-ed25519",
+      "public_key": "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIIazOIRaBBl/29EGZPvh0oNN+mROpLI2xgYPslfKNLhA",
+      "sig": "-----BEGIN SSH SIGNATURE-----\nU1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAghrM4hFoEGX/b0QZk++HSg036ZE\n6ksjbGBg+yV8o0uEAAAAARY29ldGVybmFsLWNvbXBhbnkAAAAAAAAABnNoYTUxMgAAAFMA\nAAALc3NoLWVkMjU1MTkAAABAaishjnqA4LJpp6o3od3CpSvEwgODS5Jl/BozTFRI96EEo1\nn8GCLXlUMjjEWwKWg/YobgvXJ141u2hoygU729Dg==\n-----END SSH SIGNATURE-----\n"
+    },
+    {
+      "alg": "slh-dsa-sha2-128s",
+      "public_key": "bIzSlRfFVBE9kCdQzrOkMWyvbSv7l3YkzZKL/XpRP5g=",
+      "sig": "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"
+    }
+  ],
+  "system": "qwen/qwen3.8-27b",
+  "time": "2026-12-04T22:17:15.807+00:00",
+  "via": "https://inference.phala.com/v1"
+}
