@@ -1,0 +1,23 @@
+{
+  "chain": "base",
+  "rpcs": [
+    "https://base-rpc.publicnode.com",
+    "https://mainnet.base.org"
+  ],
+  "confirmations": 10,
+  "chunk_blocks": 2000,
+  "start_block": 65251900,
+  "usdc": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+  "accounts": {
+    "0x3c001df9765d2b8e7a99053d11141b4207101c32": "owner wallet",
+    "0x4c79fcd2a4fbdbcd72458a1cfab9b9a3bd907dc2": "deploy key (dry run; ships director code)",
+    "0x72e5172b1715af8c4760606428d68052a37f5cb6": "anchor account (derived in the TEE; posts log-head anchors)"
+  },
+  "contracts": {
+    "0x3e3b98d2063fe0568e0ad99763e49527023dac72": "DstackApp (Director app identity)",
+    "0x2f83172a49584c017f2b256f0fb2dca14126ba9c": "DstackKms (Phala's key service on Base; releases the office's keys)"
+  },
+  "run_budget_s": 480,
+  "anchor_alert_hours": 13,
+  "backfill_chunk_blocks": 50000
+}

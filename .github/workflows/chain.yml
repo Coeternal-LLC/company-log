@@ -1,0 +1,107 @@
+# Watch Base for the company's onchain events and record them in chain/events.jsonl.
+#
+# chain/watch/base.py (moved from Coeternal-LLC/ledger, history included) appends each event to a
+# hash chain. Whenever the chain grows, this job records its new head as an observation signed by
+# GitHub's OIDC token (observations/chain), so GitHub vouches for when each event was first seen
+# here. Events that change who or what can run as the company open an `alert` issue.
+#
+# Started every 10 minutes by the outside scheduler (coeternal-cron); GitHub's own schedule is a
+# backup. Shares a concurrency group with the mirror, since both push to main.
+name: chain
+on:
+  schedule:
+    - cron: "5,35 * * * *"
+  workflow_dispatch:
+concurrency:
+  group: company-log-push
+  cancel-in-progress: false
+permissions:
+  contents: write
+  issues: write
+  id-token: write # GitHub's signed token over each chain observation
+env:
+  # director-office commit that cmd/observe is built from.
+  # Pinned to feature/observe-cli until it reaches main; re-pin then.
+  OBSERVE_VERSION: 383f8e6ef4e64c912e8fbf298b25caf33799c2f4
+jobs:
+  watch:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5.6.0
+        with:
+          python-version: "3.12"
+      - run: python chain/watch/verify.py
+      - name: Watch Base
+        env:
+          LEDGER_ALERTS: ${{ runner.temp }}/alerts.jsonl
+        run: |
+          wc -l < chain/events.jsonl > "$RUNNER_TEMP/before"
+          python chain/watch/base.py
+          python chain/watch/verify.py
+      - name: Describe what changed
+        id: what
+        run: |
+          python - "$RUNNER_TEMP/before" "$RUNNER_TEMP/what.json" <<'PY'
+          import json, os, sys
+          before = int(open(sys.argv[1]).read())
+          lines = [json.loads(l) for l in open("chain/events.jsonl") if l.strip()]
+          state = json.load(open("chain/state/base.json"))
+          first = not os.path.isdir("observations/chain")
+          if len(lines) == before and not first:
+              print("no new events"); open(os.environ["GITHUB_OUTPUT"], "a").write("record=false\n"); sys.exit(0)
+          what = {"chain": {"file": "chain/events.jsonl", "events": len(lines),
+                            "head_event_sha256": lines[-1]["event_sha256"] if lines else None,
+                            "new_event_sha256": [e["event_sha256"] for e in lines[before:]],
+                            "last_block": state.get("last_block")}}
+          if first:
+              what["chain"]["imported_from"] = "Coeternal-LLC/ledger@7c17456 (events.jsonl and state/base.json, 57 events)"
+          json.dump(what, open(sys.argv[2], "w"))
+          open(os.environ["GITHUB_OUTPUT"], "a").write("record=true\n")
+          PY
+      - uses: actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff # v5.6.0
+        if: steps.what.outputs.record == 'true'
+        with:
+          go-version: "1.25.14"
+          cache: false
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        if: steps.what.outputs.record == 'true'
+        with:
+          repository: Coeternal-LLC/director-office
+          ref: ${{ env.OBSERVE_VERSION }}
+          path: .observe-src
+      - name: Record the new head, signed by GitHub
+        if: steps.what.outputs.record == 'true'
+        run: |
+          (cd .observe-src && go build -trimpath -o "$RUNNER_TEMP/observe" ./cmd/observe) && rm -rf .observe-src
+          "$RUNNER_TEMP/observe" -repo . -observer chain -what "$RUNNER_TEMP/what.json"
+      - name: Commit
+        run: |
+          git add chain/events.jsonl chain/state
+          [ ! -e observations ] || git add observations
+          if git diff --cached --quiet; then echo "no change"; exit 0; fi
+          block=$(python -c "import json;print(json.load(open('chain/state/base.json'))['last_block'])")
+          git config user.name "coeternal-chain[bot]"
+          git config user.email "noreply@github.com"
+          git commit -q -m "chain: observed through block $block"
+          for i in 1 2 3; do git push && exit 0; git pull -q --rebase origin main; done
+          exit 1
+      - name: Open an issue for each governance event
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ALERTS: ${{ runner.temp }}/alerts.jsonl
+        run: |
+          [ -s "$ALERTS" ] || { echo "no alerts"; exit 0; }
+          gh label create alert --color B60205 --description "Change to who or what can run as the company" --force >/dev/null
+          while IFS= read -r ev; do
+            kind=$(jq -r .kind <<<"$ev"); subject=$(jq -r .subject <<<"$ev"); tx=$(jq -r '.tx // empty' <<<"$ev")
+            # the new value: the log data, or for indexed events (Upgraded, OwnershipTransferred) the last topic
+            detail=$(jq -r '[.data.data, (.data.topics // [] | last)] | map(select(. != null and . != "0x")) | .[0] // .data.note // ""' <<<"$ev" \
+              | sed 's/^0x0\{24\}/0x/' | cut -c1-18)
+            body=$(printf '%s on %s at %s (block %s).\n\nTransaction: %s\n\nIf nobody expected this, treat it as an incident: it may change what code can run as the company or who controls it. Expected changes still get an issue, so there is a public record of each one being checked; close it with a note saying what it was (for a compose hash, the director-office ship run that registered it).\n\n```json\n%s\n```\n' \
+              "$kind" "$subject" "$(jq -r .block_time <<<"$ev")" "$(jq -r .block <<<"$ev")" \
+              "${tx:+https://basescan.org/tx/$tx}" "$(jq . <<<"$ev")")
+            gh issue create --title "$kind: $subject ${detail}" --label alert --body "$body"
+          done < "$ALERTS"
