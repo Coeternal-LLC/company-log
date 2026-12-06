@@ -1,0 +1,36 @@
+{
+  "action": "deleted the downloaded GitHub App private key file; app client secret kept (GitHub requires one)",
+  "agent": null,
+  "amount": null,
+  "basis": "reported",
+  "entry_sha256": "85cd331c4ffacb8df3b62177ce783dc19bf133dd1de9b42aede94986c373876b",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 363,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "delete",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "88ccb1d7222bc79a8c665c4931dcd95a894a4a73a42119ff591819a45d9b7ed1",
+  "recorded_at": "2026-12-06T15:07:00-05:00",
+  "reference": null,
+  "refers_to": {
+    "relation": "follows",
+    "seq": 347,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 353,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "local computer",
+  "time": "2026-12-06T15:06:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": null,
+  "writer": "operator/rachel"
+}

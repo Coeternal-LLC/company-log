@@ -1,0 +1,32 @@
+{
+  "action": "rewrote log doc as timestamped actions",
+  "agent": "Claude Cowork (claude-opus-5-5)",
+  "amount": null,
+  "basis": "reported",
+  "entry_sha256": "63b822ae1ae93b0d6be47e8f3de9d8c8631f08c8158cd0b28dd14fa3c12e0c25",
+  "evidence": null,
+  "imported": {
+    "from": "operator-log",
+    "original_seq": 42,
+    "original_sha256": "842d68e53a578a3cdf2ee60f3e340aa933f56011a6f15fb98f5e31039821eb10"
+  },
+  "kind": "action",
+  "operation": "update",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "53647e1f9d783ca209d1fbbc29cab03c80daed7e34de31abb11d1c27a263d505",
+  "recorded_at": "2026-12-02T19:31:31-05:00",
+  "reference": null,
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 42,
+  "signatures": null,
+  "source": "shell clock",
+  "source_id": null,
+  "system": "shared drive Coeternal",
+  "time": "2026-12-02T16:16:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "Google Docs",
+  "writer": "operator/rachel"
+}

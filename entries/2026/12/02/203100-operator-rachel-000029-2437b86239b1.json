@@ -1,0 +1,32 @@
+{
+  "action": "shared TRIGGER_TOKEN with Claude; value not logged",
+  "agent": null,
+  "amount": null,
+  "basis": "reported",
+  "entry_sha256": "2437b86239b13742e7a55a70d140d14d09f4bbce3b6f1579b6566604ab30d080",
+  "evidence": null,
+  "imported": {
+    "from": "operator-log",
+    "original_seq": 29,
+    "original_sha256": "8b2beacf10a55593ed3830eec610bd2d4647062d280ff027b80dbaa2acdad93a"
+  },
+  "kind": "action",
+  "operation": "share",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "a87dde7e71387a77162fd3edca5cfe71760b6bb0b397407d6cfc2d9b2453be57",
+  "recorded_at": "2026-12-02T19:31:31-05:00",
+  "reference": null,
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 29,
+  "signatures": null,
+  "source": "conversation",
+  "source_id": null,
+  "system": "Director service",
+  "time": "2026-12-02T15:31:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "Claude chat",
+  "writer": "operator/rachel"
+}

@@ -1,0 +1,32 @@
+{
+  "action": "merged pull request #1, Go port; image built and pushed, deploy skipped (secrets not set)",
+  "agent": "Claude Cowork (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "74bbb1dfcff236cc86fcbc8be0575b6f0b0f2b9384358c98cba7cbae0be6345b",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 146,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "update",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "49eaf99fdf8c0f52cdb0359050874c81c00ac925d5995560ca626db53e9c872f",
+  "recorded_at": "2026-12-04T17:05:00-05:00",
+  "reference": "Coeternal-LLC/director-office@abc9079",
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 143,
+  "signatures": [],
+  "source": "GitHub Actions",
+  "source_id": "run 47414669610",
+  "system": "Coeternal-LLC/director-office",
+  "time": "2026-12-04T15:03:32-05:00",
+  "time_quality": "exact",
+  "type": "operator report",
+  "via": "GitHub API",
+  "writer": "operator/rachel"
+}

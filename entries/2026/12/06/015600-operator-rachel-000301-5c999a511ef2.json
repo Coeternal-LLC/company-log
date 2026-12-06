@@ -1,0 +1,32 @@
+{
+  "action": "pushed fix to feature/collectors: OpenRouter pending list empty, not null",
+  "agent": "Claude Code (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "5c999a511ef20c01d8096a743b0a9c63838a282f49d4109c46a525511f186ad8",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 311,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "update",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "5ff02e7da4a06e803a96abaca200dca3d5480674c2552daddb461d8e8e812ab4",
+  "recorded_at": "2026-12-05T21:24:00-05:00",
+  "reference": "Coeternal-LLC/director-office@63f58b4",
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 301,
+  "signatures": [],
+  "source": "GitHub",
+  "source_id": "feature/collectors",
+  "system": "Coeternal-LLC/director-office",
+  "time": "2026-12-05T20:56:00-05:00",
+  "time_quality": "estimated",
+  "type": "operator report",
+  "via": "git push",
+  "writer": "operator/rachel"
+}

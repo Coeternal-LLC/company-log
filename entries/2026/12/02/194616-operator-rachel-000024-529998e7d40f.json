@@ -1,0 +1,32 @@
+{
+  "action": "sent USDC from operator's personal wallet to owner wallet",
+  "agent": null,
+  "amount": "25 USDC",
+  "basis": "observed",
+  "entry_sha256": "529998e7d40f99eabf93dc2a8b5910f3cfa9727b00c421e40ba5b92e1b77ff67",
+  "evidence": null,
+  "imported": {
+    "from": "operator-log",
+    "original_seq": 24,
+    "original_sha256": "66aa8c883d913a0e2949589391d314faf5d01aabf86c3f0fd41d44b67a889e04"
+  },
+  "kind": "action",
+  "operation": "transfer",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "85e04f66e1612de318bc3ab9a667550dd80eb17207d37f1141678ac7e7ede46d",
+  "recorded_at": "2026-12-02T19:31:31-05:00",
+  "reference": "0xc0b45c46bb8c6f5b7fb5e8724cc3cdab2fc91b588375698d8ac73a6891d01225",
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 24,
+  "signatures": null,
+  "source": "Base",
+  "source_id": "0xc0b45c46bb8c6f5b7fb5e8724cc3cdab2fc91b588375698d8ac73a6891d01225",
+  "system": "Base",
+  "time": "2026-12-02T14:46:16-05:00",
+  "time_quality": "exact",
+  "type": "operator report",
+  "via": "wallet app",
+  "writer": "operator/rachel"
+}

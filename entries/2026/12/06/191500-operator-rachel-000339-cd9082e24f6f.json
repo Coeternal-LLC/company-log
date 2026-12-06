@@ -1,0 +1,32 @@
+{
+  "action": "staging manager read-only bank check: Increase sandbox returned zero accounts",
+  "agent": "Claude Code (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "cd9082e24f6f2f2f97c4bf3607a49cf535c659dbc0692bbc20439b1e1022461a",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 349,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "run",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "371defc42b08552c7b633ab97fe90c879005a92ff2d8250301caa48d599136cb",
+  "recorded_at": "2026-12-06T14:44:00-05:00",
+  "reference": "staging seq 138-141",
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 339,
+  "signatures": [],
+  "source": "GitHub Actions",
+  "source_id": "run 47690239944",
+  "system": "director-office-staging CVM",
+  "time": "2026-12-06T14:15:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "GitHub Actions manager workflow",
+  "writer": "operator/rachel"
+}

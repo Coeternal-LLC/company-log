@@ -1,0 +1,32 @@
+{
+  "action": "merged pull request #3, named callers",
+  "agent": "Claude Cowork (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "dea521a445933c24eeeb8d06de119929e84dda60cef1379fae4837493e6b1b94",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 185,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "update",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "5138c94c82b6210e02abc66688643086f8df4fa3c815bb9009c820dcf1b7761f",
+  "recorded_at": "2026-12-04T18:31:00-05:00",
+  "reference": "Coeternal-LLC/director-office#3",
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 178,
+  "signatures": [],
+  "source": "GitHub API",
+  "source_id": "merge 9543ac4",
+  "system": "Coeternal-LLC/director-office",
+  "time": "2026-12-04T17:56:50-05:00",
+  "time_quality": "exact",
+  "type": "operator report",
+  "via": "GitHub API",
+  "writer": "operator/rachel"
+}

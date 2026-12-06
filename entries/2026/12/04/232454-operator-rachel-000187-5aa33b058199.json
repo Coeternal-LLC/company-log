@@ -1,0 +1,36 @@
+{
+  "action": "pushed to branch staging to redeploy staging with its model key",
+  "agent": "Claude Cowork (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "5aa33b05819961047486f2fb2c917eb9f8196af9a30036370cb8cc2c6ece2b53",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 194,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "update",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "30eb7ba6de0b0f2269a16a7360f9c4ac83dd68bd89cdbd58d2e4cf6a149e6e04",
+  "recorded_at": "2026-12-04T18:31:00-05:00",
+  "reference": "Coeternal-LLC/director-office@1ecf6ed",
+  "refers_to": {
+    "relation": "follows",
+    "seq": 185,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 187,
+  "signatures": [],
+  "source": "GitHub Actions",
+  "source_id": "run 47446544659",
+  "system": "Coeternal-LLC/director-office",
+  "time": "2026-12-04T18:24:54-05:00",
+  "time_quality": "exact",
+  "type": "operator report",
+  "via": "git push",
+  "writer": "operator/rachel"
+}

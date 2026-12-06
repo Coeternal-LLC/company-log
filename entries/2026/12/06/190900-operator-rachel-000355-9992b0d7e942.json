@@ -1,0 +1,32 @@
+{
+  "action": "protected the main branch on director-office with a basic rule",
+  "agent": null,
+  "amount": null,
+  "basis": "reported",
+  "entry_sha256": "9992b0d7e94225a0e580677a522542282026ff238638529c8cc6130217677e7e",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 365,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "configure",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "235327b4aa14fe04b4fd346a34f89319583a95f1875957a2a3341ff24942c959",
+  "recorded_at": "2026-12-06T15:27:00-05:00",
+  "reference": null,
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 355,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "Coeternal-LLC/director-office",
+  "time": "2026-12-06T14:09:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "GitHub web",
+  "writer": "operator/rachel"
+}

@@ -1,0 +1,32 @@
+{
+  "action": "created owner wallet",
+  "agent": null,
+  "amount": null,
+  "basis": "reported",
+  "entry_sha256": "b1338ff832df355a6814250457be374823e32b4312463bfab2f59b823eb61813",
+  "evidence": null,
+  "imported": {
+    "from": "operator-log",
+    "original_seq": 21,
+    "original_sha256": "8ecf0c914626412803018985497ae90780c448b7b376ef03ef323be8811505db"
+  },
+  "kind": "action",
+  "operation": "create",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "f2e82cff5f92ef9d649e67a48145a54670ef85e0d2b152f8941caca5210ee0e4",
+  "recorded_at": "2026-12-02T19:31:31-05:00",
+  "reference": "0x3C001df9765d2B8e7a99053D11141b4207101c32",
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 21,
+  "signatures": null,
+  "source": "conversation",
+  "source_id": null,
+  "system": "owner wallet",
+  "time": "2026-12-02T14:41:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "wallet app",
+  "writer": "operator/rachel"
+}

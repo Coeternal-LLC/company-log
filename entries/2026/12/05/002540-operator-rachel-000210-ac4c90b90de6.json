@@ -1,0 +1,36 @@
+{
+  "action": "merged pull request #5, in-TEE anchoring; production deploy started",
+  "agent": "Claude Cowork (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "ac4c90b90de6e08deea4dd1bde6e42b6b51d93d8bdbebb62b9f0293eaa2ac1ba",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 217,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "update",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "e573fbcd37860089df809994179cb38d838c6e229ec2ac60faf818604d6ae313",
+  "recorded_at": "2026-12-04T20:12:00-05:00",
+  "reference": "Coeternal-LLC/director-office#5",
+  "refers_to": {
+    "relation": "follows",
+    "seq": 206,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 210,
+  "signatures": [],
+  "source": "GitHub API",
+  "source_id": "merge 1dcf092",
+  "system": "Coeternal-LLC/director-office",
+  "time": "2026-12-04T19:25:40-05:00",
+  "time_quality": "exact",
+  "type": "operator report",
+  "via": "GitHub API",
+  "writer": "operator/rachel"
+}

@@ -1,0 +1,36 @@
+{
+  "action": "pushed review fixes and cleanups to branch base (decision outcomes, board reviews, replace stops the manager, verifier scope, structure); pull request 6 updated",
+  "agent": "Claude (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "53f9b67771c2fa377469336c9e443332e99fedb249d9d4f4879f89b84eea9456",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 230,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "update",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "1145e506134280a487b04b37a6e9ec45cbc8dc3f24b18db2ac4fae85e298c23a",
+  "recorded_at": "2026-12-05T07:05:00-05:00",
+  "reference": "Coeternal-LLC/director-office@32ff56e",
+  "refers_to": {
+    "relation": "follows",
+    "seq": 222,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 223,
+  "signatures": [],
+  "source": "GitHub",
+  "source_id": "pull request 6",
+  "system": "Coeternal-LLC/director-office",
+  "time": "2026-12-05T06:55:00-05:00",
+  "time_quality": "estimated",
+  "type": "operator report",
+  "via": "git push",
+  "writer": "operator/rachel"
+}

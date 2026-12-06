@@ -1,0 +1,32 @@
+{
+  "action": "emailed Harvard Business Services about service of process delivery and the three pending registered agent orders",
+  "agent": null,
+  "amount": null,
+  "basis": "reported",
+  "entry_sha256": "3f97d918dfefb6499384e9eb0202ed8cd813011771718bcf33f5eb739c861dac",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 359,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "share",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "922b0f6118df3230ea8f8acda7a3b329a10852cb33c352d4e6cee3e4bcb5aeb0",
+  "recorded_at": "2026-12-06T14:44:00-05:00",
+  "reference": "account 530120",
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 349,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "Harvard Business Services",
+  "time": "2026-12-06T14:32:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "email",
+  "writer": "operator/rachel"
+}

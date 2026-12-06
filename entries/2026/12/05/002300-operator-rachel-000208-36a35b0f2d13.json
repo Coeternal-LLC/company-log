@@ -1,0 +1,36 @@
+{
+  "action": "claimed test ETH from Coinbase Developer Platform faucet to the staging anchor account",
+  "agent": "Claude Cowork (claude-opus-5-5)",
+  "amount": "0.0001 ETH (testnet)",
+  "basis": "observed",
+  "entry_sha256": "36a35b0f2d136023dabc504f259ace59cff2112dabaa780139e8999ace8468a7",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 215,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "transfer",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "5ebef73c78d318fd3763549379ec1d1362f491a27d93d1f52e015ac87051af58",
+  "recorded_at": "2026-12-04T20:12:00-05:00",
+  "reference": "0xC38945E22B1754bC3E96e4b3f1780faA4e3314bb",
+  "refers_to": {
+    "relation": "follows",
+    "seq": 207,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 208,
+  "signatures": [],
+  "source": "Base Sepolia RPC",
+  "source_id": null,
+  "system": "Base Sepolia",
+  "time": "2026-12-04T19:23:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "Coinbase Developer Platform faucet, Chrome",
+  "writer": "operator/rachel"
+}

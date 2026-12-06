@@ -1,0 +1,36 @@
+{
+  "action": "decided: all agent roles called through OpenRouter from inside the system; keys stay inside it",
+  "agent": null,
+  "amount": null,
+  "basis": "reported",
+  "entry_sha256": "b30466504e3e481befda7c7ca766577e56b68782028902ee64f63d6f586e497e",
+  "evidence": null,
+  "imported": {
+    "from": "operator-log",
+    "original_seq": 59,
+    "original_sha256": "a39a9f3c7f1c56da049432acb1d1728e1ef7b8152d954925447a6e919f63134d"
+  },
+  "kind": "decision",
+  "operation": "decide",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "fcbc30dc98a81c4b4b43ee3f680902eaa2f27c3db252d3c59492bd5cea2c8469",
+  "recorded_at": "2026-12-02T19:31:31-05:00",
+  "reference": null,
+  "refers_to": {
+    "relation": "supersedes",
+    "seq": 5,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 59,
+  "signatures": null,
+  "source": "conversation",
+  "source_id": null,
+  "system": "company design",
+  "time": "2026-12-02T16:52:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "Claude chat",
+  "writer": "operator/rachel"
+}

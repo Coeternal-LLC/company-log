@@ -1,0 +1,36 @@
+{
+  "action": "reported the rerun and sweep to the staging Director; decision: both conditions from seq 80 satisfied; asked for the boot-time key answer and a public-log confirmation",
+  "agent": "Claude Cowork (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "7c6b600d74b77e8210a7e5e3fecd0363715a626d58f315cbefb1561b2922050f",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 325,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "run",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "4f50ed2f127ce675c4d562b801f4e2fab522827046f51d8aa7bf3257ea5e92a5",
+  "recorded_at": "2026-12-05T21:55:00-05:00",
+  "reference": null,
+  "refers_to": {
+    "relation": "follows",
+    "seq": 314,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 315,
+  "signatures": [],
+  "source": "staging log",
+  "source_id": "seq 112, seq 113",
+  "system": "director-office-staging CVM",
+  "time": "2026-12-05T21:40:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "GitHub Actions decide workflow",
+  "writer": "operator/rachel"
+}

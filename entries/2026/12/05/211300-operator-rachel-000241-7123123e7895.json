@@ -1,0 +1,32 @@
+{
+  "action": "cloned director-office, company-log, operator-log, ledger to review logging state",
+  "agent": "Claude Code (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "7123123e7895192881a981594718ff53f6eafb8be59d9c2854b8ab4fbaf7c235",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 248,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "read",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "8516920db707d33132b5f24e5e49883a710d2810a61e99b7e5e7185c8a8b955f",
+  "recorded_at": "2026-12-05T16:22:00-05:00",
+  "reference": null,
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 241,
+  "signatures": [],
+  "source": "GitHub",
+  "source_id": "main",
+  "system": "Coeternal-LLC GitHub",
+  "time": "2026-12-05T16:13:00-05:00",
+  "time_quality": "estimated",
+  "type": "operator report",
+  "via": "git clone",
+  "writer": "operator/rachel"
+}

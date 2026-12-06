@@ -1,0 +1,32 @@
+{
+  "action": "pushed branch feature/office-records: attestation on every boot, provider on every model call",
+  "agent": "Claude Code (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "32fabf16a8c69906c2c947a705a57f69592c5191734f901bbab852da1a70e7a5",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 277,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "create",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "3d3cb58a84e7ab4a2e6054ef9c9ec6f4c9dfd852d8df0ae7e7bfa9451a840efe",
+  "recorded_at": "2026-12-05T19:32:00-05:00",
+  "reference": "Coeternal-LLC/director-office@e0446bd",
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 268,
+  "signatures": [],
+  "source": "GitHub",
+  "source_id": "feature/office-records",
+  "system": "Coeternal-LLC/director-office",
+  "time": "2026-12-05T19:24:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "git push",
+  "writer": "operator/rachel"
+}

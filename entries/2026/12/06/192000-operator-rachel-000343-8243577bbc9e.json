@@ -1,0 +1,32 @@
+{
+  "action": "deleted 13 merged or superseded branches on director-office",
+  "agent": null,
+  "amount": null,
+  "basis": "reported",
+  "entry_sha256": "8243577bbc9e562b740ca91932018a8953c64c9733f6bf280541829ac0c0e747",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 353,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "delete",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "282a966fd58eb3677262f7c10bb145d67b9932f8fd9c3ab70dab9fa9d076aa07",
+  "recorded_at": "2026-12-06T14:44:00-05:00",
+  "reference": null,
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 343,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "Coeternal-LLC/director-office",
+  "time": "2026-12-06T14:20:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "GitHub web",
+  "writer": "operator/rachel"
+}

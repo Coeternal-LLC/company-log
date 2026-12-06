@@ -1,0 +1,32 @@
+{
+  "action": "pushed feature/availability (signed availability observations); trial run verified two observations; opened PR #12",
+  "agent": "Claude Code (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "0844cb8b8aab20b95b7455d901d23cb600ab882ceebbbebb248d9edc8e07bb10",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 307,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "create",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "1a9e8a4d221ca1dfe635989310a851e58f5d950cc9826537d0c2f4d45b6eb29f",
+  "recorded_at": "2026-12-05T21:15:00-05:00",
+  "reference": "PR #12",
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 297,
+  "signatures": [],
+  "source": "GitHub Actions",
+  "source_id": "run 47597013062",
+  "system": "Coeternal-LLC/director-office",
+  "time": "2026-12-05T21:09:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "git push",
+  "writer": "operator/rachel"
+}

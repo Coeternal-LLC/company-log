@@ -1,0 +1,32 @@
+{
+  "action": "pushed compose pinned to image digest",
+  "agent": "Claude Cowork (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "6ca49dc5aac565b7d8409324b953c49cde7384bf1564281ab9bc778e9fbda5c4",
+  "evidence": null,
+  "imported": {
+    "from": "operator-log",
+    "original_seq": 19,
+    "original_sha256": "009a692369379acdce34ccb3a5f677b68542dafe524e13b1fd594e3f9d29effa"
+  },
+  "kind": "action",
+  "operation": "update",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "105d53ef1e243f4c3ab68feda43780b48c4f85fa1962f6b9558e1b2b7b24b8bc",
+  "recorded_at": "2026-12-02T19:31:31-05:00",
+  "reference": "Coeternal-LLC/director@34145f8",
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 19,
+  "signatures": null,
+  "source": "git",
+  "source_id": "34145f8",
+  "system": "Coeternal-LLC/director",
+  "time": "2026-12-02T14:13:38-05:00",
+  "time_quality": "exact",
+  "type": "operator report",
+  "via": "git push",
+  "writer": "operator/rachel"
+}

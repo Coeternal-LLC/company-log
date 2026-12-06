@@ -1,0 +1,32 @@
+{
+  "action": "signed in to owner wallet",
+  "agent": null,
+  "amount": null,
+  "basis": "reported",
+  "entry_sha256": "ef9723f27865ab150c0a1118631cbdfa3cb4838f06be4ad96dd3e71570f600ac",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 78,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "authenticate",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "616510e43e063c4748f4f042c5ccf88459ffeb45f317006fc5b8b591fb57cf40",
+  "recorded_at": "2026-12-04T16:30:00-05:00",
+  "reference": null,
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 78,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "owner wallet",
+  "time": "2026-12-04T05:10:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "wallet app, phone",
+  "writer": "operator/rachel"
+}

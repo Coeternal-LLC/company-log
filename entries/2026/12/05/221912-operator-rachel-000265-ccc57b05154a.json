@@ -1,0 +1,32 @@
+{
+  "action": "pushed staging with feature/certificate c13dddc merged; staging deploy failed health check, CVM in error state after a Phala KMS boot failure",
+  "agent": "Claude Code (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "ccc57b05154aaa934c3adfb24b9ee8290dc0bdbf1c971af9fa76b4677aa69224",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 274,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "deploy",
+  "operator": "rachel",
+  "outcome": "failure",
+  "prev_entry_sha256": "91fd225973fda57314f6a7d2ffa8316913daf737870a4598150c4c235a23be1e",
+  "recorded_at": "2026-12-05T17:33:00-05:00",
+  "reference": "Coeternal-LLC/director-office@8c95ad6",
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 265,
+  "signatures": [],
+  "source": "GitHub Actions",
+  "source_id": "run 47575964040",
+  "system": "director-office-staging CVM",
+  "time": "2026-12-05T17:19:12-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "GitHub Actions staging workflow",
+  "writer": "operator/rachel"
+}

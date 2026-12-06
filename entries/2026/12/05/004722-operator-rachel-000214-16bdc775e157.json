@@ -1,0 +1,36 @@
+{
+  "action": "added the production anchor account to the ledger watcher",
+  "agent": "Claude Cowork (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "16bdc775e1570bf5757bbeb8ef251bacfeccb55fb641819e2ef5740418054926",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 221,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "update",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "7679bb9334524f42e95bc2d3b86d2afb2796fbb07929748c848ac26cee186999",
+  "recorded_at": "2026-12-04T20:12:00-05:00",
+  "reference": "Coeternal-LLC/ledger@c294129",
+  "refers_to": {
+    "relation": "follows",
+    "seq": 213,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 214,
+  "signatures": [],
+  "source": "GitHub",
+  "source_id": null,
+  "system": "Coeternal-LLC/ledger",
+  "time": "2026-12-04T19:47:22-05:00",
+  "time_quality": "exact",
+  "type": "operator report",
+  "via": "git push",
+  "writer": "operator/rachel"
+}

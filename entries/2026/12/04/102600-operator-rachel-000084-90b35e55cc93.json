@@ -1,0 +1,33 @@
+{
+  "action": "created account",
+  "agent": null,
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "90b35e55cc93929e61023eefcdb70bd4eb8112bdce07fa5f3f8dd4da8d28a2e5",
+  "evidence": null,
+  "imported": {
+    "edited": true,
+    "from": "operator-sheet",
+    "original_seq": 84,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "create",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "7caeb910ef1a8980e6273c2f85ded9cfa727398b4932235d0cc0133542ee2781",
+  "recorded_at": "2026-12-04T16:30:00-05:00",
+  "reference": null,
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 84,
+  "signatures": [],
+  "source": "email notification",
+  "source_id": null,
+  "system": "Delaware ICIS",
+  "time": "2026-12-04T05:26:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "icis.corp.delaware.gov",
+  "writer": "operator/rachel"
+}

@@ -1,0 +1,32 @@
+{
+  "action": "merged main into feature/leak-check so PR #13 merges cleanly; no content change",
+  "agent": "Claude Code (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "d50155b764ccc12b45c0fe899d29fcf4f8b4c3d43b3cddd6bb10e45d1c857e07",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 337,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "update",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "86b7117405c99fc0128c439f49dd22c6c95c5f2ae125d6c10c9791f187609f40",
+  "recorded_at": "2026-12-05T21:45:00-05:00",
+  "reference": "Coeternal-LLC/director-office@feb62d0",
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 327,
+  "signatures": [],
+  "source": "GitHub",
+  "source_id": "feature/leak-check",
+  "system": "Coeternal-LLC/director-office",
+  "time": "2026-12-05T21:38:00-05:00",
+  "time_quality": "estimated",
+  "type": "operator report",
+  "via": "git push",
+  "writer": "operator/rachel"
+}

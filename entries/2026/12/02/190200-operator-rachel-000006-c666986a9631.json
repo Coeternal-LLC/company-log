@@ -1,0 +1,32 @@
+{
+  "action": "created org Coeternal-LLC",
+  "agent": null,
+  "amount": null,
+  "basis": "reported",
+  "entry_sha256": "c666986a963190d5066539420e3497377a11be73e7a2a32c46a19ce8f600a10c",
+  "evidence": null,
+  "imported": {
+    "from": "operator-log",
+    "original_seq": 6,
+    "original_sha256": "0f7e5cf4e4c9a18a6a28c5d09d901255641af27c87cdb8f5f7f2115594b97ccd"
+  },
+  "kind": "action",
+  "operation": "create",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "33a38ac4d87698bc1e493be860e50fcd233f79ecf60ca4e42ca100970609feb2",
+  "recorded_at": "2026-12-02T19:31:31-05:00",
+  "reference": null,
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 6,
+  "signatures": null,
+  "source": "conversation",
+  "source_id": null,
+  "system": "GitHub org Coeternal-LLC",
+  "time": "2026-12-02T14:02:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "GitHub web",
+  "writer": "operator/rachel"
+}

@@ -1,0 +1,36 @@
+{
+  "action": "called the staging Director as caller claude through the decide workflow: Qwen 4 test acknowledgment",
+  "agent": "Claude Cowork (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "0b321545c311abe65c8d8b0b27e0e4517ba8895d97c52cb253cf65bbcf82befa",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 240,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "run",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "384f96e64d1c8114c5b2d28e1517a04d3b7a4d2def633144b64c7f4c1ae39505",
+  "recorded_at": "2026-12-05T14:55:00-05:00",
+  "reference": "rcpt-c8bde9611a4e8b417aad3067",
+  "refers_to": {
+    "relation": "follows",
+    "seq": 232,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 233,
+  "signatures": [],
+  "source": "staging log",
+  "source_id": "seq 31, seq 32",
+  "system": "director-office-staging CVM",
+  "time": "2026-12-05T14:51:58-05:00",
+  "time_quality": "exact",
+  "type": "operator report",
+  "via": "GitHub Actions decide workflow",
+  "writer": "operator/rachel"
+}

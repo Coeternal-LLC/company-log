@@ -1,0 +1,32 @@
+{
+  "action": "bought 100 USD gift card",
+  "agent": null,
+  "amount": "102.50 USDC",
+  "basis": "reported",
+  "entry_sha256": "b707da76e9a89fd4db431db2a1e3c94731260ac403be453b60919b971352f3c7",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 86,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "pay",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "82cea982cfe517e9bcb2291594001c78b6f4129da82481e7fbcefca38a531917",
+  "recorded_at": "2026-12-04T16:30:00-05:00",
+  "reference": null,
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 86,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "owner wallet",
+  "time": "2026-12-04T06:14:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "Bitrefill",
+  "writer": "operator/rachel"
+}

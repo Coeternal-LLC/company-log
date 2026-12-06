@@ -1,0 +1,32 @@
+{
+  "action": "created Phala API key for the Director",
+  "agent": null,
+  "amount": null,
+  "basis": "reported",
+  "entry_sha256": "1930c262e672163cd70268d4054acaa7228201eeb44ebaff38040b6483bfdfba",
+  "evidence": null,
+  "imported": {
+    "from": "operator-log",
+    "original_seq": 27,
+    "original_sha256": "3c898079202dd1265cc6173b2fceeaa5c5e51047c3a0dff44344fc3f3c254377"
+  },
+  "kind": "action",
+  "operation": "create",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "36b008b5762b380884ec8e850665fee52f91345c72d4c68050c408b728f029a5",
+  "recorded_at": "2026-12-02T19:31:31-05:00",
+  "reference": null,
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 27,
+  "signatures": null,
+  "source": "conversation",
+  "source_id": null,
+  "system": "Phala workspace coeternal-spirit",
+  "time": "2026-12-02T15:30:00-05:00",
+  "time_quality": "estimated",
+  "type": "operator report",
+  "via": "Phala dashboard",
+  "writer": "operator/rachel"
+}

@@ -1,0 +1,32 @@
+{
+  "action": "pushed staging with only feature/certificate's newest commit merged (by mistake, before the collectors merge was resolved); staging healthy",
+  "agent": "Claude Code (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "a98591a354f862f3f86a10e7f186ccecf830f89667357246de7b43b937ba7d55",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 300,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "deploy",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "017fb492cd4eef0b2d72dc75fa1ef4ed80f48b57293ef0a73b4c4766dadcf8d2",
+  "recorded_at": "2026-12-05T20:28:00-05:00",
+  "reference": "Coeternal-LLC/director-office@e77edf8",
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 290,
+  "signatures": [],
+  "source": "GitHub Actions",
+  "source_id": "run 47592261800",
+  "system": "director-office-staging CVM",
+  "time": "2026-12-05T20:20:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "GitHub Actions staging workflow",
+  "writer": "operator/rachel"
+}

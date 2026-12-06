@@ -20,9 +20,8 @@ permissions:
 env:
   OFFICE_URL: https://3e3b98d2063fe0568e0ad99763e49527023dac72-8080.dstack-base-prod5.phala.network
   # director-office commit that cmd/mirror is built from
-  # Pinned to feature/sheet-import (director-office PR #19), which writes the record layout,
-  # until it reaches main; re-pin then.
-  MIRROR_VERSION: 6e50c8d9f122e4e2e0ba591ce16e2f8ab06180f9
+  # director-office main after PR #19 (writes the record layout)
+  MIRROR_VERSION: 70fa7d17aa702cbf23a465a6ec5a6151ad6968a5
 jobs:
   mirror:
     runs-on: ubuntu-24.04

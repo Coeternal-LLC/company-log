@@ -1,0 +1,32 @@
+{
+  "action": "created shared drive Coeternal",
+  "agent": null,
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "5f5623644495b2374e4c4b0b8b3f65b3a5f2cc0a60064681c825ab4f51eee7e7",
+  "evidence": null,
+  "imported": {
+    "from": "operator-log",
+    "original_seq": 40,
+    "original_sha256": "34210ee05a7d6a9a66b96a52d9f94454683fe4a40a0dbc00fa7e2f52adc475b6"
+  },
+  "kind": "action",
+  "operation": "create",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "b3f95fa776cae18070c2202f604e3d5fba735cb11e046e2aea361b6cecace6dc",
+  "recorded_at": "2026-12-02T19:31:31-05:00",
+  "reference": null,
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 40,
+  "signatures": null,
+  "source": "Google Drive",
+  "source_id": "createTime",
+  "system": "shared drive Coeternal",
+  "time": "2026-12-02T16:05:03-05:00",
+  "time_quality": "exact",
+  "type": "operator report",
+  "via": "Google Drive",
+  "writer": "operator/rachel"
+}

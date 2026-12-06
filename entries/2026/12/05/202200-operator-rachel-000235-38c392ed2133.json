@@ -1,0 +1,32 @@
+{
+  "action": "pushed branch feature/certificate: certificate product, shop, order-scoped private record",
+  "agent": "Claude Cowork (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "38c392ed213361e8761562800b6a5538ec8d64d960c1cb5b406a871cfb695c7d",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 242,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "create",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "b1e009d416f7187e2a052be87865cddf0f69b384a61b0d1b039440add28dab0c",
+  "recorded_at": "2026-12-05T15:45:00-05:00",
+  "reference": "Coeternal-LLC/director-office@1721bd8",
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 235,
+  "signatures": [],
+  "source": "GitHub",
+  "source_id": "feature/certificate",
+  "system": "Coeternal-LLC/director-office",
+  "time": "2026-12-05T15:22:00-05:00",
+  "time_quality": "estimated",
+  "type": "operator report",
+  "via": "git push",
+  "writer": "operator/rachel"
+}

@@ -1,0 +1,36 @@
+{
+  "action": "dismissed stale pending CVM update 9b892d6a",
+  "agent": null,
+  "amount": null,
+  "basis": "reported",
+  "entry_sha256": "0bf2eafae60042b83f769abfa3d89ec77b808990df6579bc762cb517337cdda0",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 150,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "cancel",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "c2c6ee099469f575b01a40443b909502f94ccd98eb515c9ed83b95b13a280059",
+  "recorded_at": "2026-12-04T17:05:00-05:00",
+  "reference": null,
+  "refers_to": {
+    "relation": "abandons",
+    "seq": 125,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 147,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "Phala Cloud coeternal-spirit",
+  "time": "2026-12-04T15:52:00-05:00",
+  "time_quality": "estimated",
+  "type": "operator report",
+  "via": "Phala dashboard",
+  "writer": "operator/rachel"
+}

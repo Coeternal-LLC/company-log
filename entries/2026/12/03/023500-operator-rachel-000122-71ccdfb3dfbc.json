@@ -1,0 +1,32 @@
+{
+  "action": "read CVM container logs; Director crash-looping on startup",
+  "agent": "Claude Cowork (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "71ccdfb3dfbcdbf385ba0b101670bfb786e0e23b64de0f2f529056d3e74c2bef",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 125,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "read",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "54131dd23c92d4f5b653434891022869fa6c07d1305f5b72e50d8033557b7038",
+  "recorded_at": "2026-12-04T17:05:00-05:00",
+  "reference": null,
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 122,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "Phala Cloud coeternal-spirit",
+  "time": "2026-12-02T21:35:00-05:00",
+  "time_quality": "estimated",
+  "type": "operator report",
+  "via": "Phala CLI",
+  "writer": "operator/rachel"
+}

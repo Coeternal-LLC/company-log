@@ -1,0 +1,36 @@
+{
+  "action": "started staging workflow on staging to restart the CVM; came up healthy and signed on staging-8c95ad6 (certificate and record work together)",
+  "agent": "Claude Code (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "af28f86ebed18a831f7aadf9291597c94ccca2644c736a5358badebf99b03052",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 275,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "deploy",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "ccc57b05154aaa934c3adfb24b9ee8290dc0bdbf1c971af9fa76b4677aa69224",
+  "recorded_at": "2026-12-05T19:09:00-05:00",
+  "reference": "Coeternal-LLC/director-office@8c95ad6",
+  "refers_to": {
+    "relation": "follows",
+    "seq": 265,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 266,
+  "signatures": [],
+  "source": "GitHub Actions",
+  "source_id": "run 47585812993",
+  "system": "director-office-staging CVM",
+  "time": "2026-12-05T19:04:50-05:00",
+  "time_quality": "exact",
+  "type": "operator report",
+  "via": "GitHub Actions staging workflow",
+  "writer": "operator/rachel"
+}

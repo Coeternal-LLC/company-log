@@ -1,0 +1,36 @@
+{
+  "action": "verified staging log seq 0 to 78 with signatures (ok, 79 entries); inscription text absent from public entries; status token returns it, wrong token refused",
+  "agent": "Claude Cowork (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "278db391f9f4ca2d3805827aa87ca1766bdf59c3d3e21d03cd12a8be6a83aaf4",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 287,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "read",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "32e9380f549e9788e6a0140edb107468521e01eaffe5472078b2bffe9650ddfd",
+  "recorded_at": "2026-12-05T20:00:00-05:00",
+  "reference": null,
+  "refers_to": {
+    "relation": "follows",
+    "seq": 277,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 278,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "director-office-staging CVM",
+  "time": "2026-12-05T19:56:00-05:00",
+  "time_quality": "estimated",
+  "type": "operator report",
+  "via": "cmd/verify",
+  "writer": "operator/rachel"
+}

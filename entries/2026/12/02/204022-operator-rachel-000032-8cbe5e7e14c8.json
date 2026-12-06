@@ -1,0 +1,32 @@
+{
+  "action": "bought Bitrefill Digital Prepaid Visa USA $50 from owner wallet, gasless",
+  "agent": null,
+  "amount": "51.26 USDC",
+  "basis": "observed",
+  "entry_sha256": "8cbe5e7e14c80ffe0415f407b412d1168ebb202e54f60b9742af983c117a8546",
+  "evidence": null,
+  "imported": {
+    "from": "operator-log",
+    "original_seq": 32,
+    "original_sha256": "82dcfb7f047382b6e91903d8615ca3da9952c9e7fcdaa0dc8b9128c19bd29823"
+  },
+  "kind": "action",
+  "operation": "pay",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "9b4e5c56cbdb271ff34b754729e36508c5e2492bb2d3859c193bffe2e4dc8998",
+  "recorded_at": "2026-12-02T19:31:31-05:00",
+  "reference": "0x077be31ea93558b0ab6e832d7f9e497e2f2375fc96cccce956e34dc71c243c92",
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 32,
+  "signatures": null,
+  "source": "Base",
+  "source_id": "0x077be31ea93558b0ab6e832d7f9e497e2f2375fc96cccce956e34dc71c243c92",
+  "system": "owner wallet",
+  "time": "2026-12-02T15:40:22-05:00",
+  "time_quality": "exact",
+  "type": "operator report",
+  "via": "Bitrefill",
+  "writer": "operator/rachel"
+}

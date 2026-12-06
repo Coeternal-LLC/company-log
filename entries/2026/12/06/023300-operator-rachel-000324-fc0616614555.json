@@ -1,0 +1,36 @@
+{
+  "action": "decided: build the outside health check and the public status page the Director required before mainnet",
+  "agent": null,
+  "amount": null,
+  "basis": "reported",
+  "entry_sha256": "fc061661455597017c9b0c70103c0294ad1e4de364b46ffb1088289beac55283",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 334,
+    "original_sha256": null
+  },
+  "kind": "decision",
+  "operation": "decide",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "2f4e784a7eeb32c14e9ccc99bc35f689293ab9b5259f070b0a5ad3aeeafb0063",
+  "recorded_at": "2026-12-05T21:58:00-05:00",
+  "reference": null,
+  "refers_to": {
+    "relation": "follows",
+    "seq": 316,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 324,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "company design",
+  "time": "2026-12-05T21:33:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "Claude chat",
+  "writer": "operator/rachel"
+}

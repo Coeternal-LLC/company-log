@@ -1,0 +1,32 @@
+{
+  "action": "pushed feature/github-repos (GitHub collector reads director-office and company-log only) and opened PR #14 (not merged; deploys production)",
+  "agent": "Claude Code (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "1159f781884e4b8c91529e6ebd5cb1e38a6716e2fced861404ab99ffcad2861d",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 338,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "create",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "d50155b764ccc12b45c0fe899d29fcf4f8b4c3d43b3cddd6bb10e45d1c857e07",
+  "recorded_at": "2026-12-05T21:45:00-05:00",
+  "reference": "PR #14",
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 328,
+  "signatures": [],
+  "source": "GitHub",
+  "source_id": "14",
+  "system": "Coeternal-LLC/director-office",
+  "time": "2026-12-05T21:42:00-05:00",
+  "time_quality": "estimated",
+  "type": "operator report",
+  "via": "git push; GitHub API",
+  "writer": "operator/rachel"
+}

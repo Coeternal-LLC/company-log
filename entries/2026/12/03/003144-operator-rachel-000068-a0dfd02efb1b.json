@@ -1,0 +1,32 @@
+{
+  "action": "converted log to format v1; added missing actions and decisions",
+  "agent": "Claude Cowork (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "a0dfd02efb1bff4df3b72bb3b12b0a19ecb5a32869e8273277d00e5d4e9c23fc",
+  "evidence": null,
+  "imported": {
+    "from": "operator-log",
+    "original_seq": 68,
+    "original_sha256": "e82b888c2c021af61901fe34aeb6dbd25e531bca8f9e51dd0bd644b0f3b94f72"
+  },
+  "kind": "action",
+  "operation": "update",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "426e285faddc6433511ad6d5b89aa9d77e9dcff67aa63bfe8a11c3ebc2d0181d",
+  "recorded_at": "2026-12-02T19:31:44-05:00",
+  "reference": null,
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 68,
+  "signatures": null,
+  "source": "shell clock",
+  "source_id": null,
+  "system": "Coeternal-LLC/operator-log",
+  "time": "2026-12-02T19:31:44-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "git push",
+  "writer": "operator/rachel"
+}

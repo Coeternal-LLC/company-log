@@ -1,0 +1,36 @@
+{
+  "action": "merged director-office PR #12 (availability observations signed by GitHub) into main",
+  "agent": "Claude Code (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "86b7117405c99fc0128c439f49dd22c6c95c5f2ae125d6c10c9791f187609f40",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 336,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "approve",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "a3c330bdeb80426609914b23379c424c94107788dc8d4bcc58c00e939f1fca15",
+  "recorded_at": "2026-12-05T21:45:00-05:00",
+  "reference": "Coeternal-LLC/director-office@5dd760c",
+  "refers_to": {
+    "relation": "follows",
+    "seq": 321,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 326,
+  "signatures": [],
+  "source": "GitHub",
+  "source_id": "PR #12",
+  "system": "Coeternal-LLC/director-office",
+  "time": "2026-12-05T21:37:00-05:00",
+  "time_quality": "estimated",
+  "type": "operator report",
+  "via": "GitHub API",
+  "writer": "operator/rachel"
+}

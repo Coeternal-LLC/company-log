@@ -1,0 +1,32 @@
+{
+  "action": "signed Coeternal Word certificate of formation",
+  "agent": null,
+  "amount": null,
+  "basis": "reported",
+  "entry_sha256": "eb0d3ab177b848a55be603a46133245b188171f898057cf11f257eff05b0a7c3",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 90,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "sign",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "9891241c2cb925ba1e372dc27a984930075fc743922b5322c841e474326a085a",
+  "recorded_at": "2026-12-04T13:25:00-05:00",
+  "reference": null,
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 90,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "Delaware ICIS",
+  "time": "2026-12-04T11:59:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "icis.corp.delaware.gov",
+  "writer": "operator/rachel"
+}

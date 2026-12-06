@@ -1,0 +1,32 @@
+{
+  "action": "entered secrets MODEL_API_KEY and TRIGGER_TOKEN in deploy form (values not logged)",
+  "agent": null,
+  "amount": null,
+  "basis": "reported",
+  "entry_sha256": "562fb50cdf3f5650244d91fd00cea68e152eed235bb303e974ae7abee7d6aaa9",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 120,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "configure",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "7baf58634dc38e5bdda18b4c87e0c868f97c49fcf123a1fb449bc68f90bf0d76",
+  "recorded_at": "2026-12-04T17:05:00-05:00",
+  "reference": null,
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 117,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "Phala Cloud coeternal-spirit",
+  "time": "2026-12-02T20:45:00-05:00",
+  "time_quality": "estimated",
+  "type": "operator report",
+  "via": "Phala dashboard, Chrome",
+  "writer": "operator/rachel"
+}

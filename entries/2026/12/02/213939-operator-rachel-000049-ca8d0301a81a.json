@@ -1,0 +1,32 @@
+{
+  "action": "saved gift card page",
+  "agent": null,
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "ca8d0301a81ae599f74f2a04f115a538ad69b1e1aaeabb217422d047e57dcebf",
+  "evidence": null,
+  "imported": {
+    "from": "operator-log",
+    "original_seq": 49,
+    "original_sha256": "60b3e6e1ff2467627b5d359e9a72c6c3cfe2840b61b46f55f31ebe2c640cb455"
+  },
+  "kind": "action",
+  "operation": "create",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "0cdc449059d6465a771ecc1b162c7ff8e89ecd4fc5400700aba4c52c6e503854",
+  "recorded_at": "2026-12-02T19:31:31-05:00",
+  "reference": null,
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 49,
+  "signatures": null,
+  "source": "Google Drive",
+  "source_id": "createdTime",
+  "system": "shared drive Coeternal",
+  "time": "2026-12-02T16:39:39-05:00",
+  "time_quality": "exact",
+  "type": "operator report",
+  "via": "Google Drive",
+  "writer": "operator/rachel"
+}

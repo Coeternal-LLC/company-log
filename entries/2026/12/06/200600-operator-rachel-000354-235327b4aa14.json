@@ -1,0 +1,33 @@
+{
+  "action": "governance documents stay in Google Drive until further notice; migration later",
+  "agent": null,
+  "amount": null,
+  "basis": "reported",
+  "entry_sha256": "235327b4aa14fe04b4fd346a34f89319583a95f1875957a2a3341ff24942c959",
+  "evidence": null,
+  "imported": {
+    "edited": true,
+    "from": "operator-sheet",
+    "original_seq": 364,
+    "original_sha256": null
+  },
+  "kind": "decision",
+  "operation": "decide",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "85cd331c4ffacb8df3b62177ce783dc19bf133dd1de9b42aede94986c373876b",
+  "recorded_at": "2026-12-06T15:07:00-05:00",
+  "reference": null,
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 354,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "Coeternal shared drive",
+  "time": "2026-12-06T15:06:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "Claude chat",
+  "writer": "operator/rachel"
+}

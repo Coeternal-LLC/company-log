@@ -1,0 +1,32 @@
+{
+  "action": "pinned compose to sha256:433b5219",
+  "agent": "GitHub Actions ship workflow",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "d2b78fd889028e5c9b1a17fc70dcb520512224c0eeea9d8b5105c86ce421eae0",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 186,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "update",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "dea521a445933c24eeeb8d06de119929e84dda60cef1379fae4837493e6b1b94",
+  "recorded_at": "2026-12-04T18:31:00-05:00",
+  "reference": "Coeternal-LLC/director-office@fd88e2c",
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 179,
+  "signatures": [],
+  "source": "GitHub Actions",
+  "source_id": "run 47442596843",
+  "system": "Coeternal-LLC/director-office",
+  "time": "2026-12-04T17:58:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "git push",
+  "writer": "operator/rachel"
+}

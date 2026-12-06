@@ -1,0 +1,32 @@
+{
+  "action": "pushed branch feature/merged-record: company record format, per-writer chains, operator registry, verify",
+  "agent": "Claude Code (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "92d7168044a630588cee5cd56c3260a8f69c63ae3dd2c90a72e9533b880bdaa1",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 254,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "create",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "e11997a8e300501ffa612c6a1394729140b900aaf3958d9f336cda5a1e7082b8",
+  "recorded_at": "2026-12-05T16:30:00-05:00",
+  "reference": "Coeternal-LLC/director-office@c89c4fe",
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 246,
+  "signatures": [],
+  "source": "GitHub",
+  "source_id": "feature/merged-record",
+  "system": "Coeternal-LLC/director-office",
+  "time": "2026-12-05T16:28:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "git push",
+  "writer": "operator/rachel"
+}

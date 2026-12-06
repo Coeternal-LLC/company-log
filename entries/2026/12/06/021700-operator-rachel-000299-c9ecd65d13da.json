@@ -1,0 +1,32 @@
+{
+  "action": "pushed feature/leak-check (mirror refuses to publish personal data, verify -leaks); opened PR #13; company-log PR #2 gains public-allowlist.json",
+  "agent": "Claude Code (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "c9ecd65d13da2c16b7bc93e1ee0dbf0048f54a89e954ba14470bf75faeef5a69",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 309,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "create",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "9c9bb5900e41f17efd26666ee138acb8d67ebbc8e22350d93a7070727141a17e",
+  "recorded_at": "2026-12-05T21:22:00-05:00",
+  "reference": "PR #13",
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 299,
+  "signatures": [],
+  "source": "GitHub",
+  "source_id": "13",
+  "system": "Coeternal-LLC/director-office",
+  "time": "2026-12-05T21:17:00-05:00",
+  "time_quality": "estimated",
+  "type": "operator report",
+  "via": "git push",
+  "writer": "operator/rachel"
+}

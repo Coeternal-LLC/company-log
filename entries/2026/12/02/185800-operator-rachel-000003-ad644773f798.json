@@ -1,0 +1,32 @@
+{
+  "action": "decided: Director records published in a public Git repo",
+  "agent": null,
+  "amount": null,
+  "basis": "reported",
+  "entry_sha256": "ad644773f798b6c867b75a77c18593fa9f7e3ea6174fd886e0fcdc7c3aff7f5e",
+  "evidence": null,
+  "imported": {
+    "from": "operator-log",
+    "original_seq": 3,
+    "original_sha256": "28009b6d75febb9708216c5ba368162d22e5b7bf513d1ccd73e50bc3b94dc1a6"
+  },
+  "kind": "decision",
+  "operation": "decide",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "0877055a34db54838db05eb2f8a00a637108d40da3f2a017c70c5f9443aae8ba",
+  "recorded_at": "2026-12-02T19:31:31-05:00",
+  "reference": null,
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 3,
+  "signatures": null,
+  "source": "conversation",
+  "source_id": null,
+  "system": "company design",
+  "time": "2026-12-02T13:58:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "Claude chat",
+  "writer": "operator/rachel"
+}

@@ -1,0 +1,32 @@
+{
+  "action": "created repo, private",
+  "agent": "Claude Cowork (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "354e300f39cb1693aec9af63e08682276bf57cb81ca867343734d196998717dd",
+  "evidence": null,
+  "imported": {
+    "from": "operator-log",
+    "original_seq": 8,
+    "original_sha256": "6024812fee177355158ebbbab31be0d53e3801996bcbd98125ac832e6db87c42"
+  },
+  "kind": "action",
+  "operation": "create",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "062271d1fe3b37f71fce84d791c53e818c8efaa6a60a87b628a9375ebccc547e",
+  "recorded_at": "2026-12-02T19:31:31-05:00",
+  "reference": null,
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 8,
+  "signatures": null,
+  "source": "GitHub API",
+  "source_id": "created_at",
+  "system": "Coeternal-LLC/director",
+  "time": "2026-12-02T14:03:14-05:00",
+  "time_quality": "exact",
+  "type": "operator report",
+  "via": "GitHub web, Claude browser",
+  "writer": "operator/rachel"
+}

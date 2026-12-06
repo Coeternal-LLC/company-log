@@ -1,0 +1,36 @@
+{
+  "action": "created OpenRouter account with coeternal.word@proton.me",
+  "agent": null,
+  "amount": null,
+  "basis": "reported",
+  "entry_sha256": "27080a26dbc28030eefc59c444b0afb833a640cf855ad92b3042667df46629af",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 259,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "create",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "e76979fb58bb071deb04762ae2d48502773ddf035ffd2f96f1cde4161f10ed73",
+  "recorded_at": "2026-12-05T16:52:00-05:00",
+  "reference": null,
+  "refers_to": {
+    "relation": "follows",
+    "seq": 244,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 250,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "OpenRouter",
+  "time": "2026-12-05T16:25:00-05:00",
+  "time_quality": "estimated",
+  "type": "operator report",
+  "via": "openrouter.ai",
+  "writer": "operator/rachel"
+}

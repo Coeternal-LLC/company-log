@@ -1,0 +1,36 @@
+{
+  "action": "redeployed staging from main with the rotated key; healthy",
+  "agent": "GitHub Actions staging workflow",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "5d99770e5a525af9044ac3d44773d01e26d4f1446adc32da4d798f9d1a9bc761",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 204,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "deploy",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "a96c6344a2a0ee2e239789cacf48663c527e4863a2d34010faeb90a908c58477",
+  "recorded_at": "2026-12-04T18:46:00-05:00",
+  "reference": "Coeternal-LLC/director-office@329f81d",
+  "refers_to": {
+    "relation": "follows",
+    "seq": 195,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 197,
+  "signatures": [],
+  "source": "GitHub Actions",
+  "source_id": "run 47448728321",
+  "system": "Phala Cloud coeternal-spirit",
+  "time": "2026-12-04T18:41:20-05:00",
+  "time_quality": "exact",
+  "type": "operator report",
+  "via": "Phala CLI 1.2.9",
+  "writer": "operator/rachel"
+}

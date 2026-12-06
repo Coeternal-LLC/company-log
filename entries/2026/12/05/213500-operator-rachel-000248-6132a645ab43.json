@@ -1,0 +1,32 @@
+{
+  "action": "pushed branch feature/record-import: record-import and record-op tools",
+  "agent": "Claude Code (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "6132a645ab431aaa280aea8c2625b9e48c694cee19c6cfe45206394f0bbda1c7",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 257,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "create",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "3c3c6a10e23fe436422ac9a61f4f38d61e966948241e7cbf19073c46992bcd1d",
+  "recorded_at": "2026-12-05T16:37:00-05:00",
+  "reference": "Coeternal-LLC/director-office@6580826",
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 248,
+  "signatures": [],
+  "source": "GitHub",
+  "source_id": "feature/record-import",
+  "system": "Coeternal-LLC/director-office",
+  "time": "2026-12-05T16:35:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "git push",
+  "writer": "operator/rachel"
+}

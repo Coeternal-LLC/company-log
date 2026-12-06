@@ -1,0 +1,32 @@
+{
+  "action": "decided: run a second, not locked-down staging CVM for fast iteration, on Phala's KMS instead of the app contract",
+  "agent": null,
+  "amount": null,
+  "basis": "reported",
+  "entry_sha256": "4c80aef0413d0077432a8e4f80d2a2709eab5058ae43c4c16d675654af238865",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 188,
+    "original_sha256": null
+  },
+  "kind": "decision",
+  "operation": "decide",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "36e05ed8536fa2cd31ab8e4a4fd940ef2c4c33ed8a1c42e4b9265d6eebb16b72",
+  "recorded_at": "2026-12-04T18:31:00-05:00",
+  "reference": null,
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 181,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "company design",
+  "time": "2026-12-04T18:13:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "Claude chat",
+  "writer": "operator/rachel"
+}

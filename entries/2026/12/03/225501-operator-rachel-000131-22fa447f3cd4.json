@@ -1,0 +1,32 @@
+{
+  "action": "pushed company log signatures list with SLH-DSA",
+  "agent": "Claude Cowork (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "22fa447f3cd43d7e433b8d6b8ba408cced6170959449dbdeefae9ed555574e54",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 134,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "update",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "62cad2ae43da987e60256fa64ea50585f102d3512b66d21513110da52b661ade",
+  "recorded_at": "2026-12-04T17:05:00-05:00",
+  "reference": "Coeternal-LLC/director@9cc1f72",
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 131,
+  "signatures": [],
+  "source": "git",
+  "source_id": "9cc1f72",
+  "system": "Coeternal-LLC/director",
+  "time": "2026-12-03T17:55:01-05:00",
+  "time_quality": "exact",
+  "type": "operator report",
+  "via": "git push",
+  "writer": "operator/rachel"
+}

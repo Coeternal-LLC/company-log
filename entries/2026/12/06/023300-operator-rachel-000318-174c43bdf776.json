@@ -1,0 +1,32 @@
+{
+  "action": "merged director-office PR #7 (merged record format, verify) into main, on Rachel's 'merge all'; ship workflow deploys to production",
+  "agent": "Claude Code (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "174c43bdf776370e13147fd849d962e6bcb2f5cbe14f3f627552a90a4ab790a4",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 328,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "approve",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "d3a7460293330346f5153895448d842ca1b6285e13e8d200277acc6262609103",
+  "recorded_at": "2026-12-05T21:37:00-05:00",
+  "reference": "Coeternal-LLC/director-office@c57b8d0",
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 318,
+  "signatures": [],
+  "source": "GitHub",
+  "source_id": "PR #7",
+  "system": "Coeternal-LLC/director-office",
+  "time": "2026-12-05T21:33:00-05:00",
+  "time_quality": "estimated",
+  "type": "operator report",
+  "via": "GitHub API",
+  "writer": "operator/rachel"
+}

@@ -1,0 +1,32 @@
+{
+  "action": "decided: set up a manager on OpenRouter with Increase sandbox tools; Rachel drafts the charter separately",
+  "agent": null,
+  "amount": null,
+  "basis": "reported",
+  "entry_sha256": "0676bdeec22e80e996e3a8f39e4c4e872084e09545b24d4bf6a0c078d02d13e8",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 223,
+    "original_sha256": null
+  },
+  "kind": "decision",
+  "operation": "decide",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "4796ebd7da720cbe85ac0a078943ce64aecce3af39e6d37e50367baccaf12d5f",
+  "recorded_at": "2026-12-04T20:12:00-05:00",
+  "reference": null,
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 216,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "company design",
+  "time": "2026-12-04T20:02:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "Claude chat",
+  "writer": "operator/rachel"
+}

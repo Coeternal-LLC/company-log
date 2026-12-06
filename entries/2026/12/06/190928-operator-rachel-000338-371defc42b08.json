@@ -1,0 +1,32 @@
+{
+  "action": "redeployed staging office from staging branch f03ff84 to load current secrets",
+  "agent": "Claude Code (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "371defc42b08552c7b633ab97fe90c879005a92ff2d8250301caa48d599136cb",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 348,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "deploy",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "9169d4d164a95d5ec0747e36ae75b55b251237e03311ab217cfac1f5ee793772",
+  "recorded_at": "2026-12-06T14:44:00-05:00",
+  "reference": "Coeternal-LLC/director-office@f03ff84",
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 338,
+  "signatures": [],
+  "source": "GitHub Actions",
+  "source_id": "run 47689676654",
+  "system": "director-office-staging CVM",
+  "time": "2026-12-06T14:09:28-05:00",
+  "time_quality": "exact",
+  "type": "operator report",
+  "via": "GitHub Actions staging workflow",
+  "writer": "operator/rachel"
+}

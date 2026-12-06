@@ -1,0 +1,36 @@
+{
+  "action": "emailed Increase about a trust account with LLC settlor and trustee; attached draft trust agreement",
+  "agent": null,
+  "amount": null,
+  "basis": "reported",
+  "entry_sha256": "a21cdff7815f4daa0c246814e704ae432ce86ca9215c4bea3dc7b7c319a128e7",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 209,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "share",
+  "operator": "rachel",
+  "outcome": "pending",
+  "prev_entry_sha256": "66a983f211ab6070368f4fe9b935d681fef21c36a2ad332ead12c33bb24b46da",
+  "recorded_at": "2026-12-04T19:52:00-05:00",
+  "reference": null,
+  "refers_to": {
+    "relation": "follows",
+    "seq": 201,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 202,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "Increase",
+  "time": "2026-12-04T19:50:00-05:00",
+  "time_quality": "estimated",
+  "type": "operator report",
+  "via": "email",
+  "writer": "operator/rachel"
+}

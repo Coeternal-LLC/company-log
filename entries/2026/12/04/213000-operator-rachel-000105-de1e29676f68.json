@@ -1,0 +1,37 @@
+{
+  "action": "emailed service request numbers for all three filings",
+  "agent": null,
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "de1e29676f681c64055da2a986dda3a8a948df8b297d8ace67eb5bd26d7baf95",
+  "evidence": null,
+  "imported": {
+    "edited": true,
+    "from": "operator-sheet",
+    "original_seq": 107,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "share",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "d1f0cf565b1a22c89ec86b99a6fb78dc9668ae4fb9484f49dd8e88a16ae05e92",
+  "recorded_at": "2026-12-04T16:56:00-05:00",
+  "reference": "20265225477; 20265225634; 20265226861",
+  "refers_to": {
+    "relation": "follows",
+    "seq": 91,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 105,
+  "signatures": [],
+  "source": "email",
+  "source_id": null,
+  "system": "Delaware Division of Corporations",
+  "time": "2026-12-04T16:30:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "email",
+  "writer": "operator/rachel"
+}

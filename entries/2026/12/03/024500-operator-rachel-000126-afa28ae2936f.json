@@ -1,0 +1,36 @@
+{
+  "action": "opened addComposeHash on Basescan with hash 9b892d6a filled in; never signed",
+  "agent": "Claude Cowork (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "afa28ae2936fd7f6499fbde3b1f2bf70d2623ba6fc19070f37f17e615eb65996",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 129,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "configure",
+  "operator": "rachel",
+  "outcome": "other",
+  "prev_entry_sha256": "387e07bdae50d62eec4f7f8cde48ea1c0311bda901d069081aa81b586104efeb",
+  "recorded_at": "2026-12-04T17:05:00-05:00",
+  "reference": null,
+  "refers_to": {
+    "relation": "follows",
+    "seq": 125,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 126,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "DstackApp 0x3e3b98d2063fe0568e0ad99763e49527023dac72 (Base)",
+  "time": "2026-12-02T21:45:00-05:00",
+  "time_quality": "estimated",
+  "type": "operator report",
+  "via": "Basescan, Chrome",
+  "writer": "operator/rachel"
+}

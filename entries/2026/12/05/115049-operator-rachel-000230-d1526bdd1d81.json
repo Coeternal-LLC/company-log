@@ -1,0 +1,36 @@
+{
+  "action": "deployed feature/decision-forms to staging; healthy; manager off because its keys are not set",
+  "agent": "GitHub Actions staging workflow",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "d1526bdd1d81acf11cd2f0025b209b6b8f7e3e1d260e5c8bd04fe507e33778fa",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 237,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "deploy",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "a11af8d7a9c0cc2cd56900f9a19a4749d1cd5358b4ce2c3d888bfeae64022249",
+  "recorded_at": "2026-12-05T06:52:00-05:00",
+  "reference": "staging-f9400cb",
+  "refers_to": {
+    "relation": "follows",
+    "seq": 229,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 230,
+  "signatures": [],
+  "source": "GitHub Actions",
+  "source_id": null,
+  "system": "director-office-staging CVM",
+  "time": "2026-12-05T06:50:49-05:00",
+  "time_quality": "exact",
+  "type": "operator report",
+  "via": "Phala CLI",
+  "writer": "operator/rachel"
+}

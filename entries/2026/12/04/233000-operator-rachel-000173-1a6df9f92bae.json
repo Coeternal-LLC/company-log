@@ -1,0 +1,36 @@
+{
+  "action": "entity search lists COETERNAL CREATOR LLC; formation time not shown",
+  "agent": "Claude Cowork (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "1a6df9f92baedc9e8d3035cf39b1e1b3516c1e5954cab7a512f75ff978caa9cd",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 180,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "read",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "341e129df976fb9a3bbc95c882ee0e69a76cf3a5fe5a20b108a9806cf085e312",
+  "recorded_at": "2026-12-04T18:31:00-05:00",
+  "reference": "file 10862280",
+  "refers_to": {
+    "relation": "follows",
+    "seq": 93,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 173,
+  "signatures": [],
+  "source": "Delaware entity search",
+  "source_id": null,
+  "system": "Delaware Division of Corporations",
+  "time": "2026-12-04T18:30:00-05:00",
+  "time_quality": "estimated",
+  "type": "operator report",
+  "via": "Delaware entity search, Claude browser",
+  "writer": "operator/rachel"
+}

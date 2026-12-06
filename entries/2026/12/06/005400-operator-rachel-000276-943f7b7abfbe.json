@@ -1,0 +1,36 @@
+{
+  "action": "paid test order 9a3feffcdac446d9 from the test buyer wallet",
+  "agent": "Claude Cowork (claude-opus-5-5)",
+  "amount": "1.00 USDC (testnet)",
+  "basis": "observed",
+  "entry_sha256": "943f7b7abfbe68628eb37c568e86ef3529adb90c18e6227ace9d67ab2a7df8e7",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 285,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "pay",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "c03354e441defd2a6fbf6d3dc9d38372382f6c0991b9e5d8a58c9d1461fe4933",
+  "recorded_at": "2026-12-05T20:00:00-05:00",
+  "reference": "0x2b2ca0c19d89d1aaa32e5fa865e9f349948c7cc0af1e8f0905acfd11881341c5",
+  "refers_to": {
+    "relation": "follows",
+    "seq": 275,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 276,
+  "signatures": [],
+  "source": "Base Sepolia",
+  "source_id": "block 67982611",
+  "system": "Base Sepolia",
+  "time": "2026-12-05T19:54:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "local key",
+  "writer": "operator/rachel"
+}

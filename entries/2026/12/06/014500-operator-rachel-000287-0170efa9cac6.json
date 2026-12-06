@@ -1,0 +1,36 @@
+{
+  "action": "claimed Base Sepolia test ETH from the Coinbase Developer Platform faucet to the staging treasury, derived in the TEE and named in the staging attestation",
+  "agent": "Claude Cowork (claude-opus-5-5)",
+  "amount": "0.0001 ETH (testnet)",
+  "basis": "observed",
+  "entry_sha256": "0170efa9cac690a947def11e86a52858fb65fbb169f05c22c6ba4d15ab030394",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 297,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "transfer",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "e893905d78d22ee08711033340d6ca8017f938df3c26b5c942297dcf84f53ea3",
+  "recorded_at": "2026-12-05T20:52:00-05:00",
+  "reference": "0xa1fE11E6f1E82ea5d2d955221cD8ab618F9BF12e",
+  "refers_to": {
+    "relation": "follows",
+    "seq": 286,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 287,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "Base Sepolia",
+  "time": "2026-12-05T20:45:00-05:00",
+  "time_quality": "estimated",
+  "type": "operator report",
+  "via": "built-in browser, portal.cdp.coinbase.com",
+  "writer": "operator/rachel"
+}

@@ -1,0 +1,33 @@
+{
+  "action": "created MCD account in Rachel's name",
+  "agent": null,
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "7caeb910ef1a8980e6273c2f85ded9cfa727398b4932235d0cc0133542ee2781",
+  "evidence": null,
+  "imported": {
+    "edited": true,
+    "from": "operator-sheet",
+    "original_seq": 83,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "create",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "589dfb2aeaef21e121ab11c053f26f846f6743f23d20027c6ed345bf2f9b031d",
+  "recorded_at": "2026-12-04T16:30:00-05:00",
+  "reference": null,
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 83,
+  "signatures": [],
+  "source": "email notification",
+  "source_id": null,
+  "system": "Harvard Business Services",
+  "time": "2026-12-04T05:18:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "delawareinc.com",
+  "writer": "operator/rachel"
+}

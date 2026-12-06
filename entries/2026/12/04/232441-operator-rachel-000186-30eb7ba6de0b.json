@@ -1,0 +1,36 @@
+{
+  "action": "CVM updated to compose 22ce8082 and healthy; callers claude and rachel",
+  "agent": "GitHub Actions ship workflow",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "30eb7ba6de0b0f2269a16a7360f9c4ac83dd68bd89cdbd58d2e4cf6a149e6e04",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 193,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "deploy",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "a1fe71697b57e10605a1ce4622b676a55191077baa05b601dd05300eb941d903",
+  "recorded_at": "2026-12-04T18:31:00-05:00",
+  "reference": "compose hash 22ce8082",
+  "refers_to": {
+    "relation": "follows",
+    "seq": 180,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 186,
+  "signatures": [],
+  "source": "GitHub Actions",
+  "source_id": "run 47442596843",
+  "system": "Phala Cloud coeternal-spirit",
+  "time": "2026-12-04T18:24:41-05:00",
+  "time_quality": "exact",
+  "type": "operator report",
+  "via": "Phala CLI 1.2.9",
+  "writer": "operator/rachel"
+}

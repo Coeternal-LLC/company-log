@@ -1,0 +1,36 @@
+{
+  "action": "staging office issued certificate serial 1 of 10 for order 9a3feffcdac446d9; inscription withheld, commitment public",
+  "agent": "director-office-staging CVM",
+  "amount": "1.00 USDC (testnet)",
+  "basis": "observed",
+  "entry_sha256": "32e9380f549e9788e6a0140edb107468521e01eaffe5472078b2bffe9650ddfd",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 286,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "sign",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "943f7b7abfbe68628eb37c568e86ef3529adb90c18e6227ace9d67ab2a7df8e7",
+  "recorded_at": "2026-12-05T20:00:00-05:00",
+  "reference": "c050eb0e8b9620c7077dec4d5ea831a475ae99fe96c16157cefcf29dd8d9d20a",
+  "refers_to": {
+    "relation": "follows",
+    "seq": 276,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 277,
+  "signatures": [],
+  "source": "staging log",
+  "source_id": "seq 78",
+  "system": "director-office-staging CVM",
+  "time": "2026-12-05T19:54:30-05:00",
+  "time_quality": "estimated",
+  "type": "operator report",
+  "via": "shop watcher",
+  "writer": "operator/rachel"
+}

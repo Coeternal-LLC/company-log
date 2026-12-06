@@ -1,0 +1,32 @@
+{
+  "action": "began registered agent order; Rachel as contact",
+  "agent": null,
+  "amount": null,
+  "basis": "reported",
+  "entry_sha256": "616510e43e063c4748f4f042c5ccf88459ffeb45f317006fc5b8b591fb57cf40",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 77,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "create",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "04c20a6321f58fa71c74b081b6f4f6ffe7079b14944abd776c2be47b825bde8d",
+  "recorded_at": "2026-12-04T13:25:00-05:00",
+  "reference": null,
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 77,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "Harvard Business Services",
+  "time": "2026-12-04T05:00:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "delawareinc.com",
+  "writer": "operator/rachel"
+}

@@ -1,0 +1,32 @@
+{
+  "action": "staging board review: Director retained the manager",
+  "agent": "Claude Code (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "fa11adfec87b9f99a398b928e530f1f68d487900abf59e7461a9b70de2e2abb7",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 350,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "run",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "cd9082e24f6f2f2f97c4bf3607a49cf535c659dbc0692bbc20439b1e1022461a",
+  "recorded_at": "2026-12-06T14:44:00-05:00",
+  "reference": "staging seq 142-143",
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 340,
+  "signatures": [],
+  "source": "GitHub Actions",
+  "source_id": "run 47690361229",
+  "system": "director-office-staging CVM",
+  "time": "2026-12-06T14:17:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "GitHub Actions manager workflow",
+  "writer": "operator/rachel"
+}

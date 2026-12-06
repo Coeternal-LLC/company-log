@@ -1,0 +1,36 @@
+{
+  "action": "sent ETH from Coinbase to the production anchor account; not yet arrived on Base or Ethereum at 20:11",
+  "agent": null,
+  "amount": null,
+  "basis": "reported",
+  "entry_sha256": "4796ebd7da720cbe85ac0a078943ce64aecce3af39e6d37e50367baccaf12d5f",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 222,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "transfer",
+  "operator": "rachel",
+  "outcome": "pending",
+  "prev_entry_sha256": "16bdc775e1570bf5757bbeb8ef251bacfeccb55fb641819e2ef5740418054926",
+  "recorded_at": "2026-12-04T20:12:00-05:00",
+  "reference": null,
+  "refers_to": {
+    "relation": "follows",
+    "seq": 213,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 215,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "anchor account 0x72E5172b1715aF8C4760606428D68052a37F5CB6",
+  "time": "2026-12-04T19:58:00-05:00",
+  "time_quality": "estimated",
+  "type": "operator report",
+  "via": "Coinbase",
+  "writer": "operator/rachel"
+}

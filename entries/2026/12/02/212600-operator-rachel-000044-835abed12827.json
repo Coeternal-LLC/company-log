@@ -1,0 +1,32 @@
+{
+  "action": "removed log entries before 13:34",
+  "agent": null,
+  "amount": null,
+  "basis": "reported",
+  "entry_sha256": "835abed12827cea8ea52af015ad54597c422987cc834e2a47835cd002280a9b4",
+  "evidence": null,
+  "imported": {
+    "from": "operator-log",
+    "original_seq": 44,
+    "original_sha256": "f29f3d06105b9f8f825bb6da54ec12435bd55e294a67f665cfd53b0963a61dc1"
+  },
+  "kind": "action",
+  "operation": "delete",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "9f50bb5c53070cc6c5d152a03ddd902cd1142211aa0b2e5ed578669b702e31c6",
+  "recorded_at": "2026-12-02T19:31:31-05:00",
+  "reference": null,
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 44,
+  "signatures": null,
+  "source": "conversation",
+  "source_id": null,
+  "system": "shared drive Coeternal",
+  "time": "2026-12-02T16:26:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "Google Docs",
+  "writer": "operator/rachel"
+}

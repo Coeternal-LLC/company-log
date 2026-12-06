@@ -1,0 +1,36 @@
+{
+  "action": "opened PR #10 into feature/office-records (not merged)",
+  "agent": "Claude Code (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "a023c041ad7f456795e369100dd6e6431c9caa5b8ef16cac56037333de272cec",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 302,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "create",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "a2d2d37c5f7deff8a7a759b4e47e890dc43c81f9aed9943dca57a9ac95313170",
+  "recorded_at": "2026-12-05T20:28:00-05:00",
+  "reference": "PR #10",
+  "refers_to": {
+    "relation": "follows",
+    "seq": 289,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 292,
+  "signatures": [],
+  "source": "GitHub",
+  "source_id": "10",
+  "system": "Coeternal-LLC/director-office",
+  "time": "2026-12-05T20:26:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "GitHub API",
+  "writer": "operator/rachel"
+}

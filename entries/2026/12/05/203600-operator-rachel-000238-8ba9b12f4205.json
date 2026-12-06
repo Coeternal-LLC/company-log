@@ -1,0 +1,36 @@
+{
+  "action": "pushed notice on listings and certificates (sample, testnet only, no value, no rights) to feature/certificate",
+  "agent": "Claude Cowork (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "8ba9b12f42058b0d4599bd21f273462aad7dc26b57a61bf7898bc87c05813775",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 245,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "update",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "4dacf8319396ec2267fda4554607197f6a336efddf3839482a189b0f2007ec90",
+  "recorded_at": "2026-12-05T15:45:00-05:00",
+  "reference": "Coeternal-LLC/director-office@49dc52b",
+  "refers_to": {
+    "relation": "follows",
+    "seq": 237,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 238,
+  "signatures": [],
+  "source": "GitHub",
+  "source_id": "feature/certificate",
+  "system": "Coeternal-LLC/director-office",
+  "time": "2026-12-05T15:36:00-05:00",
+  "time_quality": "estimated",
+  "type": "operator report",
+  "via": "git push",
+  "writer": "operator/rachel"
+}

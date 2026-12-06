@@ -1,0 +1,36 @@
+{
+  "action": "opened PR #7 into main (not merged); CI test and build passed, deploy skipped",
+  "agent": "Claude Code (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "3c3c6a10e23fe436422ac9a61f4f38d61e966948241e7cbf19073c46992bcd1d",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 255,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "create",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "92d7168044a630588cee5cd56c3260a8f69c63ae3dd2c90a72e9533b880bdaa1",
+  "recorded_at": "2026-12-05T16:30:00-05:00",
+  "reference": "PR #7",
+  "refers_to": {
+    "relation": "follows",
+    "seq": 246,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 247,
+  "signatures": [],
+  "source": "GitHub API",
+  "source_id": "created_at",
+  "system": "Coeternal-LLC/director-office",
+  "time": "2026-12-05T16:28:12-05:00",
+  "time_quality": "exact",
+  "type": "operator report",
+  "via": "GitHub API",
+  "writer": "operator/rachel"
+}

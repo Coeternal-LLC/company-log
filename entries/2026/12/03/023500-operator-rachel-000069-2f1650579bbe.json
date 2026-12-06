@@ -1,0 +1,32 @@
+{
+  "action": "searched Delaware entity names for COETERNAL; one result, COETERNAL, INC.",
+  "agent": "Claude Cowork (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "2f1650579bbed9624508e67960da1fabd7b1a73afae1bb7cd9fa564aa9ee23a5",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 69,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "read",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "a0dfd02efb1bff4df3b72bb3b12b0a19ecb5a32869e8273277d00e5d4e9c23fc",
+  "recorded_at": "2026-12-04T13:25:00-05:00",
+  "reference": "file 10294804",
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 69,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "Delaware Division of Corporations",
+  "time": "2026-12-02T21:35:00-05:00",
+  "time_quality": "estimated",
+  "type": "operator report",
+  "via": "Delaware entity search, Claude browser",
+  "writer": "operator/rachel"
+}

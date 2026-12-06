@@ -1,0 +1,36 @@
+{
+  "action": "deploy step reported CVM operation 9740ac5a failed after finality; CVM nevertheless updated to compose 8ec64378 and healthy",
+  "agent": "GitHub Actions ship workflow",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "c6bc263693be10ecfee3232dde35f4f8b73aeae803204fd2171bb95cd2a7a39c",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 167,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "deploy",
+  "operator": "rachel",
+  "outcome": "other",
+  "prev_entry_sha256": "c3c530101b46c520739d552c29368603e0b46032d63ecc84ba36eefc8f6762a8",
+  "recorded_at": "2026-12-04T17:15:00-05:00",
+  "reference": null,
+  "refers_to": {
+    "relation": "follows",
+    "seq": 161,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 164,
+  "signatures": [],
+  "source": "GitHub Actions",
+  "source_id": "run 47432116639",
+  "system": "Phala Cloud coeternal-spirit",
+  "time": "2026-12-04T17:12:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "Phala CLI 1.2.9",
+  "writer": "operator/rachel"
+}

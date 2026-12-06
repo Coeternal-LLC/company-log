@@ -1,0 +1,36 @@
+{
+  "action": "placed test order 9a3feffcdac446d9 for Sample Certificate with a private inscription; office derived pay-to address 0x530b91282C3a6F139901b0f056269d0FA646c86f",
+  "agent": "Claude Cowork (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "c03354e441defd2a6fbf6d3dc9d38372382f6c0991b9e5d8a58c9d1461fe4933",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 284,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "create",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "9bcc4d7d3ca4e3ab3b3d08f0f1662378f424e3d711d6e861602778c9e174c7f1",
+  "recorded_at": "2026-12-05T20:00:00-05:00",
+  "reference": "9a3feffcdac446d9",
+  "refers_to": {
+    "relation": "follows",
+    "seq": 272,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 275,
+  "signatures": [],
+  "source": "staging log",
+  "source_id": "seq 77",
+  "system": "director-office-staging CVM",
+  "time": "2026-12-05T19:53:05-05:00",
+  "time_quality": "exact",
+  "type": "operator report",
+  "via": "POST /shop/orders",
+  "writer": "operator/rachel"
+}

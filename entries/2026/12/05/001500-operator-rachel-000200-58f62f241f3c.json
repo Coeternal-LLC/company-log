@@ -1,0 +1,32 @@
+{
+  "action": "created Increase sandbox account for Coeternal Word LLC",
+  "agent": null,
+  "amount": null,
+  "basis": "reported",
+  "entry_sha256": "58f62f241f3cb10fc700cac496ca0a92b0f388e304a9159da7b32a435b297c95",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 207,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "create",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "46dec0889a4201a461d128478b77d9fac3ea2f65c2b9703062d9c932870a66e8",
+  "recorded_at": "2026-12-04T19:17:00-05:00",
+  "reference": null,
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 200,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "Increase",
+  "time": "2026-12-04T19:15:00-05:00",
+  "time_quality": "estimated",
+  "type": "operator report",
+  "via": "increase.com",
+  "writer": "operator/rachel"
+}

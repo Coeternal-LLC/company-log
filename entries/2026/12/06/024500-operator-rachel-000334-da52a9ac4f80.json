@@ -1,0 +1,36 @@
+{
+  "action": "dispatched the first health check run: both offices up, no down issues opened, label down created; check now on GitHub's 15 minute schedule in ledger",
+  "agent": "Claude Cowork (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "da52a9ac4f8084893f6c8052af1d8e7705645878556a1297bd665379f6e78552",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 344,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "run",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "60937c83391dbc5f23e1f36f742e3b0404bcb2e8910fce56188f5a735c129f21",
+  "recorded_at": "2026-12-05T21:49:00-05:00",
+  "reference": null,
+  "refers_to": {
+    "relation": "follows",
+    "seq": 333,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 334,
+  "signatures": [],
+  "source": "GitHub",
+  "source_id": "health.yml run 2026-12-06T02:45:46Z",
+  "system": "Coeternal-LLC/ledger",
+  "time": "2026-12-05T21:45:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "GitHub Actions health workflow",
+  "writer": "operator/rachel"
+}

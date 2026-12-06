@@ -1,0 +1,32 @@
+{
+  "action": "clicked Deploy; CVM director created on prod5, awaiting on-chain finality",
+  "agent": "Claude Cowork (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "54131dd23c92d4f5b653434891022869fa6c07d1305f5b72e50d8033557b7038",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 124,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "deploy",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "24e8be88fbbeca9b9865ed97b15dfbe80669435ffd0a94e2c92bbf1326f3f71d",
+  "recorded_at": "2026-12-04T17:05:00-05:00",
+  "reference": "rev 86a03bda",
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 121,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "Phala Cloud coeternal-spirit",
+  "time": "2026-12-02T21:12:00-05:00",
+  "time_quality": "estimated",
+  "type": "operator report",
+  "via": "Phala dashboard, Chrome",
+  "writer": "operator/rachel"
+}

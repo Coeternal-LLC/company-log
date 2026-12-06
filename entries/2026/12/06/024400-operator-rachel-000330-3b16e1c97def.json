@@ -1,0 +1,36 @@
+{
+  "action": "re-pinned company-log mirror to director-office 506005c, dry-ran it against production (nothing new, no leaks, 8 entries verify with signatures), merged company-log PR #2",
+  "agent": "Claude Code (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "3b16e1c97defe2a2a6bda5cacec2908ba67e139d126160857735438439dcb2a1",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 340,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "approve",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "bf7f0ee696e0b2039f238b80cb302547cfd53fa5736e900c2fabc28eab37de48",
+  "recorded_at": "2026-12-05T21:45:00-05:00",
+  "reference": "Coeternal-LLC/company-log@11fc2e8",
+  "refers_to": {
+    "relation": "follows",
+    "seq": 329,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 330,
+  "signatures": [],
+  "source": "GitHub",
+  "source_id": "PR #2",
+  "system": "Coeternal-LLC/company-log",
+  "time": "2026-12-05T21:44:00-05:00",
+  "time_quality": "estimated",
+  "type": "operator report",
+  "via": "git push; GitHub API",
+  "writer": "operator/rachel"
+}

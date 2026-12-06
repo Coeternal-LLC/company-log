@@ -1,0 +1,37 @@
+{
+  "action": "emailed corrected Coeternal Spirit LLC certificate of formation",
+  "agent": null,
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "1418d372f25efbd6b032e72482ccd9f5309260b3f49b67e3d464d429db106e7d",
+  "evidence": null,
+  "imported": {
+    "edited": true,
+    "from": "operator-sheet",
+    "original_seq": 109,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "publish",
+  "operator": "rachel",
+  "outcome": "pending",
+  "prev_entry_sha256": "de1e29676f681c64055da2a986dda3a8a948df8b297d8ace67eb5bd26d7baf95",
+  "recorded_at": "2026-12-04T16:56:00-05:00",
+  "reference": "20265226861",
+  "refers_to": {
+    "relation": "follows",
+    "seq": 97,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 106,
+  "signatures": [],
+  "source": "email",
+  "source_id": null,
+  "system": "Delaware Division of Corporations",
+  "time": "2026-12-04T16:48:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "email",
+  "writer": "operator/rachel"
+}

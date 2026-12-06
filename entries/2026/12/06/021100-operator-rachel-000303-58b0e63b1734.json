@@ -1,0 +1,36 @@
+{
+  "action": "removed the temporary observe-trial workflow from feature/availability and added README section",
+  "agent": "Claude Code (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "58b0e63b1734476e650bf7f34abaf314ea9bdd56c6a51f19f997cd00370ade05",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 313,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "update",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "153b89693bf7030c93ae28e3c836158afb9726775e5870da159eb40bd622ac92",
+  "recorded_at": "2026-12-05T21:24:00-05:00",
+  "reference": "Coeternal-LLC/director-office@6c4d895",
+  "refers_to": {
+    "relation": "follows",
+    "seq": 297,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 303,
+  "signatures": [],
+  "source": "GitHub",
+  "source_id": "feature/availability",
+  "system": "Coeternal-LLC/director-office",
+  "time": "2026-12-05T21:11:00-05:00",
+  "time_quality": "estimated",
+  "type": "operator report",
+  "via": "git push",
+  "writer": "operator/rachel"
+}

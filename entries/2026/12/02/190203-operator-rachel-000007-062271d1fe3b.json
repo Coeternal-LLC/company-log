@@ -1,0 +1,32 @@
+{
+  "action": "committed Director service locally",
+  "agent": "Claude Cowork (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "062271d1fe3b37f71fce84d791c53e818c8efaa6a60a87b628a9375ebccc547e",
+  "evidence": null,
+  "imported": {
+    "from": "operator-log",
+    "original_seq": 7,
+    "original_sha256": "9d8f7b1f2a2da1d91bf6bdc95ddb85b01be8cd999e9591137aec635252d7ac68"
+  },
+  "kind": "action",
+  "operation": "create",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "c666986a963190d5066539420e3497377a11be73e7a2a32c46a19ce8f600a10c",
+  "recorded_at": "2026-12-02T19:31:31-05:00",
+  "reference": "Coeternal-LLC/director@2c587c1",
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 7,
+  "signatures": null,
+  "source": "git",
+  "source_id": "2c587c1",
+  "system": "Coeternal-LLC/director",
+  "time": "2026-12-02T14:02:03-05:00",
+  "time_quality": "exact",
+  "type": "operator report",
+  "via": "Claude workspace",
+  "writer": "operator/rachel"
+}

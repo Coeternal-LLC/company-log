@@ -1,0 +1,36 @@
+{
+  "action": "opened company-log PR #2 (not merged): mirror records availability and copies private files",
+  "agent": "Claude Code (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "9c9bb5900e41f17efd26666ee138acb8d67ebbc8e22350d93a7070727141a17e",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 308,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "create",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "0844cb8b8aab20b95b7455d901d23cb600ab882ceebbbebb248d9edc8e07bb10",
+  "recorded_at": "2026-12-05T21:15:00-05:00",
+  "reference": "PR #2",
+  "refers_to": {
+    "relation": "follows",
+    "seq": 297,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 298,
+  "signatures": [],
+  "source": "GitHub",
+  "source_id": "2",
+  "system": "Coeternal-LLC/company-log",
+  "time": "2026-12-05T21:13:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "GitHub API",
+  "writer": "operator/rachel"
+}

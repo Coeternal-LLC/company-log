@@ -1,0 +1,36 @@
+{
+  "action": "staging office swept order 9a3feffcdac446d9 into the treasury with a transfer authorization signed by the order address and submitted by the treasury; verified on chain: order address 0, treasury 1.00 USDC",
+  "agent": "director-office-staging CVM",
+  "amount": "1.00 USDC (testnet)",
+  "basis": "observed",
+  "entry_sha256": "8ed6114c6a2b3123f28de853cd4d726c04ee875f819c2181a5845ba36c7babaa",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 298,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "transfer",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "0170efa9cac690a947def11e86a52858fb65fbb169f05c22c6ba4d15ab030394",
+  "recorded_at": "2026-12-05T20:52:00-05:00",
+  "reference": "0xf9fb7edaee4531fd34611455ad4c51d410c8263625723de81a15579f9d554399",
+  "refers_to": {
+    "relation": "follows",
+    "seq": 287,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 288,
+  "signatures": [],
+  "source": "staging log",
+  "source_id": "seq 89, seq 90",
+  "system": "Base Sepolia",
+  "time": "2026-12-05T20:47:00-05:00",
+  "time_quality": "estimated",
+  "type": "operator report",
+  "via": "shop sweep",
+  "writer": "operator/rachel"
+}

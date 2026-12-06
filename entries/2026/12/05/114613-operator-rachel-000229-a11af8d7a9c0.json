@@ -1,0 +1,36 @@
+{
+  "action": "pushed branch feature/decision-forms from base: board reviews filed as tool calls (retain_manager, replace_manager, defer_review), decision recorded in output.decision",
+  "agent": "Claude Cowork (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "a11af8d7a9c0cc2cd56900f9a19a4749d1cd5358b4ce2c3d888bfeae64022249",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 236,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "create",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "d345db22478aa6513532e32c017f4f84559663fdd659e658afb65b2934805432",
+  "recorded_at": "2026-12-05T06:52:00-05:00",
+  "reference": "Coeternal-LLC/director-office@f9400cb",
+  "refers_to": {
+    "relation": "follows",
+    "seq": 227,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 229,
+  "signatures": [],
+  "source": "GitHub",
+  "source_id": null,
+  "system": "Coeternal-LLC/director-office",
+  "time": "2026-12-05T06:46:13-05:00",
+  "time_quality": "exact",
+  "type": "operator report",
+  "via": "git push",
+  "writer": "operator/rachel"
+}

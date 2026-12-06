@@ -1,0 +1,36 @@
+{
+  "action": "stopped further health check rollout in ledger (no Cloudflare scheduler target, no GitHub Pages) since ledger is to be folded into company-log; check left running in ledger until moved",
+  "agent": null,
+  "amount": null,
+  "basis": "reported",
+  "entry_sha256": "a06d471e4c877ec0aee236c2cd224fe251f7ceb8c36e0c6afb56b6cbf91a3ef5",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 345,
+    "original_sha256": null
+  },
+  "kind": "decision",
+  "operation": "cancel",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "da52a9ac4f8084893f6c8052af1d8e7705645878556a1297bd665379f6e78552",
+  "recorded_at": "2026-12-05T21:49:00-05:00",
+  "reference": null,
+  "refers_to": {
+    "relation": "follows",
+    "seq": 334,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 335,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "Coeternal-LLC/ledger",
+  "time": "2026-12-05T21:46:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "Claude chat",
+  "writer": "operator/rachel"
+}

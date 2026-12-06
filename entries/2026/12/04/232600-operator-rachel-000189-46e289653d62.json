@@ -1,0 +1,36 @@
+{
+  "action": "verified company log entries 0 to 5 with both signatures; seq 4 records caller claude; an unknown token is refused (HTTP 401)",
+  "agent": "Claude Cowork (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "46e289653d62771c4a7f7f87a8b17ed7822945bb31ae31bf6b143ffd11698732",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 196,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "read",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "cd8ce491c3d01692c77f5fbfce29d038af8ee38dee2c76478c20efdc7db1e89a",
+  "recorded_at": "2026-12-04T18:31:00-05:00",
+  "reference": null,
+  "refers_to": {
+    "relation": "follows",
+    "seq": 188,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 189,
+  "signatures": [],
+  "source": "company log",
+  "source_id": "seq 0 to 5",
+  "system": "director-office CVM",
+  "time": "2026-12-04T18:26:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "cmd/verify",
+  "writer": "operator/rachel"
+}

@@ -1,0 +1,32 @@
+{
+  "action": "verified company log entry 0 (startup attestation) with both signatures against the running office",
+  "agent": "Claude Cowork (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "6fbe6e700a73ca71827d473a5fe83f569985745c3632d87fb8c9c2781bf8d063",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 168,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "read",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "c6bc263693be10ecfee3232dde35f4f8b73aeae803204fd2171bb95cd2a7a39c",
+  "recorded_at": "2026-12-04T17:15:00-05:00",
+  "reference": "006c33aff2e7af2ee6a257687b4229297c419adee0fead264639fb3d4e7a210c",
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 165,
+  "signatures": [],
+  "source": "company log",
+  "source_id": "seq 0",
+  "system": "director-office CVM",
+  "time": "2026-12-04T17:13:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "cmd/verify",
+  "writer": "operator/rachel"
+}

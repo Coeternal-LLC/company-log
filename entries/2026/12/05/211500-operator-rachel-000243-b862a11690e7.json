@@ -1,0 +1,32 @@
+{
+  "action": "decided: browser work reuses sessions; the office logs in once, keeps the cookies in its encrypted storage, and opens browser sessions with them loaded; the model gets fixed browsing tools only",
+  "agent": null,
+  "amount": null,
+  "basis": "reported",
+  "entry_sha256": "b862a11690e7f84dd24ecf60b111cba3dfc71c7bff042baf19488e30f3a7868f",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 251,
+    "original_sha256": null
+  },
+  "kind": "decision",
+  "operation": "decide",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "5ca6f834b3512506ae97c37ad49bff157482e6648590c5f71343697cee1d1bb0",
+  "recorded_at": "2026-12-05T16:22:00-05:00",
+  "reference": null,
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 243,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "company design",
+  "time": "2026-12-05T16:15:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "Claude chat",
+  "writer": "operator/rachel"
+}

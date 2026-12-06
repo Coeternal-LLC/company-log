@@ -1,0 +1,32 @@
+{
+  "action": "read coeternal-cron Worker source, schedule, deployments and account audit log",
+  "agent": "Claude Code (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "5ca6f834b3512506ae97c37ad49bff157482e6648590c5f71343697cee1d1bb0",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 249,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "read",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "7123123e7895192881a981594718ff53f6eafb8be59d9c2854b8ab4fbaf7c235",
+  "recorded_at": "2026-12-05T16:22:00-05:00",
+  "reference": null,
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 242,
+  "signatures": [],
+  "source": "Cloudflare",
+  "source_id": null,
+  "system": "Cloudflare",
+  "time": "2026-12-05T16:17:00-05:00",
+  "time_quality": "estimated",
+  "type": "operator report",
+  "via": "Cloudflare API",
+  "writer": "operator/rachel"
+}

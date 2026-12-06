@@ -1,0 +1,36 @@
+{
+  "action": "retried staging workflow on feature/certificate; CVM found stopped, update accepted, office not healthy within the check window",
+  "agent": "Claude Cowork (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "91fd225973fda57314f6a7d2ffa8316913daf737870a4598150c4c235a23be1e",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 273,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "deploy",
+  "operator": "rachel",
+  "outcome": "failure",
+  "prev_entry_sha256": "58ede25e4ac666c5a0d2e556561c09702b2b7e4c56c6976034379f7677f88d61",
+  "recorded_at": "2026-12-05T17:18:00-05:00",
+  "reference": null,
+  "refers_to": {
+    "relation": "follows",
+    "seq": 263,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 264,
+  "signatures": [],
+  "source": "GitHub Actions",
+  "source_id": "run 47574269183",
+  "system": "director-office-staging CVM",
+  "time": "2026-12-05T16:59:29-05:00",
+  "time_quality": "exact",
+  "type": "operator report",
+  "via": "GitHub Actions staging workflow",
+  "writer": "operator/rachel"
+}

@@ -1,0 +1,36 @@
+{
+  "action": "started staging workflow on feature/certificate; manager on (google/gemini-4-carbon) with the certificate toolset",
+  "agent": "Claude Cowork (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "073778fb6a26af19e68240464b70a43998151e3d85981e491c42a997f01194e9",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 266,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "run",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "5e9e12968bca21bf76dca0ad853303ea96269eb38a26c83d76d802177d5c8189",
+  "recorded_at": "2026-12-05T16:52:00-05:00",
+  "reference": null,
+  "refers_to": {
+    "relation": "follows",
+    "seq": 256,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 257,
+  "signatures": [],
+  "source": "GitHub Actions",
+  "source_id": "run 47573090681",
+  "system": "director-office-staging CVM",
+  "time": "2026-12-05T16:47:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "GitHub Actions staging workflow",
+  "writer": "operator/rachel"
+}

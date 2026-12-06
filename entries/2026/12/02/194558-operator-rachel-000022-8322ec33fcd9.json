@@ -1,0 +1,32 @@
+{
+  "action": "sent ETH from operator's personal wallet to owner wallet",
+  "agent": null,
+  "amount": "0.00149227 ETH",
+  "basis": "observed",
+  "entry_sha256": "8322ec33fcd909527c75ec929d1f10d71937a510ae562d29a783b3c78b5b8420",
+  "evidence": null,
+  "imported": {
+    "from": "operator-log",
+    "original_seq": 22,
+    "original_sha256": "30f4faef5e5e4667f6ee251b8436435291e08c4c07d9911b9e4cfa477fff0a83"
+  },
+  "kind": "action",
+  "operation": "transfer",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "b1338ff832df355a6814250457be374823e32b4312463bfab2f59b823eb61813",
+  "recorded_at": "2026-12-02T19:31:31-05:00",
+  "reference": "0x8dbb24bba4866ff81bc9660751ab2065a50fddf5c3418381d90b6b872faae769",
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 22,
+  "signatures": null,
+  "source": "Base",
+  "source_id": "0x8dbb24bba4866ff81bc9660751ab2065a50fddf5c3418381d90b6b872faae769",
+  "system": "Base",
+  "time": "2026-12-02T14:45:58-05:00",
+  "time_quality": "exact",
+  "type": "operator report",
+  "via": "wallet app",
+  "writer": "operator/rachel"
+}

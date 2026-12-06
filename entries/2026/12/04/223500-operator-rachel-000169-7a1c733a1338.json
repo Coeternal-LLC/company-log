@@ -1,0 +1,32 @@
+{
+  "action": "decided: named callers for the Director, each with its own token known to the office only by hash; Claude gets its own; scheduled runs started from an outside clock",
+  "agent": null,
+  "amount": null,
+  "basis": "reported",
+  "entry_sha256": "7a1c733a1338e6227b616068c96f085a6fd791f6c1506ddd4401cf521d88f3af",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 172,
+    "original_sha256": null
+  },
+  "kind": "decision",
+  "operation": "decide",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "e0715107673e8c5f73416575042b6e48856d1ceb65966647461c806d10b2aea0",
+  "recorded_at": "2026-12-04T17:45:00-05:00",
+  "reference": null,
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 169,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "company design",
+  "time": "2026-12-04T17:35:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "Claude chat",
+  "writer": "operator/rachel"
+}

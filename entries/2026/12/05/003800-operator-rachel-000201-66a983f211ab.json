@@ -1,0 +1,32 @@
+{
+  "action": "drafted Coeternal Trust Agreement: revocable directed trust, settlor Coeternal Creator LLC, trustee Coeternal Word LLC, DC administration",
+  "agent": "Claude Cowork (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "66a983f211ab6070368f4fe9b935d681fef21c36a2ad332ead12c33bb24b46da",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 208,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "create",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "58f62f241f3cb10fc700cac496ca0a92b0f388e304a9159da7b32a435b297c95",
+  "recorded_at": "2026-12-04T19:52:00-05:00",
+  "reference": "claude.ai/artifact/WfC8kbkFc9poXVywrRBw3J",
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 201,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "Claude Docs",
+  "time": "2026-12-04T19:38:00-05:00",
+  "time_quality": "estimated",
+  "type": "operator report",
+  "via": "Claude Docs",
+  "writer": "operator/rachel"
+}

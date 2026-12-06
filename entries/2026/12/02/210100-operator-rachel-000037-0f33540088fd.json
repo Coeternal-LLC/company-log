@@ -1,0 +1,32 @@
+{
+  "action": "deployed CVM director: Base KMS, tdx.small, 40 GB, dstack 0.6.5, event log v1, public logs, public system info, public TCB info, secure time, Trust Center",
+  "agent": null,
+  "amount": null,
+  "basis": "reported",
+  "entry_sha256": "0f33540088fd388fa408aeef58dd8f126c93f354c465b3a357572c5e8a17162b",
+  "evidence": null,
+  "imported": {
+    "from": "operator-log",
+    "original_seq": 37,
+    "original_sha256": "c8d55961e8aa762a9a4ebe460881ff0aaa101ab85eda3abd421e9d9278c089d5"
+  },
+  "kind": "action",
+  "operation": "deploy",
+  "operator": "rachel",
+  "outcome": "pending",
+  "prev_entry_sha256": "dcb34ac7f770117f7d35474bc865b3e00172771188fdbd30120a2ca84144bcf0",
+  "recorded_at": "2026-12-02T19:31:31-05:00",
+  "reference": null,
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 37,
+  "signatures": null,
+  "source": "conversation",
+  "source_id": null,
+  "system": "Phala workspace coeternal-spirit",
+  "time": "2026-12-02T16:01:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "Phala dashboard, Chrome",
+  "writer": "operator/rachel"
+}

@@ -1,0 +1,36 @@
+{
+  "action": "called the staging Director as caller claude through the decide workflow: authorize Sample Certificate, 100 cents, supply 10; decision authorize, with conditions",
+  "agent": "Claude Cowork (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "4dacf8319396ec2267fda4554607197f6a336efddf3839482a189b0f2007ec90",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 244,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "run",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "17cd5c1aa3136bf17c3763b2a9d00e352d88ea48e218bf1df43f2e824ecc3d50",
+  "recorded_at": "2026-12-05T15:45:00-05:00",
+  "reference": "rcpt-a6421ae0553af51edc6070a7",
+  "refers_to": {
+    "relation": "follows",
+    "seq": 236,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 237,
+  "signatures": [],
+  "source": "staging log",
+  "source_id": "seq 36, seq 37",
+  "system": "director-office-staging CVM",
+  "time": "2026-12-05T15:31:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "GitHub Actions decide workflow",
+  "writer": "operator/rachel"
+}

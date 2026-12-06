@@ -1,0 +1,36 @@
+{
+  "action": "sent the staging Director the boot-time key delivery answer, the public-log confirmation, and a correction (manager bank access includes capped transfer); decision: answer sufficient as explanation, four requirements before mainnet",
+  "agent": "Claude Cowork (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "7fe7fc563f448ce05048a0b2d8e70868ec4cf1bb71fbedfacd1cf396bccb0483",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 326,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "run",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "7c6b600d74b77e8210a7e5e3fecd0363715a626d58f315cbefb1561b2922050f",
+  "recorded_at": "2026-12-05T21:55:00-05:00",
+  "reference": null,
+  "refers_to": {
+    "relation": "follows",
+    "seq": 315,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 316,
+  "signatures": [],
+  "source": "staging log",
+  "source_id": "seq 114, seq 115",
+  "system": "director-office-staging CVM",
+  "time": "2026-12-05T21:48:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "GitHub Actions decide workflow",
+  "writer": "operator/rachel"
+}

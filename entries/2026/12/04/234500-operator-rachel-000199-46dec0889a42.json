@@ -1,0 +1,36 @@
+{
+  "action": "deleted repo-level secret DEPLOY_PRIVATE_KEY (now only in the production environment) and the downloaded key file",
+  "agent": null,
+  "amount": null,
+  "basis": "reported",
+  "entry_sha256": "46dec0889a4201a461d128478b77d9fac3ea2f65c2b9703062d9c932870a66e8",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 206,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "delete",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "72b4875e7780260f635d28dcafe648b2089f889b33781ebf7ce58a5cd7df8393",
+  "recorded_at": "2026-12-04T18:47:00-05:00",
+  "reference": null,
+  "refers_to": {
+    "relation": "follows",
+    "seq": 185,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 199,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "Coeternal-LLC/director-office",
+  "time": "2026-12-04T18:45:00-05:00",
+  "time_quality": "estimated",
+  "type": "operator report",
+  "via": "GitHub web",
+  "writer": "operator/rachel"
+}

@@ -1,0 +1,32 @@
+{
+  "action": "renamed repo director to director-office",
+  "agent": "Claude Cowork (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "9e52bcd2773f900a6b97292957e4ade2706be6409b93dd31aba6b5c1c70feac7",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 138,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "update",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "9e9f38a86d42cb196ab3a9d76885e56e25f641fb282be21667efe093d0e5449c",
+  "recorded_at": "2026-12-04T17:05:00-05:00",
+  "reference": null,
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 135,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "Coeternal-LLC/director-office",
+  "time": "2026-12-03T18:05:00-05:00",
+  "time_quality": "estimated",
+  "type": "operator report",
+  "via": "GitHub web, Chrome",
+  "writer": "operator/rachel"
+}

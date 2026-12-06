@@ -1,0 +1,32 @@
+{
+  "action": "pushed a startup check refusing tool verbs outside the company log vocabulary to base; fixed the verbs in the design, printify and browser skeletons",
+  "agent": "Claude (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "34bfcacefec2db2dd61c08e4518c45903e67fa61adef4608795397461d7e5b63",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 233,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "update",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "4bb55a2d303b5d05613b0c151beb5c757c5581eb10fe570b5f0c7ef3beb0b96e",
+  "recorded_at": "2026-12-05T06:47:00-05:00",
+  "reference": "Coeternal-LLC/director-office@e8ac6e6",
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 226,
+  "signatures": [],
+  "source": "GitHub",
+  "source_id": null,
+  "system": "Coeternal-LLC/director-office",
+  "time": "2026-12-05T06:45:00-05:00",
+  "time_quality": "estimated",
+  "type": "operator report",
+  "via": "git push",
+  "writer": "operator/rachel"
+}

@@ -1,0 +1,36 @@
+{
+  "action": "pushed delisting and the visible fixed notice (now including no standing) to feature/certificate; merged into staging by the integration session",
+  "agent": "Claude Cowork (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "15f267b4f88218822fc76c7d4284321e3c670b73741999362e2039103e954d9d",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 280,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "update",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "9afd5776bf18bdab022130d8de0b1007f9e616c7c9972661e0e00c25d62d7ccf",
+  "recorded_at": "2026-12-05T19:47:00-05:00",
+  "reference": "Coeternal-LLC/director-office@b6e2ec0",
+  "refers_to": {
+    "relation": "follows",
+    "seq": 270,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 271,
+  "signatures": [],
+  "source": "GitHub",
+  "source_id": "feature/certificate",
+  "system": "Coeternal-LLC/director-office",
+  "time": "2026-12-05T19:33:00-05:00",
+  "time_quality": "estimated",
+  "type": "operator report",
+  "via": "git push",
+  "writer": "operator/rachel"
+}

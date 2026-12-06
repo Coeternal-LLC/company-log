@@ -1,0 +1,32 @@
+{
+  "action": "merged main into feature/availability and feature/leak-check, resolving cmd/verify so it keeps record, observation and leak modes; full test suite passes",
+  "agent": "Claude Code (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "44efdf232413aaeafd42fa2f06c49329005ec158d3ffa3e8e93f82b509259094",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 331,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "update",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "f7e855667d161c4464d1c2704576956d94f5301f043c31881c5754715e63f8cb",
+  "recorded_at": "2026-12-05T21:37:00-05:00",
+  "reference": "Coeternal-LLC/director-office@5d9bf75",
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 321,
+  "signatures": [],
+  "source": "GitHub",
+  "source_id": "feature/availability, feature/leak-check",
+  "system": "Coeternal-LLC/director-office",
+  "time": "2026-12-05T21:35:00-05:00",
+  "time_quality": "estimated",
+  "type": "operator report",
+  "via": "git push",
+  "writer": "operator/rachel"
+}

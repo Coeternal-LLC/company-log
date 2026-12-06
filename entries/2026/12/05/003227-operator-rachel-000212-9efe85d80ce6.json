@@ -1,0 +1,36 @@
+{
+  "action": "staging posted its first anchor on Base Sepolia; verified against the log and the attested address",
+  "agent": "director-office-staging CVM",
+  "amount": "0.000000138481155509 ETH (testnet)",
+  "basis": "observed",
+  "entry_sha256": "9efe85d80ce6348b82400b7bb5ace2b7c2a4f77d794c42bf998d70f84776bd45",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 219,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "publish",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "941b998a1570bfebbecc84d51fc8e6c9ecd98dc3bca5a9ab95a892ebe585e918",
+  "recorded_at": "2026-12-04T20:12:00-05:00",
+  "reference": "0xe785d8cabb9baa3186ffacfd3223d502e8521b5421394eb9f2e44d2e3e150407",
+  "refers_to": {
+    "relation": "follows",
+    "seq": 208,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 212,
+  "signatures": [],
+  "source": "staging log",
+  "source_id": "seq 8, seq 9",
+  "system": "Base Sepolia",
+  "time": "2026-12-04T19:32:27-05:00",
+  "time_quality": "exact",
+  "type": "operator report",
+  "via": "sepolia.base.org",
+  "writer": "operator/rachel"
+}

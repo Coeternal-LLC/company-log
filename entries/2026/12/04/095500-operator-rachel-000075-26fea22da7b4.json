@@ -1,0 +1,33 @@
+{
+  "action": "set password; saved to a password manager",
+  "agent": null,
+  "amount": null,
+  "basis": "reported",
+  "entry_sha256": "26fea22da7b4b3dff0fae1dc995f00fa153afa651e3ed80119c7ffc3d0246173",
+  "evidence": null,
+  "imported": {
+    "edited": true,
+    "from": "operator-sheet",
+    "original_seq": 75,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "create",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "205212373a139996e1df9014298598fffa2875982d3c9f9e5a82d893fad7ac3c",
+  "recorded_at": "2026-12-04T13:25:00-05:00",
+  "reference": null,
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 75,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "Delaware One Stop",
+  "time": "2026-12-04T04:55:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "onestop.delaware.gov, Bitwarden",
+  "writer": "operator/rachel"
+}

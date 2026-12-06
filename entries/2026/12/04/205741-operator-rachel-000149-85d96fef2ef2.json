@@ -1,0 +1,32 @@
+{
+  "action": "sent from owner wallet to deploy key",
+  "agent": null,
+  "amount": "0.0003 ETH",
+  "basis": "observed",
+  "entry_sha256": "85d96fef2ef2ce900201fa5c6b7b9609f09b0ea7fc8b52a84852151afb313cd9",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 152,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "transfer",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "cf0456913d425f72be04ed7ca59192de0ea48a01eb999d8779130a83d82218fe",
+  "recorded_at": "2026-12-04T17:05:00-05:00",
+  "reference": "0x5e14320d23c7527c3602f8b5dc704dbc8ebf67a495cc2951eb00fd13a97ae67f",
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 149,
+  "signatures": [],
+  "source": "Base",
+  "source_id": "block 66137431",
+  "system": "deploy key 0x4c79Fcd2a4fbdBcd72458A1CFAB9b9A3BD907DC2",
+  "time": "2026-12-04T15:57:41-05:00",
+  "time_quality": "exact",
+  "type": "operator report",
+  "via": "owner wallet",
+  "writer": "operator/rachel"
+}

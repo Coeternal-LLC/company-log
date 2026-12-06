@@ -1,0 +1,36 @@
+{
+  "action": "merged ledger pull request 7 into main (squash)",
+  "agent": "Claude Cowork (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "60937c83391dbc5f23e1f36f742e3b0404bcb2e8910fce56188f5a735c129f21",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 343,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "approve",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "22cf1a6d8a2543181bae959b67d9eaaa75e9ecfdbe635f9e2d198e20ad7a361b",
+  "recorded_at": "2026-12-05T21:49:00-05:00",
+  "reference": "Coeternal-LLC/ledger@f77d946",
+  "refers_to": {
+    "relation": "follows",
+    "seq": 332,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 333,
+  "signatures": [],
+  "source": "GitHub",
+  "source_id": "PR #7",
+  "system": "Coeternal-LLC/ledger",
+  "time": "2026-12-05T21:45:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "GitHub API",
+  "writer": "operator/rachel"
+}

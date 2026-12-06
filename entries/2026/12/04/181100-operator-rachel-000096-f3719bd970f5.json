@@ -1,0 +1,36 @@
+{
+  "action": "confirmed both pending filings are processing; names without LLC do not block processing",
+  "agent": null,
+  "amount": null,
+  "basis": "reported",
+  "entry_sha256": "f3719bd970f521b999aaa9e58511a8d8e0caee70dd14a846bbf5d543943e273a",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 96,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "read",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "a5d49a79945143e54a46fcd90cca147ce87c9e22984baa6bbce735db6068393f",
+  "recorded_at": "2026-12-04T13:25:00-05:00",
+  "reference": null,
+  "refers_to": {
+    "relation": "follows",
+    "seq": 91,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 96,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "Delaware Division of Corporations",
+  "time": "2026-12-04T13:11:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "phone (302) 739-3073",
+  "writer": "operator/rachel"
+}

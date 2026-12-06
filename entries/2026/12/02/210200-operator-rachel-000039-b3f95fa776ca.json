@@ -1,0 +1,32 @@
+{
+  "action": "approved CLI login",
+  "agent": null,
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "b3f95fa776cae18070c2202f604e3d5fba735cb11e046e2aea361b6cecace6dc",
+  "evidence": null,
+  "imported": {
+    "from": "operator-log",
+    "original_seq": 39,
+    "original_sha256": "ef6c08b4d34e1d04527b19ac53af85cfb2649888db623ee3ba0694fcd2397df4"
+  },
+  "kind": "action",
+  "operation": "approve",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "097315929dadaace002a21c7ef72bcc778d090c44fefd28c8556e90895cf6006",
+  "recorded_at": "2026-12-02T19:31:31-05:00",
+  "reference": null,
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 39,
+  "signatures": null,
+  "source": "email notification",
+  "source_id": null,
+  "system": "Phala workspace coeternal-spirit",
+  "time": "2026-12-02T16:02:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "Phala dashboard",
+  "writer": "operator/rachel"
+}

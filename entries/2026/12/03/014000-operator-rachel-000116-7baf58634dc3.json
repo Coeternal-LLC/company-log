@@ -1,0 +1,32 @@
+{
+  "action": "replaced starter template with Director compose; pinned node prod5; prepared deployment, compose hash 86a03bda",
+  "agent": "Claude Cowork (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "7baf58634dc38e5bdda18b4c87e0c868f97c49fcf123a1fb449bc68f90bf0d76",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 119,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "configure",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "a4c70fb9ecf120a59d3671024b89e8ec31b21c22261a81b3e0eaf71f90b07337",
+  "recorded_at": "2026-12-04T17:05:00-05:00",
+  "reference": null,
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 116,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "Phala Cloud coeternal-spirit",
+  "time": "2026-12-02T20:40:00-05:00",
+  "time_quality": "estimated",
+  "type": "operator report",
+  "via": "Phala dashboard, Chrome",
+  "writer": "operator/rachel"
+}

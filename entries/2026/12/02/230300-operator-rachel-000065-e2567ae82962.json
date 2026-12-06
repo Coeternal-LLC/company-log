@@ -1,0 +1,32 @@
+{
+  "action": "generated operator SSH key; shared public key",
+  "agent": null,
+  "amount": null,
+  "basis": "reported",
+  "entry_sha256": "e2567ae829622d5d8ebfa95e5115b1de137f0a53c397af1f3b46626ed4aa3dbd",
+  "evidence": null,
+  "imported": {
+    "from": "operator-log",
+    "original_seq": 65,
+    "original_sha256": "22ec023aa694f88854d60cdfc2934d59503f1ff0b8ced7199abe729524ba1e91"
+  },
+  "kind": "action",
+  "operation": "create",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "7b5d47ea70fd5fb5adb3018a203e912d2a68d99306fd90e5441031f18ba9e751",
+  "recorded_at": "2026-12-02T19:31:31-05:00",
+  "reference": null,
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 65,
+  "signatures": null,
+  "source": "conversation",
+  "source_id": null,
+  "system": "operator registry",
+  "time": "2026-12-02T18:03:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "Terminal",
+  "writer": "operator/rachel"
+}

@@ -1,0 +1,32 @@
+{
+  "action": "pushed director-office feature/observe-cli (cmd/observe; verify checks any observer)",
+  "agent": "Claude Code (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "9aa58a137dec28c66154439ccb813d6471182d0848fe7bc8371ae727ce28bd8d",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 368,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "create",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "b2266e584a41b0ac4858632d026b4001f6447cd6389fb5e1877f6989e4e996b6",
+  "recorded_at": "2026-12-06T15:27:00-05:00",
+  "reference": "Coeternal-LLC/director-office@383f8e6",
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 358,
+  "signatures": [],
+  "source": "GitHub",
+  "source_id": null,
+  "system": "Coeternal-LLC/director-office",
+  "time": "2026-12-06T15:22:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "git push",
+  "writer": "operator/rachel"
+}

@@ -1,0 +1,33 @@
+{
+  "action": "signed Coeternal Word LLC Agreement as sole member",
+  "agent": null,
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "44e07b86014adf4acf3c8acec045b677081ae059d55c738de4d314e047e73158",
+  "evidence": null,
+  "imported": {
+    "edited": true,
+    "from": "operator-sheet",
+    "original_seq": 103,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "sign",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "45ce3e1d97c640980dc029fe21fd702abf4248088768cb92599efb90a97e4baa",
+  "recorded_at": "2026-12-04T16:30:00-05:00",
+  "reference": null,
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 102,
+  "signatures": [],
+  "source": "Google Drive",
+  "source_id": "1WtqyMojW6ZBxmmGlqmEOHV70k5mLqzLu",
+  "system": "Coeternal Word LLC",
+  "time": "2026-12-04T16:21:27-05:00",
+  "time_quality": "exact",
+  "type": "operator report",
+  "via": "Google Workspace eSignature",
+  "writer": "operator/rachel"
+}
