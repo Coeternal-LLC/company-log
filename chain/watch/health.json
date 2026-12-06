@@ -1,0 +1,18 @@
+{
+  "targets": [
+    {
+      "name": "production office",
+      "url": "https://3e3b98d2063fe0568e0ad99763e49527023dac72-8080.dstack-base-prod5.phala.network/health",
+      "about": "the company's office: Director calls, the company log, anchoring"
+    },
+    {
+      "name": "test office",
+      "url": "https://deefd97fe8236f7f3f67b8e239aef8c36af8b494-8080.dstack-pha1-prod5.phala.network/health",
+      "about": "staging: the testnet certificate shop runs here for now"
+    }
+  ],
+  "attempts": 3,
+  "retry_wait_s": 20,
+  "timeout_s": 20,
+  "label": "down"
+}
