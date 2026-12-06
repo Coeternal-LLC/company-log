@@ -21,7 +21,13 @@
   "refers_to": null,
   "schema": "coeternal.operator.entry/v2",
   "seq": 369,
-  "signatures": [],
+  "signatures": [
+    {
+      "alg": "ssh-ed25519",
+      "public_key": "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIPmBGo32iulZOezRgtmqFFne+kJYyORNEB/MKjixoBU0",
+      "sig": "-----BEGIN SSH SIGNATURE-----\nU1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAg+YEajfaK6Vk57NGC2aoUWd76Ql\njI5E0QH8wqOLGgFTQAAAASY29ldGVybmFsLW9wZXJhdG9yAAAAAAAAAAZzaGE1MTIAAABT\nAAAAC3NzaC1lZDI1NTE5AAAAQKMgz7gMGNB+ViBjGd5OMZSFJpmt6uaHB5MRWOqTBtKi2Z\nluQgaqS9b8g+XwzU4Q6pbcq4/xPil4CcpN5dJbFg4=\n-----END SSH SIGNATURE-----\n"
+    }
+  ],
   "source": null,
   "source_id": null,
   "system": "company record",
