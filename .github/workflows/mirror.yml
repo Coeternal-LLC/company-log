@@ -1,4 +1,4 @@
-# Copy new company log entries from the Director's office into this repo.
+# Copy new company entries from the Director's office into this record.
 #
 # The office serves its log at /entries; cmd/mirror fetches what this repo is missing and writes
 # nothing unless the whole log, existing files plus new entries, passes the hash chain and
@@ -20,8 +20,9 @@ permissions:
 env:
   OFFICE_URL: https://3e3b98d2063fe0568e0ad99763e49527023dac72-8080.dstack-base-prod5.phala.network
   # director-office commit that cmd/mirror is built from
-  # Pinned to feature/leak-check (director-office PRs #12, #13) until they reach main; re-pin then.
-  MIRROR_VERSION: 506005c82f17b3cf786199867992b9450919f092
+  # Pinned to feature/sheet-import (director-office PR #19), which writes the record layout,
+  # until it reaches main; re-pin then.
+  MIRROR_VERSION: 6e50c8d9f122e4e2e0ba591ce16e2f8ab06180f9
 jobs:
   mirror:
     runs-on: ubuntu-24.04
