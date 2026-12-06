@@ -49,7 +49,7 @@ jobs:
           esac
       - name: Commit
         run: |
-          for d in entries private observations; do [ -e "$d" ] && git add "$d"; done
+          for d in entries private observations; do [ ! -e "$d" ] || git add "$d"; done
           git diff --cached --quiet && exit 0
           git config user.name "coeternal-mirror[bot]"
           git config user.email "noreply@github.com"
