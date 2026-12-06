@@ -14,10 +14,12 @@ on:
 concurrency: mirror
 permissions:
   contents: write
+  id-token: write # GitHub's signed token over each availability observation
 env:
   OFFICE_URL: https://3e3b98d2063fe0568e0ad99763e49527023dac72-8080.dstack-base-prod5.phala.network
   # director-office commit that cmd/mirror is built from
-  MIRROR_VERSION: d2a13310a900923434e2821d39b4f8540f3a0469
+  # Pinned to feature/availability (director-office PR #12) until it reaches main; re-pin then.
+  MIRROR_VERSION: 6c4d89522f80068d007b2473809d22c773cadd99
 jobs:
   mirror:
     runs-on: ubuntu-24.04
@@ -37,17 +39,17 @@ jobs:
       - name: Mirror
         run: |
           set +e
-          "$RUNNER_TEMP/mirror" -source "$OFFICE_URL" -repo . | tee mirror.out
+          "$RUNNER_TEMP/mirror" -observe mirror -source "$OFFICE_URL" -repo . | tee mirror.out
           code=${PIPESTATUS[0]}
           set -e
           case $code in
             0) ;;
-            3) echo "::notice::office unreachable; nothing mirrored"; exit 0 ;;
+            3) echo "::notice::office unreachable; nothing mirrored, unreachability observed" ;;
             *) echo "::error::mirror refused or failed (exit $code); see the log above"; exit 1 ;;
           esac
       - name: Commit
         run: |
-          git add entries 2>/dev/null || exit 0
+          for d in entries private observations; do [ -e "$d" ] && git add "$d"; done
           git diff --cached --quiet && exit 0
           git config user.name "coeternal-mirror[bot]"
           git config user.email "noreply@github.com"
