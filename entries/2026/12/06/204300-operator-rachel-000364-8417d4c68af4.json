@@ -1,0 +1,32 @@
+{
+  "action": "approved importing operator log history into the company record: machine-recorded rows plus reviewed rows marked Attest, with card digits removed, outside events moved to observations and off-list verbs mapped",
+  "agent": null,
+  "amount": null,
+  "basis": "reported",
+  "entry_sha256": "8417d4c68af4e26245fa639ee00a7024d69db1bf8607c0e7c416eae0f546ce28",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 374,
+    "original_sha256": null
+  },
+  "kind": "decision",
+  "operation": "approve",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "18a14546d72c77675f5214cd1ea00fa13b34ff2225861a5501eb8aa4b5dfc1a5",
+  "recorded_at": "2026-12-06T15:45:00-05:00",
+  "reference": "Review tab",
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 364,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "Coeternal-LLC/company-log",
+  "time": "2026-12-06T15:43:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "Claude chat",
+  "writer": "operator/rachel"
+}

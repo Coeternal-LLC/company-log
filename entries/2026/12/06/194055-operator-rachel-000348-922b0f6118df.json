@@ -1,0 +1,36 @@
+{
+  "action": "first scheduled dispatch by the GitHub App: company-log mirror started",
+  "agent": "Claude Code (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "922b0f6118df3230ea8f8acda7a3b329a10852cb33c352d4e6cee3e4bcb5aeb0",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 358,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "run",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "2164e2620f8365c07f77b98937e546495e16666622af7ff1c5d0a2f026b2722a",
+  "recorded_at": "2026-12-06T14:44:00-05:00",
+  "reference": null,
+  "refers_to": {
+    "relation": "follows",
+    "seq": 347,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 348,
+  "signatures": [],
+  "source": "GitHub Actions",
+  "source_id": "run 47692929017",
+  "system": "Coeternal-LLC/company-log",
+  "time": "2026-12-06T14:40:55-05:00",
+  "time_quality": "exact",
+  "type": "operator report",
+  "via": "Cloudflare Worker coeternal-cron",
+  "writer": "operator/rachel"
+}

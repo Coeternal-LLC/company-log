@@ -1,0 +1,36 @@
+{
+  "action": "redeployed staging from the staging branch to pick up the Increase key; bank tools on for the manager",
+  "agent": "Claude Cowork (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "1187cc651647211889910eb7adcceaad200b09a74798cb6c05aa00f45f5caa84",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 320,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "deploy",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "4c4834bc42e1f963aa605032f30835c10bbce3b41b06f0e8103472bbcdd49176",
+  "recorded_at": "2026-12-05T21:55:00-05:00",
+  "reference": null,
+  "refers_to": {
+    "relation": "follows",
+    "seq": 309,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 310,
+  "signatures": [],
+  "source": "GitHub Actions",
+  "source_id": "run 47597766947",
+  "system": "director-office-staging CVM",
+  "time": "2026-12-05T21:22:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "GitHub Actions staging workflow",
+  "writer": "operator/rachel"
+}

@@ -1,0 +1,32 @@
+{
+  "action": "prepared CVM update without on-chain step, compose hash 9b892d6a",
+  "agent": "Claude Cowork (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "387e07bdae50d62eec4f7f8cde48ea1c0311bda901d069081aa81b586104efeb",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 128,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "create",
+  "operator": "rachel",
+  "outcome": "pending",
+  "prev_entry_sha256": "477c04fc43d1539ca48d4d46ab08adf1d0a91c7314d7dc89e094356bfaad4822",
+  "recorded_at": "2026-12-04T17:05:00-05:00",
+  "reference": null,
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 125,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "Phala Cloud coeternal-spirit",
+  "time": "2026-12-02T21:42:30-05:00",
+  "time_quality": "estimated",
+  "type": "operator report",
+  "via": "Phala CLI, prepare-only",
+  "writer": "operator/rachel"
+}

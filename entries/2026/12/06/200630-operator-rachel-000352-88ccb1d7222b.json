@@ -1,0 +1,36 @@
+{
+  "action": "merged director-office PR #15 into main (squash); touches ops/coeternal-cron only, so no production deploy",
+  "agent": "Claude Code (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "88ccb1d7222bc79a8c665c4931dcd95a894a4a73a42119ff591819a45d9b7ed1",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 362,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "approve",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "04c7a71411cda936b090ed63c283350e7215d385de0b224d07caa568b02bab0e",
+  "recorded_at": "2026-12-06T15:07:00-05:00",
+  "reference": "Coeternal-LLC/director-office@28e3579",
+  "refers_to": {
+    "relation": "follows",
+    "seq": 351,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 352,
+  "signatures": [],
+  "source": "GitHub",
+  "source_id": "PR #15",
+  "system": "Coeternal-LLC/director-office",
+  "time": "2026-12-06T15:06:30-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "GitHub API",
+  "writer": "operator/rachel"
+}

@@ -1,0 +1,32 @@
+{
+  "action": "pushed branch feature/collectors: Increase and OpenRouter vendor records collected inside the office, collect.yml",
+  "agent": "Claude Code (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "017fb492cd4eef0b2d72dc75fa1ef4ed80f48b57293ef0a73b4c4766dadcf8d2",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 299,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "create",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "8ed6114c6a2b3123f28de853cd4d726c04ee875f819c2181a5845ba36c7babaa",
+  "recorded_at": "2026-12-05T20:28:00-05:00",
+  "reference": "Coeternal-LLC/director-office@7e9f749",
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 289,
+  "signatures": [],
+  "source": "GitHub",
+  "source_id": "feature/collectors",
+  "system": "Coeternal-LLC/director-office",
+  "time": "2026-12-05T20:19:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "git push",
+  "writer": "operator/rachel"
+}

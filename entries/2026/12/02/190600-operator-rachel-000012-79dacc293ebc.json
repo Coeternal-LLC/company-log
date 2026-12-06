@@ -1,0 +1,32 @@
+{
+  "action": "decided: app identity and keys through onchain KMS on Base",
+  "agent": null,
+  "amount": null,
+  "basis": "reported",
+  "entry_sha256": "79dacc293ebc27a46c21bb6ba29465afc9743d6faae2ca97ed11b6dac886eea8",
+  "evidence": null,
+  "imported": {
+    "from": "operator-log",
+    "original_seq": 12,
+    "original_sha256": "d8da0536191e46c136f3c7b1fbf596c4ced749db9fb29dab0cbfc3fddcfb9064"
+  },
+  "kind": "decision",
+  "operation": "decide",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "9c85d944a4605dc00d163bb7f664474973432efc6d29e8a88959293883bd6db3",
+  "recorded_at": "2026-12-02T19:31:31-05:00",
+  "reference": null,
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 12,
+  "signatures": null,
+  "source": "conversation",
+  "source_id": null,
+  "system": "company design",
+  "time": "2026-12-02T14:06:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "Claude chat",
+  "writer": "operator/rachel"
+}

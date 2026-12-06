@@ -1,0 +1,32 @@
+{
+  "action": "pushed startup crash fix to main",
+  "agent": "Claude Cowork (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "91bfdad99e417a1e4450019fc9a7900ca66346cffeb5c9215a2933700ab0e162",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 126,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "update",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "71ccdfb3dfbcdbf385ba0b101670bfb786e0e23b64de0f2f529056d3e74c2bef",
+  "recorded_at": "2026-12-04T17:05:00-05:00",
+  "reference": "Coeternal-LLC/director@fd03dd7",
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 123,
+  "signatures": [],
+  "source": "git",
+  "source_id": "fd03dd7",
+  "system": "Coeternal-LLC/director",
+  "time": "2026-12-02T21:40:33-05:00",
+  "time_quality": "exact",
+  "type": "operator report",
+  "via": "git push",
+  "writer": "operator/rachel"
+}

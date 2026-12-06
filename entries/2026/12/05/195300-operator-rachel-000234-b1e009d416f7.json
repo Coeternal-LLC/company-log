@@ -1,0 +1,36 @@
+{
+  "action": "inspected staging seq 32: response model qwen/qwen4-35b-a3b, aci_verified accepted, reasoning separate from content, both signatures present",
+  "agent": "Claude Cowork (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "b1e009d416f7187e2a052be87865cddf0f69b384a61b0d1b039440add28dab0c",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 241,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "read",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "0b321545c311abe65c8d8b0b27e0e4517ba8895d97c52cb253cf65bbcf82befa",
+  "recorded_at": "2026-12-05T14:55:00-05:00",
+  "reference": null,
+  "refers_to": {
+    "relation": "follows",
+    "seq": 233,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 234,
+  "signatures": [],
+  "source": "staging log",
+  "source_id": "seq 32",
+  "system": "director-office-staging CVM",
+  "time": "2026-12-05T14:53:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "office /entries",
+  "writer": "operator/rachel"
+}

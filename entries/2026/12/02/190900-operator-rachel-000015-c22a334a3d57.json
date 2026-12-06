@@ -1,0 +1,32 @@
+{
+  "action": "decided: log repo write key derived inside the TEE; no person holds it",
+  "agent": null,
+  "amount": null,
+  "basis": "reported",
+  "entry_sha256": "c22a334a3d57a165ad88fb5809a0b1d75553e6b2b0b9523fa8db2efee02654ff",
+  "evidence": null,
+  "imported": {
+    "from": "operator-log",
+    "original_seq": 15,
+    "original_sha256": "5f778c2a4747c2ed477b7f5971e870c038679549ae96863424a38eedeb642267"
+  },
+  "kind": "decision",
+  "operation": "decide",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "91859047cb1da526c0e74b318deac3acd13c5e740aedb7e88c391be74658990e",
+  "recorded_at": "2026-12-02T19:31:31-05:00",
+  "reference": null,
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 15,
+  "signatures": null,
+  "source": "conversation",
+  "source_id": null,
+  "system": "company design",
+  "time": "2026-12-02T14:09:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "Claude chat",
+  "writer": "operator/rachel"
+}

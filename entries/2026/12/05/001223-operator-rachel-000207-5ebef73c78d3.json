@@ -1,0 +1,36 @@
+{
+  "action": "staging derived anchor account 0xC38945E22B1754bC3E96e4b3f1780faA4e3314bb on Base Sepolia inside the TEE; unfunded",
+  "agent": "GitHub Actions staging workflow",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "5ebef73c78d318fd3763549379ec1d1362f491a27d93d1f52e015ac87051af58",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 214,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "deploy",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "e55d141edcddd86dfd4d59526425b2914336ef4dde772303c171412f7f57a1ef",
+  "recorded_at": "2026-12-04T20:12:00-05:00",
+  "reference": "0xC38945E22B1754bC3E96e4b3f1780faA4e3314bb",
+  "refers_to": {
+    "relation": "follows",
+    "seq": 204,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 207,
+  "signatures": [],
+  "source": "staging log",
+  "source_id": "seq 7",
+  "system": "director-office-staging CVM",
+  "time": "2026-12-04T19:12:23-05:00",
+  "time_quality": "exact",
+  "type": "operator report",
+  "via": "Phala CLI 1.2.9",
+  "writer": "operator/rachel"
+}

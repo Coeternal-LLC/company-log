@@ -1,0 +1,32 @@
+{
+  "action": "registered compose hash 22ce8082 on app contract with the deploy key",
+  "agent": "GitHub Actions ship workflow",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "36e05ed8536fa2cd31ab8e4a4fd940ef2c4c33ed8a1c42e4b9265d6eebb16b72",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 187,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "sign",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "d2b78fd889028e5c9b1a17fc70dcb520512224c0eeea9d8b5105c86ce421eae0",
+  "recorded_at": "2026-12-04T18:31:00-05:00",
+  "reference": "compose hash 22ce8082",
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 180,
+  "signatures": [],
+  "source": "GitHub Actions",
+  "source_id": "run 47442596843",
+  "system": "DstackApp 0x3e3b98d2063fe0568e0ad99763e49527023dac72 (Base)",
+  "time": "2026-12-04T17:59:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "Phala CLI 1.2.9",
+  "writer": "operator/rachel"
+}

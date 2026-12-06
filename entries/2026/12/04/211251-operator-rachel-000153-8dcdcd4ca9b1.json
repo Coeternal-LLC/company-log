@@ -1,0 +1,32 @@
+{
+  "action": "deploy failed: Phala CLI ignored the deploy key in the environment; nothing registered; health check timed out",
+  "agent": "GitHub Actions ship workflow",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "8dcdcd4ca9b18dd7401c3ef09d16cfb89f4854c55d18e3118efcfdb006e5a5d7",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 156,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "deploy",
+  "operator": "rachel",
+  "outcome": "failure",
+  "prev_entry_sha256": "026d7a7ca8c438f2fb5cae4615b41ab8b739007409d839cb62327966a2c730f0",
+  "recorded_at": "2026-12-04T17:05:00-05:00",
+  "reference": null,
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 153,
+  "signatures": [],
+  "source": "GitHub Actions",
+  "source_id": "run 47424358413",
+  "system": "Phala Cloud coeternal-spirit",
+  "time": "2026-12-04T16:12:51-05:00",
+  "time_quality": "exact",
+  "type": "operator report",
+  "via": "Phala CLI 1.2.9",
+  "writer": "operator/rachel"
+}

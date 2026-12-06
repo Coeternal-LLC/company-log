@@ -1,0 +1,36 @@
+{
+  "action": "merged director-office PR #13 (leak check) into main; production ship run for 506005c queued",
+  "agent": "Claude Code (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "bf7f0ee696e0b2039f238b80cb302547cfd53fa5736e900c2fabc28eab37de48",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 339,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "approve",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "1159f781884e4b8c91529e6ebd5cb1e38a6716e2fced861404ab99ffcad2861d",
+  "recorded_at": "2026-12-05T21:45:00-05:00",
+  "reference": "Coeternal-LLC/director-office@506005c",
+  "refers_to": {
+    "relation": "follows",
+    "seq": 326,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 329,
+  "signatures": [],
+  "source": "GitHub",
+  "source_id": "PR #13",
+  "system": "Coeternal-LLC/director-office",
+  "time": "2026-12-05T21:43:00-05:00",
+  "time_quality": "estimated",
+  "type": "operator report",
+  "via": "GitHub API",
+  "writer": "operator/rachel"
+}

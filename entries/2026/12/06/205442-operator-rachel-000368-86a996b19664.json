@@ -1,0 +1,45 @@
+{
+  "action": "added operator key",
+  "agent": null,
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "86a996b1966442dbc84c608bfae5b3ffeafd79190f4892f946bb93a074ff4ddc",
+  "evidence": {
+    "registry": {
+      "change": "add",
+      "keys": [
+        {
+          "alg": "ssh-ed25519",
+          "public_key": "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIPmBGo32iulZOezRgtmqFFne+kJYyORNEB/MKjixoBU0"
+        }
+      ],
+      "operator": "rachel"
+    }
+  },
+  "imported": null,
+  "kind": "decision",
+  "operation": "create",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "32c92df1186e59dea737f5a39424f9e27b1048028f591dff8fa8a2fd85fba4d8",
+  "recorded_at": "2026-12-06T20:54:42.186+00:00",
+  "reference": null,
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 368,
+  "signatures": [
+    {
+      "alg": "ssh-ed25519",
+      "public_key": "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIPmBGo32iulZOezRgtmqFFne+kJYyORNEB/MKjixoBU0",
+      "sig": "-----BEGIN SSH SIGNATURE-----\nU1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAg+YEajfaK6Vk57NGC2aoUWd76Ql\njI5E0QH8wqOLGgFTQAAAASY29ldGVybmFsLW9wZXJhdG9yAAAAAAAAAAZzaGE1MTIAAABT\nAAAAC3NzaC1lZDI1NTE5AAAAQAbO/L+AZxt/z1KnOrDQRnCrkzKQZrd5yoH5V+j/WTeHyV\n4PAnQaqFmTs37aZlZQ8CVa1QqMBdKd2Ye9cLnx+Qs=\n-----END SSH SIGNATURE-----\n"
+    }
+  ],
+  "source": null,
+  "source_id": null,
+  "system": "operator registry",
+  "time": "2026-12-06T20:54:42.186+00:00",
+  "time_quality": "exact",
+  "type": "operator act",
+  "via": "record-op",
+  "writer": "operator/rachel"
+}

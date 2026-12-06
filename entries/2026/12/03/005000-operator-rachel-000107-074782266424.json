@@ -1,0 +1,32 @@
+{
+  "action": "decided: company log format v1 (intent and result entries, TEE-signed, provider receipts); log repo renamed company-log",
+  "agent": null,
+  "amount": null,
+  "basis": "reported",
+  "entry_sha256": "0747822664248644077b1cc2073095c1706d0d314b269484ab6af737c1def53a",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 110,
+    "original_sha256": null
+  },
+  "kind": "decision",
+  "operation": "decide",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "1418d372f25efbd6b032e72482ccd9f5309260b3f49b67e3d464d429db106e7d",
+  "recorded_at": "2026-12-04T17:05:00-05:00",
+  "reference": null,
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 107,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "company design",
+  "time": "2026-12-02T19:50:00-05:00",
+  "time_quality": "estimated",
+  "type": "operator report",
+  "via": "Claude chat",
+  "writer": "operator/rachel"
+}

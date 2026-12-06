@@ -1,0 +1,32 @@
+{
+  "action": "pushed named callers and decide workflow to branch named-callers; opened draft pull request #3",
+  "agent": "Claude Cowork (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "f5d928a6f24b7aaa43f0c8cfae3a592eae223dfa6f29f7424ac55ff894e9926c",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 174,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "create",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "1f9a1d974165e2ac0f13b7e69cc7dfed8a170f4f4e919b3ccb972fddb8fd8e5d",
+  "recorded_at": "2026-12-04T17:45:00-05:00",
+  "reference": "Coeternal-LLC/director-office#3",
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 171,
+  "signatures": [],
+  "source": "GitHub API",
+  "source_id": "PR 3",
+  "system": "Coeternal-LLC/director-office",
+  "time": "2026-12-04T17:40:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "git push, GitHub API",
+  "writer": "operator/rachel"
+}

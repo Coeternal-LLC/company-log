@@ -1,0 +1,32 @@
+{
+  "action": "pushed Director model change qwen/qwen3.8-27b to qwen/qwen4-35b-a3b to base",
+  "agent": "Claude Cowork (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "928399e8c587b70642c166b0bb83df92201fe5062c568f15e9d8364b85f2d795",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 238,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "update",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "d1526bdd1d81acf11cd2f0025b209b6b8f7e3e1d260e5c8bd04fe507e33778fa",
+  "recorded_at": "2026-12-05T14:55:00-05:00",
+  "reference": "Coeternal-LLC/director-office@1c64b61",
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 231,
+  "signatures": [],
+  "source": "GitHub",
+  "source_id": "base",
+  "system": "Coeternal-LLC/director-office",
+  "time": "2026-12-05T14:46:00-05:00",
+  "time_quality": "estimated",
+  "type": "operator report",
+  "via": "git push",
+  "writer": "operator/rachel"
+}

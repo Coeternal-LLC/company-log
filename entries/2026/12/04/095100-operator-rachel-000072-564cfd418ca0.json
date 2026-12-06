@@ -1,0 +1,33 @@
+{
+  "action": "saved recovery phrase",
+  "agent": null,
+  "amount": null,
+  "basis": "reported",
+  "entry_sha256": "564cfd418ca07937e8ff5a4bae6bf0b83e8feb26c6b1b13cac69e6bc34ee0d40",
+  "evidence": null,
+  "imported": {
+    "edited": true,
+    "from": "operator-sheet",
+    "original_seq": 72,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "create",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "b7b3e990959c5ceca2d5a37cd0d9196e6947203bd87f23d1d7216f7f4bc0ba2f",
+  "recorded_at": "2026-12-04T13:25:00-05:00",
+  "reference": null,
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 72,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "Proton Mail",
+  "time": "2026-12-04T04:51:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "local computer",
+  "writer": "operator/rachel"
+}

@@ -1,0 +1,36 @@
+{
+  "action": "pushed branch base (manager merged in, toolsets, private values withheld from the log, CI format and race checks) and opened draft pull request 6 into main; production unchanged until merged",
+  "agent": "Claude (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "07445977c3f5569dcaf5a28c1d3ec254ef835e8bcc3dcc219961b6d53e86c950",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 227,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "create",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "37a2e76eaf53a36cf71fe8241ce31b86509d3d2a8dabad95f9c5432a07316c63",
+  "recorded_at": "2026-12-05T00:39:00-05:00",
+  "reference": "Coeternal-LLC/director-office@c6c325b",
+  "refers_to": {
+    "relation": "follows",
+    "seq": 219,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 220,
+  "signatures": [],
+  "source": "GitHub",
+  "source_id": "pull request 6",
+  "system": "Coeternal-LLC/director-office",
+  "time": "2026-12-05T00:36:31-05:00",
+  "time_quality": "exact",
+  "type": "operator report",
+  "via": "git push",
+  "writer": "operator/rachel"
+}

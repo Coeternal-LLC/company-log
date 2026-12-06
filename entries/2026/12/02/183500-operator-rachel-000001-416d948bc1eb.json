@@ -1,0 +1,32 @@
+{
+  "action": "installed Phala CLI 1.2.9, pinned @noble/curves and @noble/hashes",
+  "agent": "Claude Cowork (claude-opus-5-5)",
+  "amount": null,
+  "basis": "reported",
+  "entry_sha256": "416d948bc1eb89647f20adee9cbb37c2c5c453e78fca20699e279e7af56d1a55",
+  "evidence": null,
+  "imported": {
+    "from": "operator-log",
+    "original_seq": 1,
+    "original_sha256": "dbc446f951a795e852ff754c866c16266dae9e9daa79e209cdc847871191b741"
+  },
+  "kind": "action",
+  "operation": "create",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "47990d79aae93a5fd8eb06ea50f6141de0f9092154a4267df69d27677c7bb6f9",
+  "recorded_at": "2026-12-02T19:31:31-05:00",
+  "reference": null,
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 1,
+  "signatures": null,
+  "source": "conversation",
+  "source_id": null,
+  "system": "operator tooling",
+  "time": "2026-12-02T13:35:00-05:00",
+  "time_quality": "estimated",
+  "type": "operator report",
+  "via": "Claude workspace",
+  "writer": "operator/rachel"
+}

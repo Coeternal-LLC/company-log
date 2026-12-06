@@ -1,0 +1,32 @@
+{
+  "action": "decided: sweep paid order addresses into a TEE-held treasury using EIP-3009 transferWithAuthorization",
+  "agent": null,
+  "amount": null,
+  "basis": "reported",
+  "entry_sha256": "c6ba3c3c0a791980fc3c49f655a6033dd286894e628abcf3f9d437b5edadb51a",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 295,
+    "original_sha256": null
+  },
+  "kind": "decision",
+  "operation": "decide",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "462f6c05f6b140a15fe421be53558977067df18eccfd0eb6bca832e769303c1d",
+  "recorded_at": "2026-12-05T20:52:00-05:00",
+  "reference": null,
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 285,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "company design",
+  "time": "2026-12-05T20:07:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "Claude chat",
+  "writer": "operator/rachel"
+}

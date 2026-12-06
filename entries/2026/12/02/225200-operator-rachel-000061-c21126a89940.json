@@ -1,0 +1,32 @@
+{
+  "action": "decided: operators named, identified by SSH keys in a signed registry",
+  "agent": null,
+  "amount": null,
+  "basis": "reported",
+  "entry_sha256": "c21126a89940e180569e9dce1c7599055481ab226217f722d8bcbabc89828945",
+  "evidence": null,
+  "imported": {
+    "from": "operator-log",
+    "original_seq": 61,
+    "original_sha256": "7f4db15ffc86a979ae126039712afafadded1904614c2597f6ea9a567b70b290"
+  },
+  "kind": "decision",
+  "operation": "decide",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "b5d97311d28f4223bdea55ead28c1fee80c3295446ce3ebb7066d467907a46a1",
+  "recorded_at": "2026-12-02T19:31:31-05:00",
+  "reference": null,
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 61,
+  "signatures": null,
+  "source": "conversation",
+  "source_id": null,
+  "system": "company design",
+  "time": "2026-12-02T17:52:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "Claude chat",
+  "writer": "operator/rachel"
+}

@@ -1,0 +1,32 @@
+{
+  "action": "pushed operator log signatures list; started check workflow by hand",
+  "agent": "Claude Cowork (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "bc78bf519bc8a54a89d2ae1c0f361d9fd5286d1269ace8057b518f4888df6818",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 135,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "update",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "22fa447f3cd43d7e433b8d6b8ba408cced6170959449dbdeefae9ed555574e54",
+  "recorded_at": "2026-12-04T17:05:00-05:00",
+  "reference": "Coeternal-LLC/operator-log@9f0fd02",
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 132,
+  "signatures": [],
+  "source": "git",
+  "source_id": "9f0fd02",
+  "system": "Coeternal-LLC/operator-log",
+  "time": "2026-12-03T17:56:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "git push, GitHub API",
+  "writer": "operator/rachel"
+}

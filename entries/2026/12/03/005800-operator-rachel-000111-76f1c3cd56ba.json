@@ -1,0 +1,32 @@
+{
+  "action": "merged company log v1 into main",
+  "agent": "Claude Cowork (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "76f1c3cd56ba4f6cd20f7e2daad8b549a6ff9aae1bebd9fdecaa02f36c5f439e",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 114,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "update",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "c3887236138c15a547fd794d1d0f6913283387ba49c48940ddd6ea33aa942c61",
+  "recorded_at": "2026-12-04T17:05:00-05:00",
+  "reference": "Coeternal-LLC/director@9eb7d1b",
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 111,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "Coeternal-LLC/director",
+  "time": "2026-12-02T19:58:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "git push",
+  "writer": "operator/rachel"
+}

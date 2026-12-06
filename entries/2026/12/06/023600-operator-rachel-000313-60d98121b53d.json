@@ -1,0 +1,32 @@
+{
+  "action": "rerun on final tooling: placed order c15424bab9eb493a with a private inscription and paid it",
+  "agent": "Claude Cowork (claude-opus-5-5)",
+  "amount": "1.00 USDC (testnet)",
+  "basis": "observed",
+  "entry_sha256": "60d98121b53d543bb2ba41b252e1bc5afd033276297741bcbc26052044ce18fb",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 323,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "pay",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "4ea85d0c0a66b5acf51517757acb295982f7f7605be7c79f74853696ba3d8b63",
+  "recorded_at": "2026-12-05T21:55:00-05:00",
+  "reference": "0x6d767784dcd2408f3ca71e31065fffc18c933855a362a8f5b1c28a7fec9ee227",
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 313,
+  "signatures": [],
+  "source": "staging log",
+  "source_id": "seq 108",
+  "system": "Base Sepolia",
+  "time": "2026-12-05T21:36:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "POST /shop/orders; local key",
+  "writer": "operator/rachel"
+}

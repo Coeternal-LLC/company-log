@@ -1,0 +1,32 @@
+{
+  "action": "installed Claude GitHub app on the org",
+  "agent": null,
+  "amount": null,
+  "basis": "reported",
+  "entry_sha256": "661c4fc47de657e038ef14746196c2825022e0e2eccb9038618c2adaf10d1a07",
+  "evidence": null,
+  "imported": {
+    "from": "operator-log",
+    "original_seq": 10,
+    "original_sha256": "fa8f4b375ea20725c07cf479b6efa51a47002d4268c57f8cbb516a550360e924"
+  },
+  "kind": "action",
+  "operation": "approve",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "3e0d05e3e8235fb71468c85ba2a7c86bfc0f16a238dd9269931a216fec49dc84",
+  "recorded_at": "2026-12-02T19:31:31-05:00",
+  "reference": null,
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 10,
+  "signatures": null,
+  "source": "conversation",
+  "source_id": null,
+  "system": "GitHub org Coeternal-LLC",
+  "time": "2026-12-02T14:06:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "GitHub web",
+  "writer": "operator/rachel"
+}

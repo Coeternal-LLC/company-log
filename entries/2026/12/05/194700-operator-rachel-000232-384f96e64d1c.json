@@ -1,0 +1,36 @@
+{
+  "action": "started staging workflow on base; staging office reports model qwen/qwen4-35b-a3b, signed",
+  "agent": "Claude Cowork (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "384f96e64d1c8114c5b2d28e1517a04d3b7a4d2def633144b64c7f4c1ae39505",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 239,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "run",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "928399e8c587b70642c166b0bb83df92201fe5062c568f15e9d8364b85f2d795",
+  "recorded_at": "2026-12-05T14:55:00-05:00",
+  "reference": null,
+  "refers_to": {
+    "relation": "follows",
+    "seq": 231,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 232,
+  "signatures": [],
+  "source": "GitHub Actions",
+  "source_id": "run 47561565179",
+  "system": "director-office-staging CVM",
+  "time": "2026-12-05T14:47:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "GitHub Actions staging workflow",
+  "writer": "operator/rachel"
+}

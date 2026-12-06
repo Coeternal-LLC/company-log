@@ -1,0 +1,36 @@
+{
+  "action": "pushed staging workflow and deploy filtering to branches staging-env and staging",
+  "agent": "Claude Cowork (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "edba2f9b5c79c62a976a3a37c51ba4f725a69976b5d271b5b987984f2aa43ce0",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 189,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "update",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "4c80aef0413d0077432a8e4f80d2a2709eab5058ae43c4c16d675654af238865",
+  "recorded_at": "2026-12-04T18:31:00-05:00",
+  "reference": "Coeternal-LLC/director-office@d5d653c",
+  "refers_to": {
+    "relation": "follows",
+    "seq": 181,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 182,
+  "signatures": [],
+  "source": "GitHub Actions",
+  "source_id": "run 47445423590",
+  "system": "Coeternal-LLC/director-office",
+  "time": "2026-12-04T18:16:46-05:00",
+  "time_quality": "exact",
+  "type": "operator report",
+  "via": "git push",
+  "writer": "operator/rachel"
+}

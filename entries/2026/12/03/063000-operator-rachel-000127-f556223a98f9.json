@@ -1,0 +1,32 @@
+{
+  "action": "decided: during the dry run a CI-held deploy key owns the app contract; ownership moves to a Safe before launch",
+  "agent": null,
+  "amount": null,
+  "basis": "reported",
+  "entry_sha256": "f556223a98f97014fbec2e664e499932efd584236f36874604a6aab47c238766",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 130,
+    "original_sha256": null
+  },
+  "kind": "decision",
+  "operation": "decide",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "afa28ae2936fd7f6499fbde3b1f2bf70d2623ba6fc19070f37f17e615eb65996",
+  "recorded_at": "2026-12-04T17:05:00-05:00",
+  "reference": null,
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 127,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "company design",
+  "time": "2026-12-03T01:30:00-05:00",
+  "time_quality": "estimated",
+  "type": "operator report",
+  "via": "Claude chat",
+  "writer": "operator/rachel"
+}

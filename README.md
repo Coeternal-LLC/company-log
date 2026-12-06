@@ -1,17 +1,25 @@
-# Company log
+# Company record
 
-The public copy of Coeternal's company log: one file per entry, at
-`entries/YYYY/MM/DD/<seq>-<hash>.json`. The Director's office writes the log inside its TEE;
-this repo mirrors it.
+The public record of everything done on or by Coeternal, one file per entry at
+`entries/YYYY/MM/DD/<HHMMSS>-<writer>-<seq>-<hash12>.json`. Each entry has one writer, with its
+own hash chain:
 
-Every entry is hash-chained and signed inside the TEE (Ed25519 and SLH-DSA), so whoever copies
-entries here can delay them but cannot change one without detection. Check the whole log:
+- `company`: the Director's office. It writes and signs its entries inside its TEE (Ed25519 and
+  SLH-DSA); the mirror copies them here, and can delay one but cannot change it without detection
+- `operator/<name>`: a person working for the company. `operator/rachel` holds the operator log's
+  history and the reviewed rows of the Drive Sheet that followed it, imported unsigned and vouched
+  for by one signed cover entry; later entries are signed one by one
+
+Check the whole record:
 
 ```
 go run github.com/Coeternal-LLC/director-office/cmd/verify@latest -signatures .
+go run github.com/Coeternal-LLC/director-office/cmd/verify@latest -leaks .
 ```
 
-Format: see the [director-office README](https://github.com/Coeternal-LLC/director-office#company-log-v1).
+Format: [docs/record.md](https://github.com/Coeternal-LLC/director-office/blob/main/docs/record.md).
+`public-allowlist.json` lists the addresses and email that are the company's own, or test
+accounts, and may appear.
 
 ## Chain watcher
 

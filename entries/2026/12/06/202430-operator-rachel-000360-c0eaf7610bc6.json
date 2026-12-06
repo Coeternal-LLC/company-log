@@ -1,0 +1,36 @@
+{
+  "action": "merged company-log PR #3: chain watcher, 57-event history and health check moved from ledger",
+  "agent": "Claude Code (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "c0eaf7610bc6f079b5e89ad7ad84914776939070ae57dfbe7ff7fc77e36093d6",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 370,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "approve",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "b3fc79470e4e3b92cf2b0d0c8ce793b5d864b990e4bda1fb3415089de743aa69",
+  "recorded_at": "2026-12-06T15:27:00-05:00",
+  "reference": "Coeternal-LLC/company-log@2f5ce75",
+  "refers_to": {
+    "relation": "follows",
+    "seq": 359,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 360,
+  "signatures": [],
+  "source": "GitHub",
+  "source_id": "PR #3",
+  "system": "Coeternal-LLC/company-log",
+  "time": "2026-12-06T15:24:30-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "GitHub API",
+  "writer": "operator/rachel"
+}

@@ -1,0 +1,32 @@
+{
+  "action": "created GitHub environment production limited to main and added DEPLOY_PRIVATE_KEY there; added repo secret STAGING_MODEL_API_KEY from a new Phala key (values not logged)",
+  "agent": null,
+  "amount": null,
+  "basis": "reported",
+  "entry_sha256": "a1fe71697b57e10605a1ce4622b676a55191077baa05b601dd05300eb941d903",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 192,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "configure",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "0e419e649f4d7f711c3fa9b5ee323a50a992b1b5c405f6814c3f7552ffe22515",
+  "recorded_at": "2026-12-04T18:31:00-05:00",
+  "reference": null,
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 185,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "Coeternal-LLC/director-office",
+  "time": "2026-12-04T18:24:00-05:00",
+  "time_quality": "estimated",
+  "type": "operator report",
+  "via": "GitHub web, Phala dashboard",
+  "writer": "operator/rachel"
+}

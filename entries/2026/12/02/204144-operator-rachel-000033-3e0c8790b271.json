@@ -1,0 +1,32 @@
+{
+  "action": "topped up with the prepaid Visa; card saved, workspace now post-paid",
+  "agent": null,
+  "amount": "47 USD",
+  "basis": "observed",
+  "entry_sha256": "3e0c8790b271ed78301c023dc5f7b16f2c0f4123f78bd9a9321006c555cb226a",
+  "evidence": null,
+  "imported": {
+    "from": "operator-log",
+    "original_seq": 33,
+    "original_sha256": "7fdc0f9ea26c90d239f8c20259a47abc2e38a1b4e89950804e386f9f0c3eff83"
+  },
+  "kind": "action",
+  "operation": "pay",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "8cbe5e7e14c80ffe0415f407b412d1168ebb202e54f60b9742af983c117a8546",
+  "recorded_at": "2026-12-02T19:31:31-05:00",
+  "reference": null,
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 33,
+  "signatures": null,
+  "source": "payment receipt",
+  "source_id": null,
+  "system": "Phala workspace coeternal-spirit",
+  "time": "2026-12-02T15:41:44-05:00",
+  "time_quality": "exact",
+  "type": "operator report",
+  "via": "Phala dashboard",
+  "writer": "operator/rachel"
+}

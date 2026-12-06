@@ -1,0 +1,32 @@
+{
+  "action": "pushed staging; staging deploy started, then cancelled by a feature/certificate dispatch 48 s later",
+  "agent": "Claude Code (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "64b5b7ce50735913d370f813ab34740ac78e46dd8c7575d2b1f0b7732cccc58d",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 269,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "deploy",
+  "operator": "rachel",
+  "outcome": "other",
+  "prev_entry_sha256": "a4e24ef8c5160aaafcc21d65c8b402b4aa9d339cc6c14f6719e841c0e0b39d3f",
+  "recorded_at": "2026-12-05T17:00:00-05:00",
+  "reference": null,
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 260,
+  "signatures": [],
+  "source": "GitHub Actions",
+  "source_id": "run 47573708399",
+  "system": "director-office-staging CVM",
+  "time": "2026-12-05T16:53:17-05:00",
+  "time_quality": "exact",
+  "type": "operator report",
+  "via": "GitHub Actions staging workflow",
+  "writer": "operator/rachel"
+}

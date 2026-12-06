@@ -1,0 +1,32 @@
+{
+  "action": "merged pull request #1, mirror workflow",
+  "agent": "Claude Cowork (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "112c2121e111a82d46f32f12e83a77f252f4bb0f72ff378939f13b0f7aae668b",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 148,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "update",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "ccf9084cac7a0d99f55030d25b4dcb8884bac63ebb62a428daf78d07880f689d",
+  "recorded_at": "2026-12-04T17:05:00-05:00",
+  "reference": "Coeternal-LLC/company-log@9bcaeeb",
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 145,
+  "signatures": [],
+  "source": "git",
+  "source_id": "9bcaeeb",
+  "system": "Coeternal-LLC/company-log",
+  "time": "2026-12-04T15:04:35-05:00",
+  "time_quality": "exact",
+  "type": "operator report",
+  "via": "GitHub API",
+  "writer": "operator/rachel"
+}

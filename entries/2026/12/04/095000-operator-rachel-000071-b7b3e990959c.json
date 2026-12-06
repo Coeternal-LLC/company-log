@@ -1,0 +1,32 @@
+{
+  "action": "passed verification",
+  "agent": null,
+  "amount": null,
+  "basis": "reported",
+  "entry_sha256": "b7b3e990959c5ceca2d5a37cd0d9196e6947203bd87f23d1d7216f7f4bc0ba2f",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 71,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "authenticate",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "2d87b2e2df36aee4b6ebc3a0c80d73b21bae3cfbf3df2121df31700d6f6b771a",
+  "recorded_at": "2026-12-04T13:25:00-05:00",
+  "reference": null,
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 71,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "Proton Mail",
+  "time": "2026-12-04T04:50:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "Proton web",
+  "writer": "operator/rachel"
+}

@@ -1,0 +1,36 @@
+{
+  "action": "pushed the manager (OpenRouter model, Increase sandbox tools, board review) to branches manager and staging; staging deployed, manager off until its keys are set",
+  "agent": "Claude Cowork (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "8467c0a46b5949d7e9cd45750ec6584ad0317fe9aba3348e384cb439c605f7f5",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 224,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "update",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "0676bdeec22e80e996e3a8f39e4c4e872084e09545b24d4bf6a0c078d02d13e8",
+  "recorded_at": "2026-12-04T20:12:00-05:00",
+  "reference": "Coeternal-LLC/director-office@c6b0e0f",
+  "refers_to": {
+    "relation": "follows",
+    "seq": 216,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 217,
+  "signatures": [],
+  "source": "GitHub Actions",
+  "source_id": "run 47459277592",
+  "system": "Coeternal-LLC/director-office",
+  "time": "2026-12-04T20:07:45-05:00",
+  "time_quality": "exact",
+  "type": "operator report",
+  "via": "git push",
+  "writer": "operator/rachel"
+}

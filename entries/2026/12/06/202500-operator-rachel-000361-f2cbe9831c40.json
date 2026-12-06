@@ -1,0 +1,36 @@
+{
+  "action": "first chain run in company-log: 57 to 61 events, first GitHub-signed chain observation, verifies; health check ran",
+  "agent": "Claude Code (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "f2cbe9831c40f62da44e4c40bddc616b2a193fd68f2a4dda1a023ec9f0b9572f",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 371,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "run",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "c0eaf7610bc6f079b5e89ad7ad84914776939070ae57dfbe7ff7fc77e36093d6",
+  "recorded_at": "2026-12-06T15:27:00-05:00",
+  "reference": null,
+  "refers_to": {
+    "relation": "follows",
+    "seq": 360,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 361,
+  "signatures": [],
+  "source": "GitHub Actions",
+  "source_id": "run 47697493713",
+  "system": "Coeternal-LLC/company-log",
+  "time": "2026-12-06T15:25:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "GitHub Actions chain and health workflows",
+  "writer": "operator/rachel"
+}

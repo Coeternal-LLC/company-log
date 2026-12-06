@@ -1,0 +1,32 @@
+{
+  "action": "called the staging Director as caller claude: test acknowledgment; outcome success, Phala receipt issued",
+  "agent": "Claude Cowork (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "72b4875e7780260f635d28dcafe648b2089f889b33781ebf7ce58a5cd7df8393",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 205,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "run",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "5d99770e5a525af9044ac3d44773d01e26d4f1446adc32da4d798f9d1a9bc761",
+  "recorded_at": "2026-12-04T18:46:00-05:00",
+  "reference": "rcpt-fdcae2a4efeb1cefc60320e2",
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 198,
+  "signatures": [],
+  "source": "staging log",
+  "source_id": "seq 5, seq 6",
+  "system": "director-office-staging CVM",
+  "time": "2026-12-04T18:44:13-05:00",
+  "time_quality": "exact",
+  "type": "operator report",
+  "via": "GitHub Actions decide workflow",
+  "writer": "operator/rachel"
+}

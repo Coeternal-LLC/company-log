@@ -1,0 +1,36 @@
+{
+  "action": "pushed manager workflow to main (workflow only; no deploy)",
+  "agent": "Claude Cowork (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "696d48515ec4178d81a8bdf81cc563ae9949f98272c5cb2cc008863a1fe862e3",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 225,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "update",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "8467c0a46b5949d7e9cd45750ec6584ad0317fe9aba3348e384cb439c605f7f5",
+  "recorded_at": "2026-12-04T20:12:00-05:00",
+  "reference": "Coeternal-LLC/director-office@cf65e7a",
+  "refers_to": {
+    "relation": "follows",
+    "seq": 216,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 218,
+  "signatures": [],
+  "source": "GitHub",
+  "source_id": null,
+  "system": "Coeternal-LLC/director-office",
+  "time": "2026-12-04T20:07:56-05:00",
+  "time_quality": "exact",
+  "type": "operator report",
+  "via": "git push",
+  "writer": "operator/rachel"
+}

@@ -1,0 +1,32 @@
+{
+  "action": "pushed ship workflow replacing image build (build, register hash, update CVM)",
+  "agent": "Claude Cowork (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "70da87d34572f5920924dc5d244d7cc871dca23043dbe128d886f7e782a98723",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 131,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "update",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "f556223a98f97014fbec2e664e499932efd584236f36874604a6aab47c238766",
+  "recorded_at": "2026-12-04T17:05:00-05:00",
+  "reference": "Coeternal-LLC/director@49026a9",
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 128,
+  "signatures": [],
+  "source": "git",
+  "source_id": "49026a9",
+  "system": "Coeternal-LLC/director",
+  "time": "2026-12-03T01:36:58-05:00",
+  "time_quality": "exact",
+  "type": "operator report",
+  "via": "git push",
+  "writer": "operator/rachel"
+}

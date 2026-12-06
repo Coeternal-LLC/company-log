@@ -1,0 +1,36 @@
+{
+  "action": "abandoned deploy in Claude browser; no wallet available",
+  "agent": null,
+  "amount": null,
+  "basis": "reported",
+  "entry_sha256": "9a3b89298035c202102d16399ad255801bcc60356bc68709a710d522732efc4d",
+  "evidence": null,
+  "imported": {
+    "from": "operator-log",
+    "original_seq": 35,
+    "original_sha256": "1decde97acc78fa8daa02d5606162a28d81d4cbbef1254f07aec061ebd049561"
+  },
+  "kind": "action",
+  "operation": "cancel",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "0ae8cad992b8fdc88cc07b31fc1465163ae5552781ace65ce10532608f33ab7b",
+  "recorded_at": "2026-12-02T19:31:31-05:00",
+  "reference": null,
+  "refers_to": {
+    "relation": "abandons",
+    "seq": 34,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 35,
+  "signatures": null,
+  "source": "conversation",
+  "source_id": null,
+  "system": "Phala workspace coeternal-spirit",
+  "time": "2026-12-02T15:43:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "Phala dashboard, Claude browser",
+  "writer": "operator/rachel"
+}

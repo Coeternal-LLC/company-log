@@ -1,0 +1,37 @@
+{
+  "action": "emailed Delaware file numbers for all three registered agent orders",
+  "agent": null,
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "61e4eeb758bf20d47bb965df1879dd07d8ab4b3502fb88c6910ce3f410f42871",
+  "evidence": null,
+  "imported": {
+    "edited": true,
+    "from": "operator-sheet",
+    "original_seq": 198,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "share",
+  "operator": "rachel",
+  "outcome": "pending",
+  "prev_entry_sha256": "2104386691d1d4e75210129d07370c0eb185a0e152163000218c05b43d7b35ce",
+  "recorded_at": "2026-12-04T18:33:00-05:00",
+  "reference": "CART1244693; CART1244707; CART1244708",
+  "refers_to": {
+    "relation": "follows",
+    "seq": 98,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 191,
+  "signatures": [],
+  "source": "email",
+  "source_id": null,
+  "system": "Harvard Business Services",
+  "time": "2026-12-04T18:29:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "email",
+  "writer": "operator/rachel"
+}

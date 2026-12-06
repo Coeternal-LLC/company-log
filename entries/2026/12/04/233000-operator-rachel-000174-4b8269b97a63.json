@@ -1,0 +1,36 @@
+{
+  "action": "entity search lists COETERNAL SPIRIT LLC; formation time not shown",
+  "agent": "Claude Cowork (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "4b8269b97a63f5544d056ffa84ca29fb78dc1036d6fd4ed59233418d165a5049",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 181,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "read",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "1a6df9f92baedc9e8d3035cf39b1e1b3516c1e5954cab7a512f75ff978caa9cd",
+  "recorded_at": "2026-12-04T18:31:00-05:00",
+  "reference": "file 10862411",
+  "refers_to": {
+    "relation": "follows",
+    "seq": 97,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 174,
+  "signatures": [],
+  "source": "Delaware entity search",
+  "source_id": null,
+  "system": "Delaware Division of Corporations",
+  "time": "2026-12-04T18:30:00-05:00",
+  "time_quality": "estimated",
+  "type": "operator report",
+  "via": "Delaware entity search, Claude browser",
+  "writer": "operator/rachel"
+}

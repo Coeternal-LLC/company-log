@@ -1,0 +1,32 @@
+{
+  "action": "added GitHub secret CLAUDE_TRIGGER_TOKEN (value not logged)",
+  "agent": null,
+  "amount": null,
+  "basis": "reported",
+  "entry_sha256": "5138c94c82b6210e02abc66688643086f8df4fa3c815bb9009c820dcf1b7761f",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 184,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "create",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "3a767f7c5c6d44d73399f80800dac27d4be45c305255459170a38a89a2b96d7e",
+  "recorded_at": "2026-12-04T18:31:00-05:00",
+  "reference": null,
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 177,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "Coeternal-LLC/director-office",
+  "time": "2026-12-04T17:53:00-05:00",
+  "time_quality": "estimated",
+  "type": "operator report",
+  "via": "GitHub web",
+  "writer": "operator/rachel"
+}

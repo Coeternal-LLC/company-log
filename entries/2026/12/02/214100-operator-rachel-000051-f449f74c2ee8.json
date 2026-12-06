@@ -1,0 +1,32 @@
+{
+  "action": "labelled 15:40 and 15:41 rows from Bitrefill invoice",
+  "agent": "Claude Cowork (claude-opus-5-5)",
+  "amount": null,
+  "basis": "reported",
+  "entry_sha256": "f449f74c2ee843318af26348ed9b086d3a97d640377b8ac94e0d4b5a1cfe8c5b",
+  "evidence": null,
+  "imported": {
+    "from": "operator-log",
+    "original_seq": 51,
+    "original_sha256": "cec9d992da27be2d9089c5634e4da116af9f46312a7b518fd853645df9b89ce3"
+  },
+  "kind": "action",
+  "operation": "update",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "9675e8681737f413558f205857372a0a095cfecd383eca912dc419f7986e0dab",
+  "recorded_at": "2026-12-02T19:31:31-05:00",
+  "reference": null,
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 51,
+  "signatures": null,
+  "source": "shell clock",
+  "source_id": null,
+  "system": "shared drive Coeternal",
+  "time": "2026-12-02T16:41:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "Google Sheets",
+  "writer": "operator/rachel"
+}

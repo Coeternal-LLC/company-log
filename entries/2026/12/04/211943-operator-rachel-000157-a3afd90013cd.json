@@ -1,0 +1,32 @@
+{
+  "action": "deploy failed: Phala CLI requires at least 0.001 ETH on the deploy key; nothing sent",
+  "agent": "GitHub Actions ship workflow",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "a3afd90013cdf5185a14ac33e5fd63f11006addd3789f63505f574b2ce5b96dd",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 160,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "deploy",
+  "operator": "rachel",
+  "outcome": "failure",
+  "prev_entry_sha256": "e6749049b6649511ac2599121a6ceafbc7a12f8eaa514ddfcc38cf6572afb545",
+  "recorded_at": "2026-12-04T17:05:00-05:00",
+  "reference": null,
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 157,
+  "signatures": [],
+  "source": "GitHub Actions",
+  "source_id": "run 47427184922",
+  "system": "Phala Cloud coeternal-spirit",
+  "time": "2026-12-04T16:19:43-05:00",
+  "time_quality": "exact",
+  "type": "operator report",
+  "via": "Phala CLI 1.2.9",
+  "writer": "operator/rachel"
+}

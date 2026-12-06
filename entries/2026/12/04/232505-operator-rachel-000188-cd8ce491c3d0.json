@@ -1,0 +1,32 @@
+{
+  "action": "called the Director as caller claude through the decide workflow: test acknowledgment; outcome success, Phala receipt issued",
+  "agent": "Claude Cowork (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "cd8ce491c3d01692c77f5fbfce29d038af8ee38dee2c76478c20efdc7db1e89a",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 195,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "run",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "5aa33b05819961047486f2fb2c917eb9f8196af9a30036370cb8cc2c6ece2b53",
+  "recorded_at": "2026-12-04T18:31:00-05:00",
+  "reference": "rcpt-ae65d4425923225517fa15b0",
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 188,
+  "signatures": [],
+  "source": "company log",
+  "source_id": "seq 4, seq 5",
+  "system": "director-office CVM",
+  "time": "2026-12-04T18:25:05-05:00",
+  "time_quality": "exact",
+  "type": "operator report",
+  "via": "GitHub Actions decide workflow",
+  "writer": "operator/rachel"
+}

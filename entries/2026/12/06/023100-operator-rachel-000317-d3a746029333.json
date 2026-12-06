@@ -1,0 +1,32 @@
+{
+  "action": "README on feature/collectors: Phala collector off (no read-only keys), Cloudflare collector off until the company has its own account",
+  "agent": "Claude Code (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "d3a7460293330346f5153895448d842ca1b6285e13e8d200277acc6262609103",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 327,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "update",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "7fe7fc563f448ce05048a0b2d8e70868ec4cf1bb71fbedfacd1cf396bccb0483",
+  "recorded_at": "2026-12-05T21:37:00-05:00",
+  "reference": "Coeternal-LLC/director-office@54f6d33",
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 317,
+  "signatures": [],
+  "source": "GitHub",
+  "source_id": "feature/collectors",
+  "system": "Coeternal-LLC/director-office",
+  "time": "2026-12-05T21:31:00-05:00",
+  "time_quality": "estimated",
+  "type": "operator report",
+  "via": "git push",
+  "writer": "operator/rachel"
+}

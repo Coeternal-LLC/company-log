@@ -1,0 +1,33 @@
+{
+  "action": "sent USDC from Coinbase to owner wallet",
+  "agent": null,
+  "amount": "155 USDC",
+  "basis": "observed",
+  "entry_sha256": "7f1724bc4874a3632a8b1d1635bddbfd090ecccef751b478f8ecdcde93685a56",
+  "evidence": null,
+  "imported": {
+    "edited": true,
+    "from": "operator-sheet",
+    "original_seq": 79,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "transfer",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "ef9723f27865ab150c0a1118631cbdfa3cb4838f06be4ad96dd3e71570f600ac",
+  "recorded_at": "2026-12-04T16:30:00-05:00",
+  "reference": "Coinbase transaction 4c54b362-0e92-4197-bfd1-a7bf1aafe8aa",
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 79,
+  "signatures": [],
+  "source": "email notification",
+  "source_id": null,
+  "system": "Base",
+  "time": "2026-12-04T05:12:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "Coinbase",
+  "writer": "operator/rachel"
+}

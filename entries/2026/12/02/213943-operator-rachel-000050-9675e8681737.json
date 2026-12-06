@@ -1,0 +1,32 @@
+{
+  "action": "saved Bitrefill invoice page",
+  "agent": null,
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "9675e8681737f413558f205857372a0a095cfecd383eca912dc419f7986e0dab",
+  "evidence": null,
+  "imported": {
+    "from": "operator-log",
+    "original_seq": 50,
+    "original_sha256": "03ae3b21790b543dc2302923b13efe3d23c404096447527b97ffa6ab0bb209ec"
+  },
+  "kind": "action",
+  "operation": "create",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "ca8d0301a81ae599f74f2a04f115a538ad69b1e1aaeabb217422d047e57dcebf",
+  "recorded_at": "2026-12-02T19:31:31-05:00",
+  "reference": null,
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 50,
+  "signatures": null,
+  "source": "Google Drive",
+  "source_id": "createdTime",
+  "system": "shared drive Coeternal",
+  "time": "2026-12-02T16:39:43-05:00",
+  "time_quality": "exact",
+  "type": "operator report",
+  "via": "Google Drive",
+  "writer": "operator/rachel"
+}

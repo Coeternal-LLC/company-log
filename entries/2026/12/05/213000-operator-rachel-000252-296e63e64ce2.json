@@ -1,0 +1,36 @@
+{
+  "action": "created OpenRouter management key (value not logged)",
+  "agent": null,
+  "amount": null,
+  "basis": "reported",
+  "entry_sha256": "296e63e64ce2b39b8c6aa1806f91c81d10928d43fd8417f443359064c6af1317",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 261,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "create",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "a76e9093156ad29da479622dfb969739214d03dc382fc3f80bd8e0fcae5441c5",
+  "recorded_at": "2026-12-05T16:52:00-05:00",
+  "reference": null,
+  "refers_to": {
+    "relation": "follows",
+    "seq": 251,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 252,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "OpenRouter",
+  "time": "2026-12-05T16:30:00-05:00",
+  "time_quality": "estimated",
+  "type": "operator report",
+  "via": "openrouter.ai",
+  "writer": "operator/rachel"
+}

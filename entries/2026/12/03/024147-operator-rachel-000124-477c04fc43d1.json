@@ -1,0 +1,32 @@
+{
+  "action": "pinned compose to startup-fix image sha256:6bec1463",
+  "agent": "Claude Cowork (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "477c04fc43d1539ca48d4d46ab08adf1d0a91c7314d7dc89e094356bfaad4822",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 127,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "update",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "91bfdad99e417a1e4450019fc9a7900ca66346cffeb5c9215a2933700ab0e162",
+  "recorded_at": "2026-12-04T17:05:00-05:00",
+  "reference": "Coeternal-LLC/director@8357e9d",
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 124,
+  "signatures": [],
+  "source": "git",
+  "source_id": "8357e9d",
+  "system": "Coeternal-LLC/director",
+  "time": "2026-12-02T21:41:47-05:00",
+  "time_quality": "exact",
+  "type": "operator report",
+  "via": "git push",
+  "writer": "operator/rachel"
+}

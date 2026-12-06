@@ -1,0 +1,36 @@
+{
+  "action": "merged PR #16 into feature/certificate: payment rule in literate code",
+  "agent": "Claude Code (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "be28f7198ba792e5ef7daaf79e82a3b1cc795616a8344c4457e86132896eafb6",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 376,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "approve",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "9d0be67245d0825b77c4b8bbf28960c181dcd6eb6354bd9a10aac2abfc071a0c",
+  "recorded_at": "2026-12-06T15:48:00-05:00",
+  "reference": "PR #16",
+  "refers_to": {
+    "relation": "follows",
+    "seq": 365,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 366,
+  "signatures": [],
+  "source": "GitHub",
+  "source_id": "0af9264",
+  "system": "Coeternal-LLC/director-office",
+  "time": "2026-12-06T15:47:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "GitHub API",
+  "writer": "operator/rachel"
+}

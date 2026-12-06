@@ -1,0 +1,32 @@
+{
+  "action": "deployed and registered DstackApp 0x3e3b98d2063fe0568e0ad99763e49527023dac72; owner = owner wallet; compose hash 0x4079b5882f5069c067b964977a714be524fa8bcc502fa6e80fea530c43dbea0d; device c4691f9c88f44e05cbc45521678e72b99fcd54fa35d302f13e8f9fa9727f33a6",
+  "agent": null,
+  "amount": "0.0000015 ETH",
+  "basis": "observed",
+  "entry_sha256": "097315929dadaace002a21c7ef72bcc778d090c44fefd28c8556e90895cf6006",
+  "evidence": null,
+  "imported": {
+    "from": "operator-log",
+    "original_seq": 38,
+    "original_sha256": "4514dcd317160c6a3ca9145abaa4f17847c1357a47af8f94b837a5b0deb6a111"
+  },
+  "kind": "action",
+  "operation": "deploy",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "0f33540088fd388fa408aeef58dd8f126c93f354c465b3a357572c5e8a17162b",
+  "recorded_at": "2026-12-02T19:31:31-05:00",
+  "reference": "0x14c5157f72853fcfaa40d55f860099d56982f0bb51a72605ada669d28786aead",
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 38,
+  "signatures": null,
+  "source": "Base",
+  "source_id": "0x14c5157f72853fcfaa40d55f860099d56982f0bb51a72605ada669d28786aead",
+  "system": "Base",
+  "time": "2026-12-02T16:01:37-05:00",
+  "time_quality": "exact",
+  "type": "operator report",
+  "via": "wallet app, Chrome",
+  "writer": "operator/rachel"
+}

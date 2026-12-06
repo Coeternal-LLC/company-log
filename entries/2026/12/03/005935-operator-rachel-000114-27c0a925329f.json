@@ -1,0 +1,32 @@
+{
+  "action": "pinned compose to company log v1 image sha256:05f882ab",
+  "agent": "Claude Cowork (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "27c0a925329fe922787ec5677afb667cdc7feccb151c6004099e651c9ec5de4f",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 117,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "update",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "8846ee0600eecac38a33d8412eb8cc5521be9b8aa31e44e5e9285215bd2c7543",
+  "recorded_at": "2026-12-04T17:05:00-05:00",
+  "reference": "Coeternal-LLC/director@a6a2910",
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 114,
+  "signatures": [],
+  "source": "git",
+  "source_id": "a6a2910",
+  "system": "Coeternal-LLC/director",
+  "time": "2026-12-02T19:59:35-05:00",
+  "time_quality": "exact",
+  "type": "operator report",
+  "via": "git push",
+  "writer": "operator/rachel"
+}

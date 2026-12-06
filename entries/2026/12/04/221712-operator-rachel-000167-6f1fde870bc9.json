@@ -1,0 +1,32 @@
+{
+  "action": "called the Director: first test decision; outcome success, Phala receipt issued",
+  "agent": null,
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "6f1fde870bc9650d366dc481baeedde709914b53256d835073ee57db009e5b73",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 170,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "run",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "45a5db307f3e0ec6fcf05317615f615a2d17daf322c661e844951cea6f58559a",
+  "recorded_at": "2026-12-04T17:19:00-05:00",
+  "reference": "rcpt-97b23af59b4ab337d0af0d3d",
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 167,
+  "signatures": [],
+  "source": "company log",
+  "source_id": "seq 1, seq 2",
+  "system": "director-office CVM",
+  "time": "2026-12-04T17:17:12-05:00",
+  "time_quality": "exact",
+  "type": "operator report",
+  "via": "curl, Terminal",
+  "writer": "operator/rachel"
+}

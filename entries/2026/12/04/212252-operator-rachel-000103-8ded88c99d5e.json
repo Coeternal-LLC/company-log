@@ -1,0 +1,32 @@
+{
+  "action": "copied Coeternal Creator LLC Agreement into Google Docs",
+  "agent": null,
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "8ded88c99d5e6e96dc7653a996f48e7942ee765c8ef43e2612cfe2d0d3d9e92d",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 104,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "create",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "44e07b86014adf4acf3c8acec045b677081ae059d55c738de4d314e047e73158",
+  "recorded_at": "2026-12-04T16:30:00-05:00",
+  "reference": null,
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 103,
+  "signatures": [],
+  "source": "Google Drive",
+  "source_id": "17SpFVc-KbNz8zfFrXG9kN7Pe5u55bKsIm7OPAy7zGpM",
+  "system": "Google Drive",
+  "time": "2026-12-04T16:22:52-05:00",
+  "time_quality": "exact",
+  "type": "operator report",
+  "via": "Google Docs",
+  "writer": "operator/rachel"
+}

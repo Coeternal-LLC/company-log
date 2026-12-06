@@ -1,0 +1,32 @@
+{
+  "action": "decided: open the OpenRouter account with coeternal.word@proton.me for now; transfer it, or start a new account for a new key, later",
+  "agent": null,
+  "amount": null,
+  "basis": "reported",
+  "entry_sha256": "9a43eb292da7bf84422b901f230f253c80b0002f2a8aa17584b8cc5a2090d584",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 252,
+    "original_sha256": null
+  },
+  "kind": "decision",
+  "operation": "decide",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "b862a11690e7f84dd24ecf60b111cba3dfc71c7bff042baf19488e30f3a7868f",
+  "recorded_at": "2026-12-05T16:22:00-05:00",
+  "reference": null,
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 244,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "company design",
+  "time": "2026-12-05T16:21:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "Claude chat",
+  "writer": "operator/rachel"
+}

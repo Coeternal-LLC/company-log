@@ -1,0 +1,36 @@
+{
+  "action": "created organization on the OpenRouter account",
+  "agent": null,
+  "amount": null,
+  "basis": "reported",
+  "entry_sha256": "a76e9093156ad29da479622dfb969739214d03dc382fc3f80bd8e0fcae5441c5",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 260,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "create",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "27080a26dbc28030eefc59c444b0afb833a640cf855ad92b3042667df46629af",
+  "recorded_at": "2026-12-05T16:52:00-05:00",
+  "reference": null,
+  "refers_to": {
+    "relation": "follows",
+    "seq": 250,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 251,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "OpenRouter",
+  "time": "2026-12-05T16:27:00-05:00",
+  "time_quality": "estimated",
+  "type": "operator report",
+  "via": "openrouter.ai",
+  "writer": "operator/rachel"
+}

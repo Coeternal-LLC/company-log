@@ -1,0 +1,32 @@
+{
+  "action": "switched off ledger's scheduled runs and marked the repo moved to company-log",
+  "agent": "Claude Code (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "b2266e584a41b0ac4858632d026b4001f6447cd6389fb5e1877f6989e4e996b6",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 367,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "update",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "4b0656ca17b100b2664ac10125467fc48ba4d3fac1933acb00536924f1c394c0",
+  "recorded_at": "2026-12-06T15:27:00-05:00",
+  "reference": "Coeternal-LLC/ledger@951d8c5",
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 357,
+  "signatures": [],
+  "source": "GitHub",
+  "source_id": null,
+  "system": "Coeternal-LLC/ledger",
+  "time": "2026-12-06T15:21:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "git push",
+  "writer": "operator/rachel"
+}

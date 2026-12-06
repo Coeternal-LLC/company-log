@@ -1,0 +1,36 @@
+{
+  "action": "merged PR #9 (boot attestations, provider per call, encrypted private files, repo heads) into main",
+  "agent": "Claude Code (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "f7e855667d161c4464d1c2704576956d94f5301f043c31881c5754715e63f8cb",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 330,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "approve",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "47b500b899de3d06d3f78ffdf67a6725cfef49ec6ff65d16d424d97d3358002d",
+  "recorded_at": "2026-12-05T21:37:00-05:00",
+  "reference": "Coeternal-LLC/director-office@5ec74f6",
+  "refers_to": {
+    "relation": "follows",
+    "seq": 318,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 320,
+  "signatures": [],
+  "source": "GitHub",
+  "source_id": "PR #9",
+  "system": "Coeternal-LLC/director-office",
+  "time": "2026-12-05T21:34:00-05:00",
+  "time_quality": "estimated",
+  "type": "operator report",
+  "via": "GitHub API",
+  "writer": "operator/rachel"
+}

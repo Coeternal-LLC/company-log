@@ -1,0 +1,32 @@
+{
+  "action": "approved GitHub OIDC signing for chain observations and merging company-log PR #3",
+  "agent": null,
+  "amount": null,
+  "basis": "reported",
+  "entry_sha256": "b3fc79470e4e3b92cf2b0d0c8ce793b5d864b990e4bda1fb3415089de743aa69",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 369,
+    "original_sha256": null
+  },
+  "kind": "decision",
+  "operation": "approve",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "9aa58a137dec28c66154439ccb813d6471182d0848fe7bc8371ae727ce28bd8d",
+  "recorded_at": "2026-12-06T15:27:00-05:00",
+  "reference": "PR #3",
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 359,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "Coeternal-LLC/company-log",
+  "time": "2026-12-06T15:24:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "Claude chat",
+  "writer": "operator/rachel"
+}

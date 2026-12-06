@@ -1,0 +1,32 @@
+{
+  "action": "filled deploy form",
+  "agent": "Claude Cowork (claude-opus-5-5)",
+  "amount": null,
+  "basis": "reported",
+  "entry_sha256": "1c1aff62b049124ba33614b0949c60eafcdc856973c0d556d468f1ca1d4fc5eb",
+  "evidence": null,
+  "imported": {
+    "from": "operator-log",
+    "original_seq": 25,
+    "original_sha256": "c1680a37954c6a61a550a11095744fcd83ec6923375af007a1d51b91f400abac"
+  },
+  "kind": "action",
+  "operation": "configure",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "529998e7d40f99eabf93dc2a8b5910f3cfa9727b00c421e40ba5b92e1b77ff67",
+  "recorded_at": "2026-12-02T19:31:31-05:00",
+  "reference": null,
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 25,
+  "signatures": null,
+  "source": "conversation",
+  "source_id": null,
+  "system": "Phala workspace coeternal-spirit",
+  "time": "2026-12-02T14:48:00-05:00",
+  "time_quality": "estimated",
+  "type": "operator report",
+  "via": "Phala dashboard, Claude browser",
+  "writer": "operator/rachel"
+}

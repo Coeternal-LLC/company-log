@@ -1,0 +1,32 @@
+{
+  "action": "updated descriptions of director-office PR #10 and company-log PR #2",
+  "agent": "Claude Code (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "71e21eafe0c839b31139cb1d6d44feda8456068a293dcd6fbe09e61eda7d4514",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 318,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "update",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "aedf9c6648b053571b3dbf47f8a5dbfcc104d912ceffdf65ecc5b511cc51aa94",
+  "recorded_at": "2026-12-05T21:24:00-05:00",
+  "reference": null,
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 308,
+  "signatures": [],
+  "source": "GitHub",
+  "source_id": null,
+  "system": "Coeternal-LLC/director-office, Coeternal-LLC/company-log",
+  "time": "2026-12-05T21:21:00-05:00",
+  "time_quality": "estimated",
+  "type": "operator report",
+  "via": "GitHub API",
+  "writer": "operator/rachel"
+}

@@ -1,0 +1,32 @@
+{
+  "action": "created Test Account 1 in the Increase sandbox",
+  "agent": null,
+  "amount": null,
+  "basis": "reported",
+  "entry_sha256": "2f2d454ddbaa4d244fe5ed4992ecf4eff8a16205dfb2bb41995d6780826b0782",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 351,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "create",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "fa11adfec87b9f99a398b928e530f1f68d487900abf59e7461a9b70de2e2abb7",
+  "recorded_at": "2026-12-06T14:44:00-05:00",
+  "reference": "sandbox_account_i3r2a2dz9apzgrarbaa2",
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 341,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "Increase sandbox",
+  "time": "2026-12-06T14:17:41-05:00",
+  "time_quality": "exact",
+  "type": "operator report",
+  "via": "Increase dashboard",
+  "writer": "operator/rachel"
+}

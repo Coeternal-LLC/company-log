@@ -1,0 +1,36 @@
+{
+  "action": "gave the staging manager the product task; it read the authorization at seq 37 and created product cert-2f7808bebd2a, Sample Certificate, 1.00 USDC testnet, supply 10, listed",
+  "agent": "Claude Cowork (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "6187ccbacd24c75dbed3b7a8eaa4456e8a01edc3a68ed921fce95e6e91ab1b07",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 281,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "run",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "15f267b4f88218822fc76c7d4284321e3c670b73741999362e2039103e954d9d",
+  "recorded_at": "2026-12-05T19:47:00-05:00",
+  "reference": "cert-2f7808bebd2a",
+  "refers_to": {
+    "relation": "follows",
+    "seq": 271,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 272,
+  "signatures": [],
+  "source": "staging log",
+  "source_id": "seq 65 to 72",
+  "system": "director-office-staging CVM",
+  "time": "2026-12-05T19:44:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "GitHub Actions manager workflow",
+  "writer": "operator/rachel"
+}

@@ -1,0 +1,33 @@
+{
+  "action": "filed Coeternal Word certificate of formation; paid with a personal card",
+  "agent": null,
+  "amount": null,
+  "basis": "reported",
+  "entry_sha256": "8064b4bd13879b305a40dd4acc4eef83700c03fba3d4c5f64ba74b35461d32c7",
+  "evidence": null,
+  "imported": {
+    "edited": true,
+    "from": "operator-sheet",
+    "original_seq": 91,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "publish",
+  "operator": "rachel",
+  "outcome": "pending",
+  "prev_entry_sha256": "eb0d3ab177b848a55be603a46133245b188171f898057cf11f257eff05b0a7c3",
+  "recorded_at": "2026-12-04T13:25:00-05:00",
+  "reference": "20265225477",
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 91,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "Delaware ICIS",
+  "time": "2026-12-04T12:09:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "icis.corp.delaware.gov",
+  "writer": "operator/rachel"
+}

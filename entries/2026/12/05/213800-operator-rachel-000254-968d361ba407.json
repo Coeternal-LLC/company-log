@@ -1,0 +1,36 @@
+{
+  "action": "bought OpenRouter credits from wallet; 10.00 USD of credits",
+  "agent": null,
+  "amount": "10.50 USDC",
+  "basis": "reported",
+  "entry_sha256": "968d361ba407d00042522fe273f42e1ab8d1a2aa05421c8de95bf398be60b987",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 263,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "pay",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "45cb9122ab5aeb01c554054f991432e0bd028c03f5fae00f6a6c59cad5b648cd",
+  "recorded_at": "2026-12-05T16:52:00-05:00",
+  "reference": null,
+  "refers_to": {
+    "relation": "follows",
+    "seq": 253,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 254,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "OpenRouter",
+  "time": "2026-12-05T16:38:00-05:00",
+  "time_quality": "estimated",
+  "type": "operator report",
+  "via": "wallet",
+  "writer": "operator/rachel"
+}

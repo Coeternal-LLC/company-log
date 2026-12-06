@@ -1,0 +1,32 @@
+{
+  "action": "generated deploy key 0x4c79Fcd2a4fbdBcd72458A1CFAB9b9A3BD907DC2; private key sent to Rachel as a file, not printed",
+  "agent": "Claude Cowork (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "c4c75da70b14977256aed2226a7f24ffd876d2bf1ae8b956398bf88803aa1b3c",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 132,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "create",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "70da87d34572f5920924dc5d244d7cc871dca23043dbe128d886f7e782a98723",
+  "recorded_at": "2026-12-04T17:05:00-05:00",
+  "reference": null,
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 129,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "deploy key",
+  "time": "2026-12-03T01:37:30-05:00",
+  "time_quality": "estimated",
+  "type": "operator report",
+  "via": "Claude workspace",
+  "writer": "operator/rachel"
+}

@@ -1,0 +1,32 @@
+{
+  "action": "read the coeternal-cron Worker: schedule every 10 minutes, but no GH_DISPATCH_TOKEN secret bound, so it dispatches nothing; mirror and ledger have run only on GitHub's own schedule (last 01:02Z and 00:50Z)",
+  "agent": "Claude Code (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "9169d4d164a95d5ec0747e36ae75b55b251237e03311ab217cfac1f5ee793772",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 347,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "read",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "00402cc0cb82df33cfbea2c69f7b7f216adabe01e5cb424953d2120d71f670ac",
+  "recorded_at": "2026-12-05T22:10:00-05:00",
+  "reference": null,
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 337,
+  "signatures": [],
+  "source": "Cloudflare",
+  "source_id": null,
+  "system": "Cloudflare Worker coeternal-cron",
+  "time": "2026-12-05T22:09:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "Cloudflare API",
+  "writer": "operator/rachel"
+}

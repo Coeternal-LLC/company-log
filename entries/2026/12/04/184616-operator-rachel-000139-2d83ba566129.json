@@ -1,0 +1,32 @@
+{
+  "action": "opened pull request #1, Go port",
+  "agent": "Claude Cowork (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "2d83ba56612955ecc21a1d3eba37f50c459e5992874840e71a68baad4b9e7bca",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 142,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "create",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "3563a6fa52216dee16bc83d4ee81bf21bc3fbcf9dc54a863bb48c1a01ddf980f",
+  "recorded_at": "2026-12-04T17:05:00-05:00",
+  "reference": "Coeternal-LLC/director-office#1",
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 139,
+  "signatures": [],
+  "source": "GitHub API",
+  "source_id": "PR 1",
+  "system": "Coeternal-LLC/director-office",
+  "time": "2026-12-04T13:46:16-05:00",
+  "time_quality": "exact",
+  "type": "operator report",
+  "via": "GitHub API",
+  "writer": "operator/rachel"
+}

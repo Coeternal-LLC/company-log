@@ -1,0 +1,36 @@
+{
+  "action": "merged into staging and pushed; staging wrote a signed repo heads seen entry (seq 85) for company-log, operator-log, ledger",
+  "agent": "Claude Code (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "462f6c05f6b140a15fe421be53558977067df18eccfd0eb6bca832e769303c1d",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 294,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "deploy",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "18ee86e43cb48aff09a105e13e064b5dae911774c30d5b952778e7fea6096136",
+  "recorded_at": "2026-12-05T20:12:00-05:00",
+  "reference": "Coeternal-LLC/director-office@2de084f",
+  "refers_to": {
+    "relation": "follows",
+    "seq": 283,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 284,
+  "signatures": [],
+  "source": "GitHub Actions",
+  "source_id": "run 47591229128",
+  "system": "director-office-staging CVM",
+  "time": "2026-12-05T20:06:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "GitHub Actions staging workflow",
+  "writer": "operator/rachel"
+}

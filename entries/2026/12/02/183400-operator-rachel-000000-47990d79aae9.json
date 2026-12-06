@@ -1,0 +1,32 @@
+{
+  "action": "approved use of Phala CLI in Claude workspace",
+  "agent": null,
+  "amount": null,
+  "basis": "reported",
+  "entry_sha256": "47990d79aae93a5fd8eb06ea50f6141de0f9092154a4267df69d27677c7bb6f9",
+  "evidence": null,
+  "imported": {
+    "from": "operator-log",
+    "original_seq": 0,
+    "original_sha256": "2f59218e876b908aaeef9c876729ff58923575fc120ca5c03d72d951cf2fcb12"
+  },
+  "kind": "action",
+  "operation": "approve",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": null,
+  "recorded_at": "2026-12-02T19:31:31-05:00",
+  "reference": null,
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 0,
+  "signatures": null,
+  "source": "conversation",
+  "source_id": null,
+  "system": "operator tooling",
+  "time": "2026-12-02T13:34:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "Claude chat",
+  "writer": "operator/rachel"
+}

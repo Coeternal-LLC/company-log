@@ -1,0 +1,36 @@
+{
+  "action": "opened pull request #5, in-TEE anchoring",
+  "agent": "Claude Cowork (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "e55d141edcddd86dfd4d59526425b2914336ef4dde772303c171412f7f57a1ef",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 213,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "create",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "cd923be0810ca0dc696dd68fca31b3aadfb8285fc503e7868c1d269d7209aa56",
+  "recorded_at": "2026-12-04T20:12:00-05:00",
+  "reference": "Coeternal-LLC/director-office#5",
+  "refers_to": {
+    "relation": "follows",
+    "seq": 203,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 206,
+  "signatures": [],
+  "source": "GitHub API",
+  "source_id": "PR 5",
+  "system": "Coeternal-LLC/director-office",
+  "time": "2026-12-04T19:10:08-05:00",
+  "time_quality": "exact",
+  "type": "operator report",
+  "via": "GitHub API",
+  "writer": "operator/rachel"
+}

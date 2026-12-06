@@ -1,0 +1,36 @@
+{
+  "action": "started staging workflow on feature/certificate; shop open on Base Sepolia, manager off (no staging OpenRouter key)",
+  "agent": "Claude Cowork (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "17cd5c1aa3136bf17c3763b2a9d00e352d88ea48e218bf1df43f2e824ecc3d50",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 243,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "run",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "38c392ed213361e8761562800b6a5538ec8d64d960c1cb5b406a871cfb695c7d",
+  "recorded_at": "2026-12-05T15:45:00-05:00",
+  "reference": null,
+  "refers_to": {
+    "relation": "follows",
+    "seq": 235,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 236,
+  "signatures": [],
+  "source": "GitHub Actions",
+  "source_id": "run 47565127902",
+  "system": "director-office-staging CVM",
+  "time": "2026-12-05T15:23:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "GitHub Actions staging workflow",
+  "writer": "operator/rachel"
+}

@@ -1,0 +1,32 @@
+{
+  "action": "read Base: app registration transaction (KMS is 0x2f83172a49584c017f2b256f0fb2dca14126ba9c) and KMS events since block 65200000, including an Upgraded at block 66062742",
+  "agent": "Claude Code (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "e404c84dc7e161843f763106f9562b703c3d9258492eba1a2e578d18d5b44307",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 316,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "read",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "f59532e3a5d3b5a95350bbd7e955d35bd9075700669ccc917cb559c72f2f0b1d",
+  "recorded_at": "2026-12-05T21:24:00-05:00",
+  "reference": "0x14c5157f72853fcfaa40d55f860099d56982f0bb51a72605ada669d28786aead",
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 306,
+  "signatures": [],
+  "source": "Base",
+  "source_id": null,
+  "system": "Base",
+  "time": "2026-12-05T21:18:00-05:00",
+  "time_quality": "estimated",
+  "type": "operator report",
+  "via": "Base RPC",
+  "writer": "operator/rachel"
+}

@@ -1,0 +1,36 @@
+{
+  "action": "pushed fixes to company-log branch mirror/observe: pinned commit corrected, commit step safe when a folder is missing",
+  "agent": "Claude Code (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "8cf5c82831c8bd31ec49fbb696879d49cc3e1dd4448fbf36c2f35dbaa13f735b",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 314,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "update",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "58b0e63b1734476e650bf7f34abaf314ea9bdd56c6a51f19f997cd00370ade05",
+  "recorded_at": "2026-12-05T21:24:00-05:00",
+  "reference": null,
+  "refers_to": {
+    "relation": "follows",
+    "seq": 298,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 304,
+  "signatures": [],
+  "source": "GitHub",
+  "source_id": "mirror/observe",
+  "system": "Coeternal-LLC/company-log",
+  "time": "2026-12-05T21:14:00-05:00",
+  "time_quality": "estimated",
+  "type": "operator report",
+  "via": "git push",
+  "writer": "operator/rachel"
+}

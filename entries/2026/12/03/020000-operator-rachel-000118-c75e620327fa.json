@@ -1,0 +1,32 @@
+{
+  "action": "clicked Deploy; refused: compose hash not registered for this app",
+  "agent": null,
+  "amount": null,
+  "basis": "reported",
+  "entry_sha256": "c75e620327fa36b004345d0e9b126f3cd4279367676e91d931a6af4d13591182",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 121,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "deploy",
+  "operator": "rachel",
+  "outcome": "failure",
+  "prev_entry_sha256": "562fb50cdf3f5650244d91fd00cea68e152eed235bb303e974ae7abee7d6aaa9",
+  "recorded_at": "2026-12-04T17:05:00-05:00",
+  "reference": "request 5654e3d87b9a60f6b0a800ed30aa8023",
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 118,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "Phala Cloud coeternal-spirit",
+  "time": "2026-12-02T21:00:00-05:00",
+  "time_quality": "estimated",
+  "type": "operator report",
+  "via": "Phala dashboard, Chrome",
+  "writer": "operator/rachel"
+}

@@ -1,0 +1,32 @@
+{
+  "action": "opened pull request #4, staging CVM and deploy filtering",
+  "agent": "Claude Cowork (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "7e812bce53fb278cc708152404d3acbfa2da9a4d6b3e039d6367047888a2f30c",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 190,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "create",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "edba2f9b5c79c62a976a3a37c51ba4f725a69976b5d271b5b987984f2aa43ce0",
+  "recorded_at": "2026-12-04T18:31:00-05:00",
+  "reference": "Coeternal-LLC/director-office#4",
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 183,
+  "signatures": [],
+  "source": "GitHub API",
+  "source_id": "PR 4",
+  "system": "Coeternal-LLC/director-office",
+  "time": "2026-12-04T18:17:12-05:00",
+  "time_quality": "exact",
+  "type": "operator report",
+  "via": "GitHub API",
+  "writer": "operator/rachel"
+}

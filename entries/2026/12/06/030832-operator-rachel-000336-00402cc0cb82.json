@@ -1,0 +1,36 @@
+{
+  "action": "production office redeployed from director-office main 506005c (record format, private files on, boot attestations, collectors, availability, leak check); healthy, 9 entries verify with signatures, new service identity attestation at seq 8; no vendor collectors on (no read keys in production yet)",
+  "agent": "Claude Code (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "00402cc0cb82df33cfbea2c69f7b7f216adabe01e5cb424953d2120d71f670ac",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 346,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "deploy",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "a06d471e4c877ec0aee236c2cd224fe251f7ceb8c36e0c6afb56b6cbf91a3ef5",
+  "recorded_at": "2026-12-05T22:10:00-05:00",
+  "reference": "Coeternal-LLC/director-office@506005c",
+  "refers_to": {
+    "relation": "follows",
+    "seq": 329,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 336,
+  "signatures": [],
+  "source": "GitHub Actions",
+  "source_id": "run 47599663079",
+  "system": "director-office CVM",
+  "time": "2026-12-05T22:08:32-05:00",
+  "time_quality": "exact",
+  "type": "operator report",
+  "via": "GitHub Actions ship workflow",
+  "writer": "operator/rachel"
+}

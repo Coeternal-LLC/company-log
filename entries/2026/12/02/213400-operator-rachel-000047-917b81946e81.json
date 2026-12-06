@@ -1,0 +1,32 @@
+{
+  "action": "checked app contract owner is owner wallet; CVM still absent 33 min after deploy",
+  "agent": "Claude Cowork (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "917b81946e81fea8371d15da247fd837d2021254a939d44968735ab653f8da60",
+  "evidence": null,
+  "imported": {
+    "from": "operator-log",
+    "original_seq": 47,
+    "original_sha256": "68f1da200d4fc46f638be350ff88aedbabe94f8cd63915d49bb65cf312f7c145"
+  },
+  "kind": "action",
+  "operation": "read",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "822cc8f7bbdd6c7dc44706a36f11fb37e761b3ddaa80961f5f76dac64e869e3a",
+  "recorded_at": "2026-12-02T19:31:31-05:00",
+  "reference": "0x3e3b98d2063fe0568e0ad99763e49527023dac72",
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 47,
+  "signatures": null,
+  "source": "shell clock",
+  "source_id": null,
+  "system": "Base",
+  "time": "2026-12-02T16:34:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "Base RPC, Phala CLI",
+  "writer": "operator/rachel"
+}

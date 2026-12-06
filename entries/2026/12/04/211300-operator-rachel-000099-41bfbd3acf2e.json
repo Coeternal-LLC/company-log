@@ -1,0 +1,37 @@
+{
+  "action": "emailed amended certificates of formation for Coeternal Creator LLC, Coeternal Spirit LLC, Coeternal Word LLC",
+  "agent": null,
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "41bfbd3acf2e5b148f7a8f57ad2097753748f11e31c8d7ac124883be78da5d66",
+  "evidence": null,
+  "imported": {
+    "edited": true,
+    "from": "operator-sheet",
+    "original_seq": 100,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "publish",
+  "operator": "rachel",
+  "outcome": "pending",
+  "prev_entry_sha256": "1856c4dafb317dc7f928951be51b321f5fc8f1233188367f10bf72693c297c11",
+  "recorded_at": "2026-12-04T16:30:00-05:00",
+  "reference": "SR 20265225634",
+  "refers_to": {
+    "relation": "follows",
+    "seq": 91,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 99,
+  "signatures": [],
+  "source": "email",
+  "source_id": null,
+  "system": "Delaware Division of Corporations",
+  "time": "2026-12-04T16:13:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "email",
+  "writer": "operator/rachel"
+}

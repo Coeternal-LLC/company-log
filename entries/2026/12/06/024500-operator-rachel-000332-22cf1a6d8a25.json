@@ -1,0 +1,36 @@
+{
+  "action": "approved merging ledger pull request 7 (health check and status page)",
+  "agent": null,
+  "amount": null,
+  "basis": "reported",
+  "entry_sha256": "22cf1a6d8a2543181bae959b67d9eaaa75e9ecfdbe635f9e2d198e20ad7a361b",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 342,
+    "original_sha256": null
+  },
+  "kind": "decision",
+  "operation": "approve",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "96f133e45607f718cbe20d564a6cad21431b3173385bf07d80ab006d1a3fbb71",
+  "recorded_at": "2026-12-05T21:49:00-05:00",
+  "reference": null,
+  "refers_to": {
+    "relation": "follows",
+    "seq": 325,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 332,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "Coeternal-LLC/ledger",
+  "time": "2026-12-05T21:45:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "Claude chat",
+  "writer": "operator/rachel"
+}

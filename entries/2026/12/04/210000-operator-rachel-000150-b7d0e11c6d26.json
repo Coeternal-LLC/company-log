@@ -1,0 +1,32 @@
+{
+  "action": "transferred app contract ownership from owner wallet to deploy key",
+  "agent": null,
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "b7d0e11c6d26bfa530dd19ef9b80a6111df422cb542e351577b75cd9d584284f",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 153,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "transfer",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "85d96fef2ef2ce900201fa5c6b7b9609f09b0ea7fc8b52a84852151afb313cd9",
+  "recorded_at": "2026-12-04T17:05:00-05:00",
+  "reference": "0x5b32319712f09afef9938dec7879f6343ba0fa1ae864cd02879b8275dc8fc932",
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 150,
+  "signatures": [],
+  "source": "Base",
+  "source_id": "block 66138122",
+  "system": "DstackApp 0x3e3b98d2063fe0568e0ad99763e49527023dac72 (Base)",
+  "time": "2026-12-04T16:00:00-05:00",
+  "time_quality": "exact",
+  "type": "operator report",
+  "via": "owner wallet, Basescan",
+  "writer": "operator/rachel"
+}

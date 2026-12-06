@@ -1,0 +1,32 @@
+{
+  "action": "started mirror workflow by hand; mirrored company log entries 3 to 5",
+  "agent": "Claude Cowork (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "2104386691d1d4e75210129d07370c0eb185a0e152163000218c05b43d7b35ce",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 197,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "run",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "46e289653d62771c4a7f7f87a8b17ed7822945bb31ae31bf6b143ffd11698732",
+  "recorded_at": "2026-12-04T18:31:00-05:00",
+  "reference": "Coeternal-LLC/company-log@db13bed",
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 190,
+  "signatures": [],
+  "source": "GitHub Actions",
+  "source_id": "run 47446648339",
+  "system": "Coeternal-LLC/company-log",
+  "time": "2026-12-04T18:25:40-05:00",
+  "time_quality": "exact",
+  "type": "operator report",
+  "via": "GitHub API",
+  "writer": "operator/rachel"
+}

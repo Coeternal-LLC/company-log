@@ -1,0 +1,32 @@
+{
+  "action": "opened director-office PR #16 into feature/certificate: the buyer-facing payment rule in literate code",
+  "agent": "Claude Code (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "4b0656ca17b100b2664ac10125467fc48ba4d3fac1933acb00536924f1c394c0",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 366,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "create",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "9992b0d7e94225a0e580677a522542282026ff238638529c8cc6130217677e7e",
+  "recorded_at": "2026-12-06T15:27:00-05:00",
+  "reference": "PR #16",
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 356,
+  "signatures": [],
+  "source": "GitHub",
+  "source_id": "16",
+  "system": "Coeternal-LLC/director-office",
+  "time": "2026-12-06T15:09:30-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "git push; GitHub API",
+  "writer": "operator/rachel"
+}

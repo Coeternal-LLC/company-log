@@ -1,0 +1,36 @@
+{
+  "action": "retargeted PR #10 to main and merged it (vendor record collectors, build attestations)",
+  "agent": "Claude Code (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "c063d39315d5d7f0123d3d4b34245bf5aedafe4b5f5286e5e5803447c3051673",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 332,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "approve",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "44efdf232413aaeafd42fa2f06c49329005ec158d3ffa3e8e93f82b509259094",
+  "recorded_at": "2026-12-05T21:37:00-05:00",
+  "reference": "Coeternal-LLC/director-office@b4cc09a",
+  "refers_to": {
+    "relation": "follows",
+    "seq": 320,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 322,
+  "signatures": [],
+  "source": "GitHub",
+  "source_id": "PR #10",
+  "system": "Coeternal-LLC/director-office",
+  "time": "2026-12-05T21:36:00-05:00",
+  "time_quality": "estimated",
+  "type": "operator report",
+  "via": "GitHub API",
+  "writer": "operator/rachel"
+}

@@ -1,0 +1,32 @@
+{
+  "action": "moved log to a sheet",
+  "agent": "Claude Cowork (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "822cc8f7bbdd6c7dc44706a36f11fb37e761b3ddaa80961f5f76dac64e869e3a",
+  "evidence": null,
+  "imported": {
+    "from": "operator-log",
+    "original_seq": 46,
+    "original_sha256": "a4e4220795952342ab9f4963d66056b42eb093a651423ce6b3e68177da23981d"
+  },
+  "kind": "action",
+  "operation": "create",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "a10378b3df46787b0d1563d44381d457ccefbdd41ab459ac338799b86df57fa8",
+  "recorded_at": "2026-12-02T19:31:31-05:00",
+  "reference": null,
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 46,
+  "signatures": null,
+  "source": "Google Drive",
+  "source_id": "createdTime",
+  "system": "shared drive Coeternal",
+  "time": "2026-12-02T16:33:52-05:00",
+  "time_quality": "exact",
+  "type": "operator report",
+  "via": "Google Sheets",
+  "writer": "operator/rachel"
+}

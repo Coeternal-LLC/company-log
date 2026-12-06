@@ -1,0 +1,36 @@
+{
+  "action": "production updated to compose a82946a9 with anchoring; derived anchor account 0x72E5172b1715aF8C4760606428D68052a37F5CB6 on Base; deploy key read from the production environment",
+  "agent": "GitHub Actions ship workflow",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "7679bb9334524f42e95bc2d3b86d2afb2796fbb07929748c848ac26cee186999",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 220,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "deploy",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "9efe85d80ce6348b82400b7bb5ace2b7c2a4f77d794c42bf998d70f84776bd45",
+  "recorded_at": "2026-12-04T20:12:00-05:00",
+  "reference": "compose hash a82946a9",
+  "refers_to": {
+    "relation": "follows",
+    "seq": 210,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 213,
+  "signatures": [],
+  "source": "company log",
+  "source_id": "seq 6",
+  "system": "Phala Cloud coeternal-spirit",
+  "time": "2026-12-04T19:46:41-05:00",
+  "time_quality": "exact",
+  "type": "operator report",
+  "via": "Phala CLI 1.2.9",
+  "writer": "operator/rachel"
+}

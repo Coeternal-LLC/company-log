@@ -1,0 +1,32 @@
+{
+  "action": "signed Coeternal Creator certificate of formation",
+  "agent": null,
+  "amount": null,
+  "basis": "reported",
+  "entry_sha256": "4d26cd19af41a0365c6cd26f7528d80c30de3ea437a7d5477781b881885a3311",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 92,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "sign",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "8064b4bd13879b305a40dd4acc4eef83700c03fba3d4c5f64ba74b35461d32c7",
+  "recorded_at": "2026-12-04T13:25:00-05:00",
+  "reference": null,
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 92,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "Delaware ICIS",
+  "time": "2026-12-04T12:13:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "icis.corp.delaware.gov",
+  "writer": "operator/rachel"
+}

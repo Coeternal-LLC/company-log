@@ -1,0 +1,33 @@
+{
+  "action": "bought registered agent service for Coeternal Word with gift card",
+  "agent": null,
+  "amount": "50 USD",
+  "basis": "observed",
+  "entry_sha256": "589dfb2aeaef21e121ab11c053f26f846f6743f23d20027c6ed345bf2f9b031d",
+  "evidence": null,
+  "imported": {
+    "edited": true,
+    "from": "operator-sheet",
+    "original_seq": 82,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "pay",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "103e2240ae1957cd5cc187af0fc137ae053f0506bd1dd92b06335a671e88399c",
+  "recorded_at": "2026-12-04T16:30:00-05:00",
+  "reference": "CART1244693",
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 82,
+  "signatures": [],
+  "source": "email notification",
+  "source_id": null,
+  "system": "Harvard Business Services",
+  "time": "2026-12-04T05:16:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "delawareinc.com",
+  "writer": "operator/rachel"
+}

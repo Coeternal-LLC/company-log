@@ -1,0 +1,32 @@
+{
+  "action": "merged ledger PR #6 (watch DstackKms, anchors_stopped alert)",
+  "agent": "Claude Code (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "2f4e784a7eeb32c14e9ccc99bc35f689293ab9b5259f070b0a5ad3aeeafb0063",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 333,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "approve",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "c063d39315d5d7f0123d3d4b34245bf5aedafe4b5f5286e5e5803447c3051673",
+  "recorded_at": "2026-12-05T21:37:00-05:00",
+  "reference": "Coeternal-LLC/ledger@ba90f3c",
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 323,
+  "signatures": [],
+  "source": "GitHub",
+  "source_id": "PR #6",
+  "system": "Coeternal-LLC/ledger",
+  "time": "2026-12-05T21:36:00-05:00",
+  "time_quality": "estimated",
+  "type": "operator report",
+  "via": "GitHub API",
+  "writer": "operator/rachel"
+}

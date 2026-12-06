@@ -1,0 +1,36 @@
+{
+  "action": "decided: Coeternal Spirit LLC, not Coeternal Creator LLC, is settlor of the USD trust; supersedes the settlor in the draft trust agreement",
+  "agent": null,
+  "amount": null,
+  "basis": "reported",
+  "entry_sha256": "32c92df1186e59dea737f5a39424f9e27b1048028f591dff8fa8a2fd85fba4d8",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 377,
+    "original_sha256": null
+  },
+  "kind": "decision",
+  "operation": "decide",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "be28f7198ba792e5ef7daaf79e82a3b1cc795616a8344c4457e86132896eafb6",
+  "recorded_at": "2026-12-06T15:55:00-05:00",
+  "reference": null,
+  "refers_to": {
+    "relation": "supersedes",
+    "seq": 201,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 367,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "company design",
+  "time": "2026-12-05T14:00:00-05:00",
+  "time_quality": "estimated",
+  "type": "operator report",
+  "via": "Claude chat",
+  "writer": "operator/rachel"
+}

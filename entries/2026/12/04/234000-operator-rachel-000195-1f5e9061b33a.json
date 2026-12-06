@@ -1,0 +1,36 @@
+{
+  "action": "rotated the staging model key and replaced STAGING_MODEL_API_KEY (values not logged)",
+  "agent": null,
+  "amount": null,
+  "basis": "reported",
+  "entry_sha256": "1f5e9061b33ae874ac25760dddf33cc935ff80539ad0fd2be5087c5e78d8296d",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 202,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "update",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "ac4543f3c2ae6e292efc5976ee7c9c3f1959a97308df232a5c14fffd085b4fcf",
+  "recorded_at": "2026-12-04T18:46:00-05:00",
+  "reference": null,
+  "refers_to": {
+    "relation": "follows",
+    "seq": 194,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 195,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "Coeternal-LLC/director-office",
+  "time": "2026-12-04T18:40:00-05:00",
+  "time_quality": "estimated",
+  "type": "operator report",
+  "via": "Phala dashboard, GitHub web",
+  "writer": "operator/rachel"
+}

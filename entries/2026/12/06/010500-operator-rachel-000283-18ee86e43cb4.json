@@ -1,0 +1,36 @@
+{
+  "action": "pushed repo heads seen (hourly, unfunded or not) and company-log added to anchored repos, to feature/office-records",
+  "agent": "Claude Code (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "18ee86e43cb48aff09a105e13e064b5dae911774c30d5b952778e7fea6096136",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 293,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "update",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "0cb47fea83e2f4e1f1565a98d876f1c55b4353465ac6068428deb95fce27c238",
+  "recorded_at": "2026-12-05T20:12:00-05:00",
+  "reference": null,
+  "refers_to": {
+    "relation": "follows",
+    "seq": 282,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 283,
+  "signatures": [],
+  "source": "GitHub",
+  "source_id": "feature/office-records",
+  "system": "Coeternal-LLC/director-office",
+  "time": "2026-12-05T20:05:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "git push",
+  "writer": "operator/rachel"
+}

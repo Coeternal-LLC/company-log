@@ -1,0 +1,32 @@
+{
+  "action": "obtained EIN for Coeternal Word LLC; Rachel as responsible party and sole member; located in District of Columbia",
+  "agent": null,
+  "amount": null,
+  "basis": "reported",
+  "entry_sha256": "5d474f32b9aad55ddf1dc9a631badc631426f296684b914feffdab4938be041b",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 200,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "create",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "81441eff0cbde152c30af6f18b70e1683b32698930cfc07f1606488c0cba6cf1",
+  "recorded_at": "2026-12-04T18:38:00-05:00",
+  "reference": null,
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 193,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "IRS",
+  "time": "2026-12-04T18:36:00-05:00",
+  "time_quality": "estimated",
+  "type": "operator report",
+  "via": "IRS online EIN application",
+  "writer": "operator/rachel"
+}

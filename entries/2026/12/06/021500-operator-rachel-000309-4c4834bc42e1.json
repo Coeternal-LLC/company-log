@@ -1,0 +1,32 @@
+{
+  "action": "created Increase sandbox API key for the staging manager and added repo secret STAGING_INCREASE_API_KEY (value not logged)",
+  "agent": null,
+  "amount": null,
+  "basis": "reported",
+  "entry_sha256": "4c4834bc42e1f963aa605032f30835c10bbce3b41b06f0e8103472bbcdd49176",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 319,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "create",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "71e21eafe0c839b31139cb1d6d44feda8456068a293dcd6fbe09e61eda7d4514",
+  "recorded_at": "2026-12-05T21:55:00-05:00",
+  "reference": null,
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 309,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "Increase sandbox; Coeternal-LLC/director-office",
+  "time": "2026-12-05T21:15:00-05:00",
+  "time_quality": "estimated",
+  "type": "operator report",
+  "via": "dashboard.increase.com; GitHub settings",
+  "writer": "operator/rachel"
+}

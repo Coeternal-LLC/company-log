@@ -1,0 +1,32 @@
+{
+  "action": "renamed repo director-log to company-log",
+  "agent": "Claude Cowork (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "3c90649987fb7f960d326c0dbd72883835cc1e5e7577ad5fe633a6f08e204b74",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 112,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "update",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "1c6b3b44aaa0b5f7cc484e59619e931f19659843d1d587830ba0085a2e59e02b",
+  "recorded_at": "2026-12-04T17:05:00-05:00",
+  "reference": null,
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 109,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "Coeternal-LLC/company-log",
+  "time": "2026-12-02T19:54:00-05:00",
+  "time_quality": "estimated",
+  "type": "operator report",
+  "via": "GitHub web, Chrome",
+  "writer": "operator/rachel"
+}

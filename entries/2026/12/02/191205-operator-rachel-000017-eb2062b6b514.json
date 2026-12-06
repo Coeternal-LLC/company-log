@@ -1,0 +1,32 @@
+{
+  "action": "started image build workflow by hand",
+  "agent": "Claude Cowork (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "eb2062b6b514cd76f85a5b6cf4a26650b939fea0e89e3e4f3ea5ef04db43bb73",
+  "evidence": null,
+  "imported": {
+    "from": "operator-log",
+    "original_seq": 17,
+    "original_sha256": "abff2a80602f32ff1dbe5e0cba38cb1e1e6c6507c7416f5662c8787c058299a8"
+  },
+  "kind": "action",
+  "operation": "run",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "eb1474c327d13602e1a385bdc2f6a346dd9e7bc9a44f0f13181353bd10cbcb35",
+  "recorded_at": "2026-12-02T19:31:31-05:00",
+  "reference": null,
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 17,
+  "signatures": null,
+  "source": "GitHub Actions",
+  "source_id": "run 46948673921",
+  "system": "Coeternal-LLC/director",
+  "time": "2026-12-02T14:12:05-05:00",
+  "time_quality": "exact",
+  "type": "operator report",
+  "via": "GitHub API",
+  "writer": "operator/rachel"
+}

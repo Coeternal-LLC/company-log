@@ -1,0 +1,32 @@
+{
+  "action": "decided: operator log format v1; no free text",
+  "agent": null,
+  "amount": null,
+  "basis": "reported",
+  "entry_sha256": "426e285faddc6433511ad6d5b89aa9d77e9dcff67aa63bfe8a11c3ebc2d0181d",
+  "evidence": null,
+  "imported": {
+    "from": "operator-log",
+    "original_seq": 67,
+    "original_sha256": "9d95722075ccfe958570f8d5d29a00e4a97df9142c391daf8406ce789f2b8816"
+  },
+  "kind": "decision",
+  "operation": "decide",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "1df6109c44ec259b5dda4808caa6cc92f89ba14dd87018154a9d54b929eedcac",
+  "recorded_at": "2026-12-02T19:31:31-05:00",
+  "reference": null,
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 67,
+  "signatures": null,
+  "source": "conversation",
+  "source_id": null,
+  "system": "company design",
+  "time": "2026-12-02T18:20:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "Claude chat",
+  "writer": "operator/rachel"
+}

@@ -1,0 +1,36 @@
+{
+  "action": "pushed the treasury sweep (EIP-3009, one nonce per order, destination always the treasury, off unless the token's domain separator matches the chain) to feature/certificate; merged into staging by the integration session",
+  "agent": "Claude Cowork (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "e893905d78d22ee08711033340d6ca8017f938df3c26b5c942297dcf84f53ea3",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 296,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "update",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "c6ba3c3c0a791980fc3c49f655a6033dd286894e628abcf3f9d437b5edadb51a",
+  "recorded_at": "2026-12-05T20:52:00-05:00",
+  "reference": "Coeternal-LLC/director-office@7c11d44",
+  "refers_to": {
+    "relation": "follows",
+    "seq": 285,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 286,
+  "signatures": [],
+  "source": "GitHub",
+  "source_id": "feature/certificate",
+  "system": "Coeternal-LLC/director-office",
+  "time": "2026-12-05T20:25:00-05:00",
+  "time_quality": "estimated",
+  "type": "operator report",
+  "via": "git push",
+  "writer": "operator/rachel"
+}

@@ -1,0 +1,36 @@
+{
+  "action": "created CVM director-office-staging on Phala KMS (no on-chain approval), tdx.small; healthy, no model key yet",
+  "agent": "GitHub Actions staging workflow",
+  "amount": "0.058 USD/hour",
+  "basis": "observed",
+  "entry_sha256": "0e419e649f4d7f711c3fa9b5ee323a50a992b1b5c405f6814c3f7552ffe22515",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 191,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "create",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "7e812bce53fb278cc708152404d3acbfa2da9a4d6b3e039d6367047888a2f30c",
+  "recorded_at": "2026-12-04T18:31:00-05:00",
+  "reference": "app deefd97fe8236f7f3f67b8e239aef8c36af8b494",
+  "refers_to": {
+    "relation": "follows",
+    "seq": 181,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 184,
+  "signatures": [],
+  "source": "GitHub Actions",
+  "source_id": "run 47445423590",
+  "system": "Phala Cloud coeternal-spirit",
+  "time": "2026-12-04T18:19:02-05:00",
+  "time_quality": "exact",
+  "type": "operator report",
+  "via": "Phala CLI 1.2.9",
+  "writer": "operator/rachel"
+}

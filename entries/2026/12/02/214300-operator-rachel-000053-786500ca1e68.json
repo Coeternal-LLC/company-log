@@ -1,0 +1,32 @@
+{
+  "action": "decided: observed outside events recorded by independent watchers in a public ledger repo",
+  "agent": null,
+  "amount": null,
+  "basis": "reported",
+  "entry_sha256": "786500ca1e682701364ac7e64d3e8edd78dd211a774e6cad1554b05601fd9f74",
+  "evidence": null,
+  "imported": {
+    "from": "operator-log",
+    "original_seq": 53,
+    "original_sha256": "e3330d078510610f0bf2fa31c3ae83338e4720e8a42fa75f27284b08120ce8b1"
+  },
+  "kind": "decision",
+  "operation": "decide",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "b7f78749c9fdef536ec59d1eadf66dfb627a5cc7c09005fbca95f9c860ac7e2e",
+  "recorded_at": "2026-12-02T19:31:31-05:00",
+  "reference": null,
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 53,
+  "signatures": null,
+  "source": "conversation",
+  "source_id": null,
+  "system": "company design",
+  "time": "2026-12-02T16:43:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "Claude chat",
+  "writer": "operator/rachel"
+}

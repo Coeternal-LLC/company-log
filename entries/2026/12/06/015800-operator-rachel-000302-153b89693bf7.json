@@ -1,0 +1,36 @@
+{
+  "action": "merged feature/collectors (Phala, GitHub, Cloudflare sources) into staging and pushed; staging healthy, only openrouter source on",
+  "agent": "Claude Code (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "153b89693bf7030c93ae28e3c836158afb9726775e5870da159eb40bd622ac92",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 312,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "deploy",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "5c999a511ef20c01d8096a743b0a9c63838a282f49d4109c46a525511f186ad8",
+  "recorded_at": "2026-12-05T21:24:00-05:00",
+  "reference": "Coeternal-LLC/director-office@81f9ab4",
+  "refers_to": {
+    "relation": "follows",
+    "seq": 296,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 302,
+  "signatures": [],
+  "source": "GitHub Actions",
+  "source_id": "run 47595682739",
+  "system": "director-office-staging CVM",
+  "time": "2026-12-05T20:58:00-05:00",
+  "time_quality": "estimated",
+  "type": "operator report",
+  "via": "GitHub Actions staging workflow",
+  "writer": "operator/rachel"
+}

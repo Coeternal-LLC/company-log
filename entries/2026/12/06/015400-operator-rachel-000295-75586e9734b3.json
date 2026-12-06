@@ -1,0 +1,36 @@
+{
+  "action": "ran collect workflow on staging: OpenRouter vendor record seq 94, key usage 0.07092 equals logged calls' cost",
+  "agent": "Claude Code (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "75586e9734b365d5845154f500312ad19af0c20555b4b77fcb4c106d907ddb41",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 305,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "run",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "1cd16e7391e351a06dc13b46b16d16f59f5aa9d5d576ae988721519bbe8bbc8f",
+  "recorded_at": "2026-12-05T21:15:00-05:00",
+  "reference": null,
+  "refers_to": {
+    "relation": "follows",
+    "seq": 294,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 295,
+  "signatures": [],
+  "source": "GitHub Actions",
+  "source_id": "run 47595324224",
+  "system": "director-office-staging CVM",
+  "time": "2026-12-05T20:54:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "GitHub Actions collect workflow",
+  "writer": "operator/rachel"
+}

@@ -1,0 +1,32 @@
+{
+  "action": "started watch-base workflow by hand; caught up to block 66159025",
+  "agent": "Claude Cowork (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "c3c530101b46c520739d552c29368603e0b46032d63ecc84ba36eefc8f6762a8",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 166,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "run",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "9952cbbed9511a6fdf6551cf6b064a45907d31c8b7c2dc8bc3730370dedd4604",
+  "recorded_at": "2026-12-04T17:11:00-05:00",
+  "reference": "Coeternal-LLC/ledger@93b7477",
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 163,
+  "signatures": [],
+  "source": "GitHub Actions",
+  "source_id": "run 47435095978",
+  "system": "Coeternal-LLC/ledger",
+  "time": "2026-12-04T17:07:01-05:00",
+  "time_quality": "exact",
+  "type": "operator report",
+  "via": "GitHub API",
+  "writer": "operator/rachel"
+}

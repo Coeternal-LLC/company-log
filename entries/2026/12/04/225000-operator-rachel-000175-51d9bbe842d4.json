@@ -1,0 +1,32 @@
+{
+  "action": "added CLAUDE_TRIGGER_TOKEN to the director-office CVM environment by mistake; this staged an update with compose hash 752a05ed needing a signature from the old owner wallet",
+  "agent": null,
+  "amount": null,
+  "basis": "reported",
+  "entry_sha256": "51d9bbe842d40500cb8fcbb4c319c90a01e7e43619279ba0df8a10794a381fb8",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 182,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "configure",
+  "operator": "rachel",
+  "outcome": "other",
+  "prev_entry_sha256": "4b8269b97a63f5544d056ffa84ca29fb78dc1036d6fd4ed59233418d165a5049",
+  "recorded_at": "2026-12-04T18:31:00-05:00",
+  "reference": "compose hash 752a05ed",
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 175,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "Phala Cloud coeternal-spirit",
+  "time": "2026-12-04T17:50:00-05:00",
+  "time_quality": "estimated",
+  "type": "operator report",
+  "via": "Phala dashboard",
+  "writer": "operator/rachel"
+}

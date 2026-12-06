@@ -1,0 +1,32 @@
+{
+  "action": "started ship workflow by hand",
+  "agent": "Claude Cowork (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "0753f9e03d3227bd17b98a470d90ea590278d04870d17feda8009176b5586334",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 162,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "run",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "46251b2cccf18f674a01cf836414ea366de47ce6962030c1b3540ab69d15f51d",
+  "recorded_at": "2026-12-04T17:05:00-05:00",
+  "reference": null,
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 159,
+  "signatures": [],
+  "source": "GitHub Actions",
+  "source_id": "run 47432116639",
+  "system": "Coeternal-LLC/director-office",
+  "time": "2026-12-04T16:48:09-05:00",
+  "time_quality": "exact",
+  "type": "operator report",
+  "via": "GitHub API",
+  "writer": "operator/rachel"
+}

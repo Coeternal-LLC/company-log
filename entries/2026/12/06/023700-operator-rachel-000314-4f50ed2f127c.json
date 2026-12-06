@@ -1,0 +1,36 @@
+{
+  "action": "staging office issued certificate serial 2 of 10 and swept the order into the treasury; verified on chain: order address 0, treasury 2.00 USDC; all 112 entries verify with signatures; inscription absent from public entries",
+  "agent": "director-office-staging CVM",
+  "amount": "1.00 USDC (testnet)",
+  "basis": "observed",
+  "entry_sha256": "4f50ed2f127ce675c4d562b801f4e2fab522827046f51d8aa7bf3257ea5e92a5",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 324,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "transfer",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "60d98121b53d543bb2ba41b252e1bc5afd033276297741bcbc26052044ce18fb",
+  "recorded_at": "2026-12-05T21:55:00-05:00",
+  "reference": "0x82e86cd7ef60750056eb9abb26cbb51da4367ab5ade52985c9835a25673c919a",
+  "refers_to": {
+    "relation": "follows",
+    "seq": 313,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 314,
+  "signatures": [],
+  "source": "staging log",
+  "source_id": "seq 109 to 111",
+  "system": "Base Sepolia",
+  "time": "2026-12-05T21:37:00-05:00",
+  "time_quality": "estimated",
+  "type": "operator report",
+  "via": "shop watcher and sweep",
+  "writer": "operator/rachel"
+}

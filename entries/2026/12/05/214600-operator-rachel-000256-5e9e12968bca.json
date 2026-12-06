@@ -1,0 +1,36 @@
+{
+  "action": "added repo secret STAGING_OPENROUTER_API_KEY (value not logged)",
+  "agent": null,
+  "amount": null,
+  "basis": "reported",
+  "entry_sha256": "5e9e12968bca21bf76dca0ad853303ea96269eb38a26c83d76d802177d5c8189",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 265,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "configure",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "3ddb1610624f14917c18bcce301b653003cb487ea7c884f6fceb6d6cd67e8dec",
+  "recorded_at": "2026-12-05T16:52:00-05:00",
+  "reference": null,
+  "refers_to": {
+    "relation": "follows",
+    "seq": 255,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 256,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "Coeternal-LLC/director-office",
+  "time": "2026-12-05T16:46:00-05:00",
+  "time_quality": "estimated",
+  "type": "operator report",
+  "via": "GitHub settings",
+  "writer": "operator/rachel"
+}

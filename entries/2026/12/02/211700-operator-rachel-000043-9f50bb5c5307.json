@@ -1,0 +1,32 @@
+{
+  "action": "confirmed no CVMs left in personal Phala workspace",
+  "agent": "Claude Cowork (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "9f50bb5c53070cc6c5d152a03ddd902cd1142211aa0b2e5ed578669b702e31c6",
+  "evidence": null,
+  "imported": {
+    "from": "operator-log",
+    "original_seq": 43,
+    "original_sha256": "70cfeef1dfd3c47756c038bd89745a8e6628c70dbefe086aa039748b3a4f4198"
+  },
+  "kind": "action",
+  "operation": "read",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "63b822ae1ae93b0d6be47e8f3de9d8c8631f08c8158cd0b28dd14fa3c12e0c25",
+  "recorded_at": "2026-12-02T19:31:31-05:00",
+  "reference": null,
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 43,
+  "signatures": null,
+  "source": "shell clock",
+  "source_id": null,
+  "system": "Phala workspace (personal)",
+  "time": "2026-12-02T16:17:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "Phala CLI",
+  "writer": "operator/rachel"
+}

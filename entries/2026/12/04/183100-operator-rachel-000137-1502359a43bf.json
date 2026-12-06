@@ -1,0 +1,32 @@
+{
+  "action": "decided: company log published by an outside mirror pulling from the office; the office holds no GitHub credential",
+  "agent": null,
+  "amount": null,
+  "basis": "reported",
+  "entry_sha256": "1502359a43bfca71320a63e92df3264f297c41f910e12baeae618278af9fbc04",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 140,
+    "original_sha256": null
+  },
+  "kind": "decision",
+  "operation": "decide",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "9359789cf499c07421baed85485da39a8c1a298afbc3e8f26f261731356d341d",
+  "recorded_at": "2026-12-04T17:05:00-05:00",
+  "reference": null,
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 137,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "company design",
+  "time": "2026-12-04T13:31:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "Claude chat",
+  "writer": "operator/rachel"
+}

@@ -1,0 +1,32 @@
+{
+  "action": "removed empty file committed by mistake from feature/record-import",
+  "agent": "Claude Code (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "a4e24ef8c5160aaafcc21d65c8b402b4aa9d339cc6c14f6719e841c0e0b39d3f",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 268,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "update",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "daff44213ed2f03e1c7f3b387cd15cecd3b2e4d04a0ab46c5a55e76eb487e017",
+  "recorded_at": "2026-12-05T17:00:00-05:00",
+  "reference": "Coeternal-LLC/director-office@019df64",
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 259,
+  "signatures": [],
+  "source": "GitHub",
+  "source_id": "feature/record-import",
+  "system": "Coeternal-LLC/director-office",
+  "time": "2026-12-05T16:51:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "git push",
+  "writer": "operator/rachel"
+}

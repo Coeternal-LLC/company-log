@@ -1,0 +1,36 @@
+{
+  "action": "started staging workflow on feature/certificate, cancelling the staging-branch deploy in progress; Phala update failed: CVM could not get its keys from KMS at boot",
+  "agent": "Claude Cowork (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "58ede25e4ac666c5a0d2e556561c09702b2b7e4c56c6976034379f7677f88d61",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 272,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "deploy",
+  "operator": "rachel",
+  "outcome": "failure",
+  "prev_entry_sha256": "0400e860f8a96b159c4547c25c5f6f49faec9712bfc7089021a14c8ea5dd69b3",
+  "recorded_at": "2026-12-05T17:18:00-05:00",
+  "reference": null,
+  "refers_to": {
+    "relation": "follows",
+    "seq": 262,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 263,
+  "signatures": [],
+  "source": "GitHub Actions",
+  "source_id": "run 47573779799",
+  "system": "director-office-staging CVM",
+  "time": "2026-12-05T16:54:05-05:00",
+  "time_quality": "exact",
+  "type": "operator report",
+  "via": "GitHub Actions staging workflow",
+  "writer": "operator/rachel"
+}

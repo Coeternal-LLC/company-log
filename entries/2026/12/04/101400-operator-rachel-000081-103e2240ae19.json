@@ -1,0 +1,32 @@
+{
+  "action": "activated 50 USD gift card",
+  "agent": null,
+  "amount": null,
+  "basis": "reported",
+  "entry_sha256": "103e2240ae1957cd5cc187af0fc137ae053f0506bd1dd92b06335a671e88399c",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 81,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "configure",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "0861e96295f0287fa79e26c12b3b6ac7c1c2d12c142409b1f0b65e19e17edbe0",
+  "recorded_at": "2026-12-04T13:25:00-05:00",
+  "reference": null,
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 81,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "gift card",
+  "time": "2026-12-04T05:14:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "perfectgift.com",
+  "writer": "operator/rachel"
+}

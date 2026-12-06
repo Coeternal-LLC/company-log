@@ -1,0 +1,36 @@
+{
+  "action": "gave the staging manager a read-only bank check; Increase sandbox has no accounts",
+  "agent": "Claude Cowork (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "4ea85d0c0a66b5acf51517757acb295982f7f7605be7c79f74853696ba3d8b63",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 322,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "run",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "a0c2718b8900b9a2bb1765cf371a80e46c11ca5c1fc23235ed7394d34ad2049f",
+  "recorded_at": "2026-12-05T21:55:00-05:00",
+  "reference": null,
+  "refers_to": {
+    "relation": "follows",
+    "seq": 310,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 312,
+  "signatures": [],
+  "source": "staging log",
+  "source_id": "seq 102 to 107",
+  "system": "director-office-staging CVM",
+  "time": "2026-12-05T21:33:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "GitHub Actions manager workflow",
+  "writer": "operator/rachel"
+}

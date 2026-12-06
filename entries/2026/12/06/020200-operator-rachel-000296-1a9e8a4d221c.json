@@ -1,0 +1,32 @@
+{
+  "action": "pushed Phala, GitHub and Cloudflare vendor record sources and build attestations to feature/collectors; deployed to staging",
+  "agent": "Claude Code (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "1a9e8a4d221ca1dfe635989310a851e58f5d950cc9826537d0c2f4d45b6eb29f",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 306,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "update",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "75586e9734b365d5845154f500312ad19af0c20555b4b77fcb4c106d907ddb41",
+  "recorded_at": "2026-12-05T21:15:00-05:00",
+  "reference": null,
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 296,
+  "signatures": [],
+  "source": "GitHub Actions",
+  "source_id": "run 47596298050",
+  "system": "Coeternal-LLC/director-office",
+  "time": "2026-12-05T21:02:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "git push",
+  "writer": "operator/rachel"
+}

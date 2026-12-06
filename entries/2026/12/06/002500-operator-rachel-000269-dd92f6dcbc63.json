@@ -1,0 +1,36 @@
+{
+  "action": "merged feature/office-records and feature/certificate into staging and pushed; staging came up healthy and signed",
+  "agent": "Claude Code (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "dd92f6dcbc6353892c35e77d7824606e916e1501145a3cd0e851675e4d1ae280",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 278,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "deploy",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "32fabf16a8c69906c2c947a705a57f69592c5191734f901bbab852da1a70e7a5",
+  "recorded_at": "2026-12-05T19:32:00-05:00",
+  "reference": "Coeternal-LLC/director-office@5dd699e",
+  "refers_to": {
+    "relation": "follows",
+    "seq": 268,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 269,
+  "signatures": [],
+  "source": "GitHub Actions",
+  "source_id": "run 47587797072",
+  "system": "director-office-staging CVM",
+  "time": "2026-12-05T19:25:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "GitHub Actions staging workflow",
+  "writer": "operator/rachel"
+}

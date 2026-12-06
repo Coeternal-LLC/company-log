@@ -1,0 +1,36 @@
+{
+  "action": "staging manager read-only bank check: found Test Account 1, $0.00, no transactions",
+  "agent": "Claude Code (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "282a966fd58eb3677262f7c10bb145d67b9932f8fd9c3ab70dab9fa9d076aa07",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 352,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "run",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "2f2d454ddbaa4d244fe5ed4992ecf4eff8a16205dfb2bb41995d6780826b0782",
+  "recorded_at": "2026-12-06T14:44:00-05:00",
+  "reference": "staging seq 144-151",
+  "refers_to": {
+    "relation": "follows",
+    "seq": 341,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 342,
+  "signatures": [],
+  "source": "GitHub Actions",
+  "source_id": "run 47690596785",
+  "system": "director-office-staging CVM",
+  "time": "2026-12-06T14:19:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "GitHub Actions manager workflow",
+  "writer": "operator/rachel"
+}

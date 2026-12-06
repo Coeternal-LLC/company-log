@@ -1,0 +1,32 @@
+{
+  "action": "merged pull request #4, staging CVM and deploy filtering; no production deploy started",
+  "agent": "Claude Cowork (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "a96c6344a2a0ee2e239789cacf48663c527e4863a2d34010faeb90a908c58477",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 203,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "update",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "1f5e9061b33ae874ac25760dddf33cc935ff80539ad0fd2be5087c5e78d8296d",
+  "recorded_at": "2026-12-04T18:46:00-05:00",
+  "reference": "Coeternal-LLC/director-office#4",
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 196,
+  "signatures": [],
+  "source": "GitHub API",
+  "source_id": "merge 329f81d",
+  "system": "Coeternal-LLC/director-office",
+  "time": "2026-12-04T18:41:13-05:00",
+  "time_quality": "exact",
+  "type": "operator report",
+  "via": "GitHub API",
+  "writer": "operator/rachel"
+}

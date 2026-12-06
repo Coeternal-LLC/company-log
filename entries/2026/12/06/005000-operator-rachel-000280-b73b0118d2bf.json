@@ -1,0 +1,32 @@
+{
+  "action": "pushed private files to feature/office-records: committed withheld values, encrypted private files to Rachel's age key, office secret guard, mirror copy",
+  "agent": "Claude Code (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "b73b0118d2bf53b35591688d5f52991fa5cc3f888f287c3ced6fb1d66f83755c",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 290,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "update",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "35df4d08317b2403879d8616419eb3e2a23dc4a596a544b700061ad4f3f9b5cb",
+  "recorded_at": "2026-12-05T19:59:00-05:00",
+  "reference": "Coeternal-LLC/director-office@d4f2567",
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 280,
+  "signatures": [],
+  "source": "GitHub",
+  "source_id": "feature/office-records",
+  "system": "Coeternal-LLC/director-office",
+  "time": "2026-12-05T19:50:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "git push",
+  "writer": "operator/rachel"
+}

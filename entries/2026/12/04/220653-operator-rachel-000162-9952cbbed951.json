@@ -1,0 +1,32 @@
+{
+  "action": "merged watcher catch-up into main; deploy key added to watched accounts",
+  "agent": "Claude Cowork (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "9952cbbed9511a6fdf6551cf6b064a45907d31c8b7c2dc8bc3730370dedd4604",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 165,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "update",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "9d9d525a020954f6190d16fb08816e22b58dc59247be6de974e34a387fb739c7",
+  "recorded_at": "2026-12-04T17:11:00-05:00",
+  "reference": "Coeternal-LLC/ledger@500801a",
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 162,
+  "signatures": [],
+  "source": "git",
+  "source_id": "500801a",
+  "system": "Coeternal-LLC/ledger",
+  "time": "2026-12-04T17:06:53-05:00",
+  "time_quality": "exact",
+  "type": "operator report",
+  "via": "git push",
+  "writer": "operator/rachel"
+}

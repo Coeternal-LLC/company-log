@@ -1,0 +1,36 @@
+{
+  "action": "dismissed pending CVM update 752a05ed; never registered",
+  "agent": null,
+  "amount": null,
+  "basis": "reported",
+  "entry_sha256": "3a767f7c5c6d44d73399f80800dac27d4be45c305255459170a38a89a2b96d7e",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 183,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "cancel",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "51d9bbe842d40500cb8fcbb4c319c90a01e7e43619279ba0df8a10794a381fb8",
+  "recorded_at": "2026-12-04T18:31:00-05:00",
+  "reference": "compose hash 752a05ed",
+  "refers_to": {
+    "relation": "follows",
+    "seq": 175,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 176,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "Phala Cloud coeternal-spirit",
+  "time": "2026-12-04T17:52:00-05:00",
+  "time_quality": "estimated",
+  "type": "operator report",
+  "via": "Phala dashboard",
+  "writer": "operator/rachel"
+}

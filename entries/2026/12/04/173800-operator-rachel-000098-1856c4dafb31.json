@@ -1,0 +1,37 @@
+{
+  "action": "emailed name corrections for three registered agent orders",
+  "agent": null,
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "1856c4dafb317dc7f928951be51b321f5fc8f1233188367f10bf72693c297c11",
+  "evidence": null,
+  "imported": {
+    "edited": true,
+    "from": "operator-sheet",
+    "original_seq": 98,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "share",
+  "operator": "rachel",
+  "outcome": "pending",
+  "prev_entry_sha256": "d05a0bc28c4cfcf9d1f494d46e46df9a4ff6c58ae12b255cafbabc059d37f564",
+  "recorded_at": "2026-12-04T16:30:00-05:00",
+  "reference": "CART1244693; CART1244707; CART1244708",
+  "refers_to": {
+    "relation": "follows",
+    "seq": 82,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 98,
+  "signatures": [],
+  "source": "email",
+  "source_id": null,
+  "system": "Harvard Business Services",
+  "time": "2026-12-04T12:38:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "email",
+  "writer": "operator/rachel"
+}

@@ -1,0 +1,32 @@
+{
+  "action": "confirmed email",
+  "agent": null,
+  "amount": null,
+  "basis": "reported",
+  "entry_sha256": "205212373a139996e1df9014298598fffa2875982d3c9f9e5a82d893fad7ac3c",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 74,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "authenticate",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "8d80e63eb13022ddf22724466d813ed61c2d60a3b231608f16ed697db9f348ba",
+  "recorded_at": "2026-12-04T13:25:00-05:00",
+  "reference": null,
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 74,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "Delaware One Stop",
+  "time": "2026-12-04T04:55:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "onestop.delaware.gov",
+  "writer": "operator/rachel"
+}

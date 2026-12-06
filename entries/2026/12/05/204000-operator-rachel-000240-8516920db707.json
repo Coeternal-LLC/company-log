@@ -1,0 +1,32 @@
+{
+  "action": "created throwaway Base Sepolia buyer wallet for the test purchase",
+  "agent": "Claude Cowork (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "8516920db707d33132b5f24e5e49883a710d2810a61e99b7e5e7185c8a8b955f",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 247,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "create",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "e77c4aedfbcfae05e218498b6492f147d000d66482757b50b759f002399c6c5c",
+  "recorded_at": "2026-12-05T15:45:00-05:00",
+  "reference": "0x5c773c5Ec1466a2223FC11ec2C277F731839d4de",
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 240,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "Base Sepolia",
+  "time": "2026-12-05T15:40:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "local key",
+  "writer": "operator/rachel"
+}

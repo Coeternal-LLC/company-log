@@ -1,0 +1,32 @@
+{
+  "action": "pushed mirror build-from-checkout fix to branch mirror-workflow",
+  "agent": "Claude Cowork (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "ccf9084cac7a0d99f55030d25b4dcb8884bac63ebb62a428daf78d07880f689d",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 147,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "update",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "74bbb1dfcff236cc86fcbc8be0575b6f0b0f2b9384358c98cba7cbae0be6345b",
+  "recorded_at": "2026-12-04T17:05:00-05:00",
+  "reference": "Coeternal-LLC/company-log@ca0d8b1",
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 144,
+  "signatures": [],
+  "source": "git",
+  "source_id": "ca0d8b1",
+  "system": "Coeternal-LLC/company-log",
+  "time": "2026-12-04T15:04:27-05:00",
+  "time_quality": "exact",
+  "type": "operator report",
+  "via": "git push",
+  "writer": "operator/rachel"
+}

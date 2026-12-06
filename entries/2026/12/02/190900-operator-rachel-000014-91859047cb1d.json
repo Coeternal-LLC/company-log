@@ -1,0 +1,32 @@
+{
+  "action": "decided: Director code and image public",
+  "agent": null,
+  "amount": null,
+  "basis": "reported",
+  "entry_sha256": "91859047cb1da526c0e74b318deac3acd13c5e740aedb7e88c391be74658990e",
+  "evidence": null,
+  "imported": {
+    "from": "operator-log",
+    "original_seq": 14,
+    "original_sha256": "8eb201bcba0dce989fc56c64fff1d534b157f8c7719fb4e034bcb12f0b9f5db0"
+  },
+  "kind": "decision",
+  "operation": "decide",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "3081e6264e04f85ba59eb51713fce9588edae836974a8640212a9dd5f560c418",
+  "recorded_at": "2026-12-02T19:31:31-05:00",
+  "reference": null,
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 14,
+  "signatures": null,
+  "source": "conversation",
+  "source_id": null,
+  "system": "company design",
+  "time": "2026-12-02T14:09:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "Claude chat",
+  "writer": "operator/rachel"
+}

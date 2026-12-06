@@ -1,0 +1,36 @@
+{
+  "action": "started staging workflow on feature/certificate",
+  "agent": "Claude Cowork (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "e77c4aedfbcfae05e218498b6492f147d000d66482757b50b759f002399c6c5c",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 246,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "run",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "8ba9b12f42058b0d4599bd21f273462aad7dc26b57a61bf7898bc87c05813775",
+  "recorded_at": "2026-12-05T15:45:00-05:00",
+  "reference": null,
+  "refers_to": {
+    "relation": "follows",
+    "seq": 238,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 239,
+  "signatures": [],
+  "source": "GitHub Actions",
+  "source_id": "run 47565817775",
+  "system": "director-office-staging CVM",
+  "time": "2026-12-05T15:37:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "GitHub Actions staging workflow",
+  "writer": "operator/rachel"
+}

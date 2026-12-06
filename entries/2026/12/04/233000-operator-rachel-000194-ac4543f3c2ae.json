@@ -1,0 +1,32 @@
+{
+  "action": "staging Director call failed: model API returned HTTP 400 with the first staging key",
+  "agent": "Claude Cowork (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "ac4543f3c2ae6e292efc5976ee7c9c3f1959a97308df232a5c14fffd085b4fcf",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 201,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "read",
+  "operator": "rachel",
+  "outcome": "failure",
+  "prev_entry_sha256": "5d474f32b9aad55ddf1dc9a631badc631426f296684b914feffdab4938be041b",
+  "recorded_at": "2026-12-04T18:46:00-05:00",
+  "reference": null,
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 194,
+  "signatures": [],
+  "source": "GitHub Actions",
+  "source_id": "run 47446921524",
+  "system": "director-office-staging CVM",
+  "time": "2026-12-04T18:30:00-05:00",
+  "time_quality": "estimated",
+  "type": "operator report",
+  "via": "GitHub Actions decide workflow",
+  "writer": "operator/rachel"
+}

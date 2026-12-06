@@ -1,0 +1,32 @@
+{
+  "action": "decided: decisions logged only when they set rules: governance, custody of keys or money, what is public, who the operators are",
+  "agent": null,
+  "amount": null,
+  "basis": "reported",
+  "entry_sha256": "1df6109c44ec259b5dda4808caa6cc92f89ba14dd87018154a9d54b929eedcac",
+  "evidence": null,
+  "imported": {
+    "from": "operator-log",
+    "original_seq": 66,
+    "original_sha256": "594cba477a8fd0c329fdc4530a871114fe36996f0255bdeec9f856188abffe6d"
+  },
+  "kind": "decision",
+  "operation": "decide",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "e2567ae829622d5d8ebfa95e5115b1de137f0a53c397af1f3b46626ed4aa3dbd",
+  "recorded_at": "2026-12-02T19:31:31-05:00",
+  "reference": null,
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 66,
+  "signatures": null,
+  "source": "conversation",
+  "source_id": null,
+  "system": "company design",
+  "time": "2026-12-02T18:06:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "Claude chat",
+  "writer": "operator/rachel"
+}

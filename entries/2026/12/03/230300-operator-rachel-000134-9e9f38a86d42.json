@@ -1,0 +1,32 @@
+{
+  "action": "renamed CVM director to director-office",
+  "agent": "Claude Cowork (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "9e9f38a86d42cb196ab3a9d76885e56e25f641fb282be21667efe093d0e5449c",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 137,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "update",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "00ab9e13afd66e609d727572b41fc9a0c7be6b40287fa0cac46af6d4d4cd4baf",
+  "recorded_at": "2026-12-04T17:05:00-05:00",
+  "reference": "cvm_pjg37PjB",
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 134,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "Phala Cloud coeternal-spirit",
+  "time": "2026-12-03T18:03:00-05:00",
+  "time_quality": "estimated",
+  "type": "operator report",
+  "via": "Phala API",
+  "writer": "operator/rachel"
+}

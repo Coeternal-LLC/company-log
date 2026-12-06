@@ -1,0 +1,36 @@
+{
+  "action": "installed GitHub App coeternal-cron on company-log only (not ledger)",
+  "agent": null,
+  "amount": null,
+  "basis": "reported",
+  "entry_sha256": "e84276143da9581005519ad5f4680772f7ed306922c3d2851b1ee5a8f849ae08",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 356,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "configure",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "91f8006564837dc5c0f934c430a781407f6609ad4585a8c1ac55baf37ff77799",
+  "recorded_at": "2026-12-06T14:44:00-05:00",
+  "reference": null,
+  "refers_to": {
+    "relation": "follows",
+    "seq": 344,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 346,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "Coeternal-LLC GitHub org",
+  "time": "2026-12-06T14:26:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "GitHub web",
+  "writer": "operator/rachel"
+}

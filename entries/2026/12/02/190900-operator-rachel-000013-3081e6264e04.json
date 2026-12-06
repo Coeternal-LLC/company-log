@@ -1,0 +1,32 @@
+{
+  "action": "created workspace coeternal-spirit",
+  "agent": null,
+  "amount": null,
+  "basis": "reported",
+  "entry_sha256": "3081e6264e04f85ba59eb51713fce9588edae836974a8640212a9dd5f560c418",
+  "evidence": null,
+  "imported": {
+    "from": "operator-log",
+    "original_seq": 13,
+    "original_sha256": "ded468c6427d8bece6aac9facfca6edae19b02938e4f67090e4f20fdd541a919"
+  },
+  "kind": "action",
+  "operation": "create",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "79dacc293ebc27a46c21bb6ba29465afc9743d6faae2ca97ed11b6dac886eea8",
+  "recorded_at": "2026-12-02T19:31:31-05:00",
+  "reference": null,
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 13,
+  "signatures": null,
+  "source": "conversation",
+  "source_id": null,
+  "system": "Phala workspace coeternal-spirit",
+  "time": "2026-12-02T14:09:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "Phala dashboard",
+  "writer": "operator/rachel"
+}

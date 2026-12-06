@@ -1,0 +1,32 @@
+{
+  "action": "decided: shore up the director-office base, then one branch per feature set, workable in any order",
+  "agent": null,
+  "amount": null,
+  "basis": "reported",
+  "entry_sha256": "37a2e76eaf53a36cf71fe8241ce31b86509d3d2a8dabad95f9c5432a07316c63",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 226,
+    "original_sha256": null
+  },
+  "kind": "decision",
+  "operation": "decide",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "696d48515ec4178d81a8bdf81cc563ae9949f98272c5cb2cc008863a1fe862e3",
+  "recorded_at": "2026-12-05T00:39:00-05:00",
+  "reference": null,
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 219,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "company design",
+  "time": "2026-12-05T00:26:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "Claude chat",
+  "writer": "operator/rachel"
+}

@@ -1,0 +1,36 @@
+{
+  "action": "started ledger watcher by hand; first alert opened, issue #2 for compose hash 22ce8082 (expected)",
+  "agent": "Claude Cowork (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "941b998a1570bfebbecc84d51fc8e6c9ecd98dc3bca5a9ab95a892ebe585e918",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 218,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "run",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "ac4c90b90de6e08deea4dd1bde6e42b6b51d93d8bdbebb62b9f0293eaa2ac1ba",
+  "recorded_at": "2026-12-04T20:12:00-05:00",
+  "reference": "Coeternal-LLC/ledger#2",
+  "refers_to": {
+    "relation": "follows",
+    "seq": 209,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 211,
+  "signatures": [],
+  "source": "GitHub Actions",
+  "source_id": "run 47454320002",
+  "system": "Coeternal-LLC/ledger",
+  "time": "2026-12-04T19:26:21-05:00",
+  "time_quality": "exact",
+  "type": "operator report",
+  "via": "GitHub API",
+  "writer": "operator/rachel"
+}

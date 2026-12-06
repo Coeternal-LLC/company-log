@@ -1,0 +1,32 @@
+{
+  "action": "pushed record format change: one public repo, private files encrypted beside entries; merged into feature/record-import and staging",
+  "agent": "Claude Code (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "3d3cb58a84e7ab4a2e6054ef9c9ec6f4c9dfd852d8df0ae7e7bfa9451a840efe",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 276,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "update",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "af28f86ebed18a831f7aadf9291597c94ccca2644c736a5358badebf99b03052",
+  "recorded_at": "2026-12-05T19:23:00-05:00",
+  "reference": "Coeternal-LLC/director-office@d5d19b5",
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 267,
+  "signatures": [],
+  "source": "GitHub",
+  "source_id": "feature/merged-record, staging",
+  "system": "Coeternal-LLC/director-office",
+  "time": "2026-12-05T19:21:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "git push",
+  "writer": "operator/rachel"
+}

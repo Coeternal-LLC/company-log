@@ -1,0 +1,36 @@
+{
+  "action": "merged pull request #1, alerts for governance events",
+  "agent": "Claude Cowork (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "e573fbcd37860089df809994179cb38d838c6e229ec2ac60faf818604d6ae313",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 216,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "update",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "36a35b0f2d136023dabc504f259ace59cff2112dabaa780139e8999ace8468a7",
+  "recorded_at": "2026-12-04T20:12:00-05:00",
+  "reference": "Coeternal-LLC/ledger#1",
+  "refers_to": {
+    "relation": "follows",
+    "seq": 205,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 209,
+  "signatures": [],
+  "source": "GitHub API",
+  "source_id": null,
+  "system": "Coeternal-LLC/ledger",
+  "time": "2026-12-04T19:25:36-05:00",
+  "time_quality": "exact",
+  "type": "operator report",
+  "via": "GitHub API",
+  "writer": "operator/rachel"
+}

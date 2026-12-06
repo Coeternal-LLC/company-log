@@ -1,0 +1,36 @@
+{
+  "action": "confirmed amended certificates received",
+  "agent": null,
+  "amount": null,
+  "basis": "reported",
+  "entry_sha256": "57d26017860b1568a97ccb9bf922dbb93587cda5237fc218e36556ba65ab2e72",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 101,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "read",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "41bfbd3acf2e5b148f7a8f57ad2097753748f11e31c8d7ac124883be78da5d66",
+  "recorded_at": "2026-12-04T16:30:00-05:00",
+  "reference": null,
+  "refers_to": {
+    "relation": "follows",
+    "seq": 99,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 100,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "Delaware Division of Corporations",
+  "time": "2026-12-04T16:14:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "phone",
+  "writer": "operator/rachel"
+}

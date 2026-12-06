@@ -1,0 +1,36 @@
+{
+  "action": "registered compose hash 86a03bda on app contract",
+  "agent": null,
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "24e8be88fbbeca9b9865ed97b15dfbe80669435ffd0a94e2c92bbf1326f3f71d",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 123,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "sign",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "8489c21e9a1b6038ec5d298ec2521e6023259ca55a45efd021b69ecc7e36f410",
+  "recorded_at": "2026-12-04T17:05:00-05:00",
+  "reference": "0x2bf66f6a41729df2c014f2759c534bbf99d9ccb8219935a0aa77bae67df4d52f",
+  "refers_to": {
+    "relation": "follows",
+    "seq": 118,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 120,
+  "signatures": [],
+  "source": "Base",
+  "source_id": "block 65367319",
+  "system": "DstackApp 0x3e3b98d2063fe0568e0ad99763e49527023dac72 (Base)",
+  "time": "2026-12-02T21:10:39-05:00",
+  "time_quality": "exact",
+  "type": "operator report",
+  "via": "owner wallet, Basescan",
+  "writer": "operator/rachel"
+}

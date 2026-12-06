@@ -1,0 +1,32 @@
+{
+  "action": "decided: log entries carry one signature per algorithm, Ed25519 plus SLH-DSA; log heads anchored by hash",
+  "agent": null,
+  "amount": null,
+  "basis": "reported",
+  "entry_sha256": "62cad2ae43da987e60256fa64ea50585f102d3512b66d21513110da52b661ade",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 133,
+    "original_sha256": null
+  },
+  "kind": "decision",
+  "operation": "decide",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "c4c75da70b14977256aed2226a7f24ffd876d2bf1ae8b956398bf88803aa1b3c",
+  "recorded_at": "2026-12-04T17:05:00-05:00",
+  "reference": null,
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 130,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "company design",
+  "time": "2026-12-03T17:20:00-05:00",
+  "time_quality": "estimated",
+  "type": "operator report",
+  "via": "Claude chat",
+  "writer": "operator/rachel"
+}

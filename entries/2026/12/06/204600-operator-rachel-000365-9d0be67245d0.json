@@ -1,0 +1,32 @@
+{
+  "action": "approved the buyer-facing payment rule wording and merging PR #16 into feature/certificate",
+  "agent": null,
+  "amount": null,
+  "basis": "reported",
+  "entry_sha256": "9d0be67245d0825b77c4b8bbf28960c181dcd6eb6354bd9a10aac2abfc071a0c",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 375,
+    "original_sha256": null
+  },
+  "kind": "decision",
+  "operation": "approve",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "8417d4c68af4e26245fa639ee00a7024d69db1bf8607c0e7c416eae0f546ce28",
+  "recorded_at": "2026-12-06T15:48:00-05:00",
+  "reference": "PR #16",
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 365,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "Coeternal-LLC/director-office",
+  "time": "2026-12-06T15:46:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "Claude chat",
+  "writer": "operator/rachel"
+}

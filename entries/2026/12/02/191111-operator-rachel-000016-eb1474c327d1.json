@@ -1,0 +1,32 @@
+{
+  "action": "pushed TEE derived log repo key and image workflow",
+  "agent": "Claude Cowork (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "eb1474c327d13602e1a385bdc2f6a346dd9e7bc9a44f0f13181353bd10cbcb35",
+  "evidence": null,
+  "imported": {
+    "from": "operator-log",
+    "original_seq": 16,
+    "original_sha256": "68fb1dd26bd3b15943ec623e4bfc7c5329565f6d3a3f6d27df8478838e89f513"
+  },
+  "kind": "action",
+  "operation": "update",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "c22a334a3d57a165ad88fb5809a0b1d75553e6b2b0b9523fa8db2efee02654ff",
+  "recorded_at": "2026-12-02T19:31:31-05:00",
+  "reference": "Coeternal-LLC/director@43d358c",
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 16,
+  "signatures": null,
+  "source": "git",
+  "source_id": "43d358c",
+  "system": "Coeternal-LLC/director",
+  "time": "2026-12-02T14:11:11-05:00",
+  "time_quality": "exact",
+  "type": "operator report",
+  "via": "git push",
+  "writer": "operator/rachel"
+}
