@@ -1,0 +1,7 @@
+{
+  "label": "compliance",
+  "overdue_label": "overdue",
+  "word_assignee": "",
+  "timezone": "America/New_York",
+  "base_rpc": "https://mainnet.base.org"
+}

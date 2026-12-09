@@ -1,0 +1,125 @@
+{
+  "about": "Obligations Word seeded for review. The manager adds the rest through the office's compliance tools; see compliance/README.md. Change this file only by pull request.",
+  "obligations": [
+    {
+      "id": "creator-form-8832",
+      "entity": "creator",
+      "title": "File Form 8832 electing corporate tax treatment, effective December 4, 2026",
+      "due": "2027-02-17",
+      "repeat": "none",
+      "lead_days": 45,
+      "owner": "word",
+      "source": "https://www.irs.gov/instructions/i8832 (an election may take effect at most 75 days before it is filed)",
+      "proof": "Word's record entry for mailing it certified, then the IRS acceptance letter",
+      "notes": "Line 8's date must match the stamped certificate of formation. Send certified mail."
+    },
+    {
+      "id": "creator-form-1099-nec",
+      "entity": "creator",
+      "title": "File and send Form 1099-NEC for each contractor Creator or Spirit paid $2,000 or more in the year",
+      "due": "2027-02-01",
+      "repeat": "yearly",
+      "lead_days": 30,
+      "owner": "word",
+      "source": "https://www.irs.gov/instructions/i1099mec (threshold $2,000 for payments made in 2026; due January 31, or the next business day)",
+      "proof": "Word's record entry for the filing, or that no contractor reached the threshold",
+      "notes": "Card and payment-app payments are reported by the processor, not by us. Later years' dates fall on January 31 or the next business day; update each year."
+    },
+    {
+      "id": "word-form-1099-nec",
+      "entity": "word",
+      "title": "File and send Form 1099-NEC for each contractor Word paid $2,000 or more in the year",
+      "due": "2027-02-01",
+      "repeat": "yearly",
+      "lead_days": 30,
+      "owner": "word",
+      "source": "https://www.irs.gov/instructions/i1099mec (threshold $2,000 for payments made in 2026; due January 31, or the next business day)",
+      "proof": "Word's record entry for the filing, or that no contractor reached the threshold",
+      "notes": "Word's own obligation; tracked here, Word's responsibility."
+    },
+    {
+      "id": "creator-form-1120",
+      "entity": "creator",
+      "title": "File Form 1120 for Creator (the first return covers December 4 to 31, 2026)",
+      "due": "2027-04-15",
+      "repeat": "yearly",
+      "lead_days": 60,
+      "owner": "word",
+      "source": "https://www.irs.gov/instructions/i1120 (due the 15th day of the 4th month after the tax year ends)",
+      "proof": "Word's record entry for the filing, or for Form 7004 extending it to October 15",
+      "notes": "Spirit is disregarded into Creator, so its activity goes on this return. Prepared by the CPA from the books."
+    },
+    {
+      "id": "word-delaware-llc-tax",
+      "entity": "word",
+      "title": "Pay Delaware's $300 annual LLC tax for Coeternal Word LLC",
+      "due": "2027-06-01",
+      "repeat": "yearly",
+      "lead_days": 30,
+      "owner": "word",
+      "source": "https://corp.delaware.gov/paytaxes/ (LLC annual tax $300, due June 1)",
+      "proof": "Word's record entry for the payment, with Delaware's confirmation number",
+      "notes": "Late payment adds a $200 penalty plus interest."
+    },
+    {
+      "id": "creator-delaware-llc-tax",
+      "entity": "creator",
+      "title": "Pay Delaware's $300 annual LLC tax for Coeternal Creator LLC",
+      "due": "2027-06-01",
+      "repeat": "yearly",
+      "lead_days": 30,
+      "owner": "word",
+      "source": "https://corp.delaware.gov/paytaxes/ (LLC annual tax $300, due June 1)",
+      "proof": "Word's record entry for the payment, with Delaware's confirmation number",
+      "notes": "Late payment adds a $200 penalty plus interest."
+    },
+    {
+      "id": "spirit-delaware-llc-tax",
+      "entity": "spirit",
+      "title": "Pay Delaware's $300 annual LLC tax for Coeternal Spirit LLC",
+      "due": "2027-06-01",
+      "repeat": "yearly",
+      "lead_days": 30,
+      "owner": "word",
+      "source": "https://corp.delaware.gov/paytaxes/ (LLC annual tax $300, due June 1)",
+      "proof": "Word's record entry for the payment, with Delaware's confirmation number",
+      "notes": "Late payment adds a $200 penalty plus interest."
+    },
+    {
+      "id": "word-registered-agent-renewal",
+      "entity": "word",
+      "title": "Renew Harvard Business Services as Coeternal Word LLC's registered agent ($50)",
+      "due": "2027-12-04",
+      "repeat": "yearly",
+      "lead_days": 30,
+      "owner": "word",
+      "source": "Harvard Business Services order of December 4, 2026 (one year of registered agent service)",
+      "proof": "Word's record entry for the renewal payment",
+      "notes": "Date assumed from the order date; confirm it on HBS's renewal invoice. A lapse in registered agent service puts the LLC out of good standing."
+    },
+    {
+      "id": "creator-registered-agent-renewal",
+      "entity": "creator",
+      "title": "Renew Harvard Business Services as Coeternal Creator LLC's registered agent ($50)",
+      "due": "2027-12-04",
+      "repeat": "yearly",
+      "lead_days": 30,
+      "owner": "word",
+      "source": "Harvard Business Services order of December 4, 2026 (one year of registered agent service)",
+      "proof": "Word's record entry for the renewal payment",
+      "notes": "Date assumed from the order date; confirm it on HBS's renewal invoice. A lapse in registered agent service puts the LLC out of good standing."
+    },
+    {
+      "id": "spirit-registered-agent-renewal",
+      "entity": "spirit",
+      "title": "Renew Harvard Business Services as Coeternal Spirit LLC's registered agent ($50)",
+      "due": "2027-12-04",
+      "repeat": "yearly",
+      "lead_days": 30,
+      "owner": "word",
+      "source": "Harvard Business Services order of December 4, 2026 (one year of registered agent service)",
+      "proof": "Word's record entry for the renewal payment",
+      "notes": "Date assumed from the order date; confirm it on HBS's renewal invoice. A lapse in registered agent service puts the LLC out of good standing."
+    }
+  ]
+}

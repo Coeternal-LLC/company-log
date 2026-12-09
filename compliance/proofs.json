@@ -1,0 +1,4 @@
+{
+  "about": "Proofs for the obligations in obligations.json. Each cites evidence the job can check: seq:N (a company entry), record:operator/<name>#N (an operator entry in this record) or tx:0x... (a Base transaction). Change this file only by pull request.",
+  "proofs": []
+}
