@@ -82,5 +82,15 @@
       "usdc": "0x3c499c542cef5e3811e1192ce70d8cc03d5c3359",
       "contracts": {}
     }
+  },
+  "other_networks": {
+    "_note": "Same owner wallet (one seed) on non-EVM networks. Known, not watched yet: watch.py reads only `chains`.",
+    "solana": {
+      "owner wallet": "6QcgVUAcoUSVCGsoKuNJasYWL9hEeep9CLrkoUdxntAY",
+      "usdc_mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
+    },
+    "bitcoin": {
+      "owner wallet": "bc1ql0nxfqs7jqjw6cjccswdk3pmpuzcea8as9mf06"
+    }
   }
 }
