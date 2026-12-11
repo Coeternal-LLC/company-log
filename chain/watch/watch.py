@@ -108,8 +108,9 @@ class Chain:
     def acct_state(self, addr: str, b) -> tuple[int, int]:
         tag = b if isinstance(b, str) else hex(b)
         try:
-            # every RPC once, then twice more: a node without past state refuses at once
-            n = 3 * len(self.cfg["rpcs"])
+            # several rounds over the RPCs: a node without past state refuses at once, and a free archive
+            # RPC may ask us to slow down (HTTP 429), so give the backoff time to work
+            n = 5 * len(self.cfg["rpcs"])
             return (int(self.rpc("eth_getBalance", [addr, tag], n), 16),
                     int(self.rpc("eth_getTransactionCount", [addr, tag], n), 16))
         except RuntimeError as e:
@@ -162,7 +163,7 @@ def observe_range(ch: Chain, lo: int, hi: int, state: dict) -> list[dict]:
                           "data": {"from_block": lo + 1, "to_block": hi,
                                    "before": None if prev[0] is None else {"balance_wei": str(prev[0]), "nonce": prev[1]},
                                    "after": {"balance_wei": str(now[0]), "nonce": now[1]},
-                                   "note": "balance or nonce changed in this range; no RPC served the past state to find the block",
+                                   "note": "balance or nonce changed in this range; could not read past state to find the block (see error)",
                                    "error": str(e)[:200]}})
             blocks = []
         for b in blocks:
