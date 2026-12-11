@@ -4,7 +4,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from base import EVENTS, sha  # noqa: E402
+from watch import EVENTS, sha  # noqa: E402
 
 problems, prev = [], None
 for i, line in enumerate(l for l in EVENTS.read_text().splitlines() if l.strip()):
