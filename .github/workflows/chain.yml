@@ -1,7 +1,7 @@
-# Watch Base for the company's onchain events and record them in chain/events.jsonl.
+# Watch the company's chains for its onchain events and record them in chain/events.jsonl.
 #
-# chain/watch/base.py (moved from Coeternal-LLC/ledger, history included) appends each event to a
-# hash chain. Whenever the chain grows, this job records its new head as an observation signed by
+# chain/watch/watch.py (moved from Coeternal-LLC/ledger as base.py, history included) loops over the
+# EVM chains in chain/watch/config.json and appends each event, naming its chain, to one hash chain. Whenever the chain grows, this job records its new head as an observation signed by
 # GitHub's OIDC token (observations/chain), so GitHub vouches for when each event was first seen
 # here. Events that change who or what can run as the company open an `alert` issue.
 #
@@ -33,12 +33,12 @@ jobs:
         with:
           python-version: "3.12"
       - run: python chain/watch/verify.py
-      - name: Watch Base
+      - name: Watch the chains
         env:
           LEDGER_ALERTS: ${{ runner.temp }}/alerts.jsonl
         run: |
           wc -l < chain/events.jsonl > "$RUNNER_TEMP/before"
-          python chain/watch/base.py
+          python chain/watch/watch.py
           python chain/watch/verify.py
       - name: Describe what changed
         id: what
@@ -47,14 +47,15 @@ jobs:
           import json, os, sys
           before = int(open(sys.argv[1]).read())
           lines = [json.loads(l) for l in open("chain/events.jsonl") if l.strip()]
-          state = json.load(open("chain/state/base.json"))
+          import glob
+          last_blocks = {os.path.basename(p)[:-5]: json.load(open(p))["last_block"] for p in sorted(glob.glob("chain/state/*.json"))}
           first = not os.path.isdir("observations/chain")
           if len(lines) == before and not first:
               print("no new events"); open(os.environ["GITHUB_OUTPUT"], "a").write("record=false\n"); sys.exit(0)
           what = {"chain": {"file": "chain/events.jsonl", "events": len(lines),
                             "head_event_sha256": lines[-1]["event_sha256"] if lines else None,
                             "new_event_sha256": [e["event_sha256"] for e in lines[before:]],
-                            "last_block": state.get("last_block")}}
+                            "last_block": last_blocks.get("base"), "last_blocks": last_blocks}}
           if first:
               what["chain"]["imported_from"] = "Coeternal-LLC/ledger@7c17456 (events.jsonl and state/base.json, 57 events)"
           json.dump(what, open(sys.argv[2], "w"))
@@ -81,10 +82,10 @@ jobs:
           git add chain/events.jsonl chain/state
           [ ! -e observations ] || git add observations
           if git diff --cached --quiet; then echo "no change"; exit 0; fi
-          block=$(python -c "import json;print(json.load(open('chain/state/base.json'))['last_block'])")
+          blocks=$(python -c "import glob,json,os;print(', '.join(os.path.basename(p)[:-5]+' '+str(json.load(open(p))['last_block']) for p in sorted(glob.glob('chain/state/*.json'))))")
           git config user.name "coeternal-chain[bot]"
           git config user.email "noreply@github.com"
-          git commit -q -m "chain: observed through block $block"
+          git commit -q -m "chain: observed through $blocks"
           for i in 1 2 3; do git push && exit 0; git pull -q --rebase origin main; done
           exit 1
       - name: Open an issue for each governance event
@@ -96,12 +97,12 @@ jobs:
           [ -s "$ALERTS" ] || { echo "no alerts"; exit 0; }
           gh label create alert --color B60205 --description "Change to who or what can run as the company" --force >/dev/null
           while IFS= read -r ev; do
-            kind=$(jq -r .kind <<<"$ev"); subject=$(jq -r .subject <<<"$ev"); tx=$(jq -r '.tx // empty' <<<"$ev")
+            kind=$(jq -r .kind <<<"$ev"); subject=$(jq -r .subject <<<"$ev"); chain=$(jq -r .source <<<"$ev"); url=$(jq -r '.tx_url // empty' <<<"$ev")
             # the new value: the log data, or for indexed events (Upgraded, OwnershipTransferred) the last topic
             detail=$(jq -r '[.data.data, (.data.topics // [] | last)] | map(select(. != null and . != "0x")) | .[0] // .data.note // ""' <<<"$ev" \
               | sed 's/^0x0\{24\}/0x/' | cut -c1-18)
-            body=$(printf '%s on %s at %s (block %s).\n\nTransaction: %s\n\nIf nobody expected this, treat it as an incident: it may change what code can run as the company or who controls it. Expected changes still get an issue, so there is a public record of each one being checked; close it with a note saying what it was (for a compose hash, the director-office ship run that registered it).\n\n```json\n%s\n```\n' \
-              "$kind" "$subject" "$(jq -r .block_time <<<"$ev")" "$(jq -r .block <<<"$ev")" \
-              "${tx:+https://basescan.org/tx/$tx}" "$(jq . <<<"$ev")")
-            gh issue create --title "$kind: $subject ${detail}" --label alert --body "$body"
+            body=$(printf '%s on %s, %s, at %s (block %s).\n\nTransaction: %s\n\nIf nobody expected this, treat it as an incident: it may change what code can run as the company or who controls it. Expected changes still get an issue, so there is a public record of each one being checked; close it with a note saying what it was (for a compose hash, the director-office ship run that registered it).\n\n```json\n%s\n```\n' \
+              "$kind" "$subject" "$chain" "$(jq -r .block_time <<<"$ev")" "$(jq -r .block <<<"$ev")" \
+              "$url" "$(jq . <<<"$ev")")
+            gh issue create --title "$kind: $subject ($chain) ${detail}" --label alert --body "$body"
           done < "$ALERTS"
