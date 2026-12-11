@@ -38,3 +38,8 @@ its accounts' ETH and USDC, and whether anchors keep coming. Moved here from
 `chain/watch/health.py` asks each office for `/health`; while one is down an issue titled
 `Down: <office>` stays open here, and closes itself when it answers again. Watch this repo's
 issues to be told.
+
+## Compliance calendar
+
+`compliance/` keeps an issue open, labelled `compliance`, for each filing, tax or renewal coming
+due, and closes it only when a proof is in the record. See [compliance/README.md](compliance/README.md).
