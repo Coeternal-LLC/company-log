@@ -23,12 +23,15 @@ accounts, and may appear.
 
 ## Chain watcher
 
-`chain/` watches Base for the company's onchain events: the office's app contract, Phala's KMS,
-its accounts' ETH and USDC, and whether anchors keep coming. Moved here from
+`chain/` watches the company's EVM chains (Base, Ethereum, Arbitrum, OP Mainnet, Polygon; the list
+is `chains` in `chain/watch/config.json`) for its onchain events: on Base, the office's app contract
+and Phala's KMS, and whether anchors keep coming; on every chain, its accounts' native coin and USDC.
+An EVM address is the same on every EVM chain, so the accounts are listed once. Moved here from
 [Coeternal-LLC/ledger](https://github.com/Coeternal-LLC/ledger) with its full history.
 
-- `chain/events.jsonl`: one event per line, hash-chained (`python chain/watch/verify.py` checks it)
-- `chain/state/base.json`: how far the watcher has scanned
+- `chain/events.jsonl`: one event per line from all chains, each naming its chain in `source`, hash-chained
+  (`python chain/watch/verify.py` checks it)
+- `chain/state/<chain>.json`: how far the watcher has scanned each chain
 - `observations/chain`: each time the chain grows, its new head, signed by GitHub
   (`verify -observations -observer-name chain -observer "Coeternal-LLC/company-log .github/workflows/chain.yml refs/heads/main" .`)
 - events that change who or what can run as the company open an issue labelled `alert`

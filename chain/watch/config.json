@@ -1,23 +1,96 @@
 {
-  "chain": "base",
-  "rpcs": [
-    "https://base-rpc.publicnode.com",
-    "https://mainnet.base.org"
-  ],
-  "confirmations": 10,
-  "chunk_blocks": 2000,
-  "start_block": 65251900,
-  "usdc": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
   "accounts": {
     "0x3c001df9765d2b8e7a99053d11141b4207101c32": "owner wallet",
     "0x4c79fcd2a4fbdbcd72458a1cfab9b9a3bd907dc2": "deploy key (dry run; ships director code)",
     "0x72e5172b1715af8c4760606428d68052a37f5cb6": "anchor account (derived in the TEE; posts log-head anchors)"
   },
-  "contracts": {
-    "0x3e3b98d2063fe0568e0ad99763e49527023dac72": "DstackApp (Director app identity)",
-    "0x2f83172a49584c017f2b256f0fb2dca14126ba9c": "DstackKms (Phala's key service on Base; releases the office's keys)"
-  },
   "run_budget_s": 480,
   "anchor_alert_hours": 13,
-  "backfill_chunk_blocks": 50000
+  "chains": {
+    "base": {
+      "rpcs": [
+        "https://base-rpc.publicnode.com",
+        "https://mainnet.base.org"
+      ],
+      "confirmations": 10,
+      "chunk_blocks": 2000,
+      "start_block": 65251900,
+      "usdc": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+      "contracts": {
+        "0x3e3b98d2063fe0568e0ad99763e49527023dac72": "DstackApp (Director app identity)",
+        "0x2f83172a49584c017f2b256f0fb2dca14126ba9c": "DstackKms (Phala's key service on Base; releases the office's keys)"
+      },
+      "backfill_chunk_blocks": 50000,
+      "chain_id": 8453,
+      "explorer": "https://basescan.org",
+      "pass_blocks": 20000,
+      "anchors": true
+    },
+    "ethereum": {
+      "chain_id": 1,
+      "explorer": "https://etherscan.io",
+      "rpcs": [
+        "https://ethereum-rpc.publicnode.com",
+        "https://eth.drpc.org"
+      ],
+      "confirmations": 12,
+      "chunk_blocks": 100,
+      "pass_blocks": 5000,
+      "start_block": 26566700,
+      "usdc": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "contracts": {}
+    },
+    "arbitrum": {
+      "chain_id": 42161,
+      "explorer": "https://arbiscan.io",
+      "rpcs": [
+        "https://arbitrum-one-rpc.publicnode.com",
+        "https://arb1.arbitrum.io/rpc"
+      ],
+      "confirmations": 40,
+      "chunk_blocks": 2000,
+      "pass_blocks": 100000000,
+      "start_block": 532216400,
+      "usdc": "0xaf88d065e77c8cc2239327c5edb3a432268e5831",
+      "contracts": {}
+    },
+    "optimism": {
+      "chain_id": 10,
+      "explorer": "https://optimistic.etherscan.io",
+      "rpcs": [
+        "https://optimism-rpc.publicnode.com",
+        "https://mainnet.optimism.io"
+      ],
+      "confirmations": 10,
+      "chunk_blocks": 2000,
+      "pass_blocks": 20000,
+      "start_block": 160677300,
+      "usdc": "0x0b2c639c533813f4aa9d7837caf62653d097ff85",
+      "contracts": {}
+    },
+    "polygon": {
+      "chain_id": 137,
+      "explorer": "https://polygonscan.com",
+      "rpcs": [
+        "https://polygon-bor-rpc.publicnode.com",
+        "https://polygon.drpc.org"
+      ],
+      "confirmations": 32,
+      "chunk_blocks": 100,
+      "pass_blocks": 20000,
+      "start_block": 98831900,
+      "usdc": "0x3c499c542cef5e3811e1192ce70d8cc03d5c3359",
+      "contracts": {}
+    }
+  },
+  "other_networks": {
+    "_note": "Same owner wallet (one seed) on non-EVM networks. Known, not watched yet: watch.py reads only `chains`.",
+    "solana": {
+      "owner wallet": "6QcgVUAcoUSVCGsoKuNJasYWL9hEeep9CLrkoUdxntAY",
+      "usdc_mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
+    },
+    "bitcoin": {
+      "owner wallet": "bc1ql0nxfqs7jqjw6cjccswdk3pmpuzcea8as9mf06"
+    }
+  }
 }
