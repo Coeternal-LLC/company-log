@@ -1,0 +1,60 @@
+# Compliance calendar (compliance/calendar_job.py): keeps one issue per obligation coming due,
+# opened lead_days ahead, labelled overdue after, closed only when a proof checks out.
+# Runs daily, and when compliance/ changes on main. Pull requests touching compliance/ are checked
+# without writing anything. Reads the record; pushes nothing.
+name: compliance
+on:
+  schedule:
+    - cron: "17 11 * * *"
+  push:
+    branches: [main]
+    paths: ["compliance/**"]
+  pull_request:
+    paths: ["compliance/**", ".github/workflows/compliance.yml"]
+  workflow_dispatch:
+    inputs:
+      office:
+        description: "Dry run against an office's /entries instead of the record (e.g. staging)"
+        required: false
+        default: ""
+permissions:
+  contents: read
+  issues: write
+concurrency:
+  group: compliance
+  cancel-in-progress: false
+jobs:
+  check:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5.6.0
+        with:
+          python-version: "3.12"
+      - run: python -m unittest discover compliance
+      - run: python compliance/calendar_job.py --check
+  issues:
+    if: github.event_name != 'pull_request'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5.6.0
+        with:
+          python-version: "3.12"
+      - run: python -m unittest discover compliance
+      - name: Dry run against an office
+        if: inputs.office != ''
+        run: python compliance/calendar_job.py --dry-run --office "$OFFICE"
+        env:
+          OFFICE: ${{ inputs.office }}
+          GITHUB_TOKEN: ${{ github.token }}
+      - name: Update issues
+        if: inputs.office == ''
+        run: python compliance/calendar_job.py
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
