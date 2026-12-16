@@ -9,33 +9,33 @@
       "repeat": "none",
       "lead_days": 45,
       "owner": "word",
-      "source": "https://www.irs.gov/instructions/i8832 (an election may take effect at most 75 days before it is filed)",
+      "source": "https://www.irs.gov/pub/irs-pdf/f8832.pdf (an election may take effect at most 75 days before it is filed)",
       "proof": "Word's record entry for mailing it certified, then the IRS acceptance letter",
-      "notes": "Line 8's date must match the stamped certificate of formation. Send certified mail."
+      "notes": "Line 8's date must match the stamped certificate of formation, and February 17 is the last day for a December 4 effective date. Creator needs its own EIN first. Send certified mail. Attach a copy to Creator's first Form 1120."
     },
     {
       "id": "creator-form-1099-nec",
       "entity": "creator",
       "title": "File and send Form 1099-NEC for each contractor Creator or Spirit paid $2,000 or more in the year",
-      "due": "2027-02-01",
+      "due": "2027-01-31",
       "repeat": "yearly",
       "lead_days": 30,
       "owner": "word",
       "source": "https://www.irs.gov/instructions/i1099mec (threshold $2,000 for payments made in 2026; due January 31, or the next business day)",
       "proof": "Word's record entry for the filing, or that no contractor reached the threshold",
-      "notes": "Card and payment-app payments are reported by the processor, not by us. Later years' dates fall on January 31 or the next business day; update each year."
+      "notes": "Card and payment-app payments are reported by the processor, not by us. January 31, 2027 is a Sunday, so the 2027 deadline is Monday, February 1."
     },
     {
       "id": "word-form-1099-nec",
       "entity": "word",
       "title": "File and send Form 1099-NEC for each contractor Word paid $2,000 or more in the year",
-      "due": "2027-02-01",
+      "due": "2027-01-31",
       "repeat": "yearly",
       "lead_days": 30,
       "owner": "word",
       "source": "https://www.irs.gov/instructions/i1099mec (threshold $2,000 for payments made in 2026; due January 31, or the next business day)",
       "proof": "Word's record entry for the filing, or that no contractor reached the threshold",
-      "notes": "Word's own obligation; tracked here, Word's responsibility."
+      "notes": "Word's own obligation; tracked here, Word's responsibility. January 31, 2027 is a Sunday, so the 2027 deadline is Monday, February 1."
     },
     {
       "id": "creator-form-1120",
@@ -52,36 +52,36 @@
     {
       "id": "word-delaware-llc-tax",
       "entity": "word",
-      "title": "Pay Delaware's $300 annual LLC tax for Coeternal Word LLC",
+      "title": "Pay Delaware's $400 annual LLC tax for Coeternal Word LLC",
       "due": "2027-06-01",
       "repeat": "yearly",
       "lead_days": 30,
       "owner": "word",
-      "source": "https://corp.delaware.gov/paytaxes/ (LLC annual tax $300, due June 1)",
+      "source": "https://delcode.delaware.gov/title6/c018/sc11/index.html (6 Del. C. 18-1107: LLC annual tax $400, due June 1)",
       "proof": "Word's record entry for the payment, with Delaware's confirmation number",
       "notes": "Late payment adds a $200 penalty plus interest."
     },
     {
       "id": "creator-delaware-llc-tax",
       "entity": "creator",
-      "title": "Pay Delaware's $300 annual LLC tax for Coeternal Creator LLC",
+      "title": "Pay Delaware's $400 annual LLC tax for Coeternal Creator LLC",
       "due": "2027-06-01",
       "repeat": "yearly",
       "lead_days": 30,
       "owner": "word",
-      "source": "https://corp.delaware.gov/paytaxes/ (LLC annual tax $300, due June 1)",
+      "source": "https://delcode.delaware.gov/title6/c018/sc11/index.html (6 Del. C. 18-1107: LLC annual tax $400, due June 1)",
       "proof": "Word's record entry for the payment, with Delaware's confirmation number",
       "notes": "Late payment adds a $200 penalty plus interest."
     },
     {
       "id": "spirit-delaware-llc-tax",
       "entity": "spirit",
-      "title": "Pay Delaware's $300 annual LLC tax for Coeternal Spirit LLC",
+      "title": "Pay Delaware's $400 annual LLC tax for Coeternal Spirit LLC",
       "due": "2027-06-01",
       "repeat": "yearly",
       "lead_days": 30,
       "owner": "word",
-      "source": "https://corp.delaware.gov/paytaxes/ (LLC annual tax $300, due June 1)",
+      "source": "https://delcode.delaware.gov/title6/c018/sc11/index.html (6 Del. C. 18-1107: LLC annual tax $400, due June 1)",
       "proof": "Word's record entry for the payment, with Delaware's confirmation number",
       "notes": "Late payment adds a $200 penalty plus interest."
     },
