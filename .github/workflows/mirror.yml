@@ -20,8 +20,8 @@ permissions:
 env:
   OFFICE_URL: https://3e3b98d2063fe0568e0ad99763e49527023dac72-8080.dstack-base-prod5.phala.network
   # director-office commit that cmd/mirror is built from
-  # director-office main after PR #19 (writes the record layout)
-  MIRROR_VERSION: 70fa7d17aa702cbf23a465a6ec5a6151ad6968a5
+  # director-office main after PR #41 and #20 (leak check reads text inside JSON strings)
+  MIRROR_VERSION: 1954a5288daffecd7348eaeb5fc4de638361ee75
 jobs:
   mirror:
     runs-on: ubuntu-24.04
