@@ -11,7 +11,7 @@
       "owner": "word",
       "source": "https://www.irs.gov/pub/irs-pdf/f8832.pdf (an election may take effect at most 75 days before it is filed)",
       "proof": "Word's record entry for mailing it certified, then the IRS acceptance letter",
-      "notes": "Line 8's date must match the stamped certificate of formation, and February 17 is the last day for a December 4 effective date. Creator needs its own EIN first. Send certified mail. Attach a copy to Creator's first Form 1120."
+      "notes": "Mailed to the IRS by certified mail on December 11, 2026, effective December 4. Still to do: log the mailing as an operator entry and cite it as proof, watch for the IRS acceptance letter, and attach a copy to Creator's first Form 1120."
     },
     {
       "id": "creator-form-1099-nec",
