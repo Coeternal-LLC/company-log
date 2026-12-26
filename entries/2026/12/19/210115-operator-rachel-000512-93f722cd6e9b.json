@@ -1,0 +1,36 @@
+{
+  "action": "Received Phala Cloud's notice that the workspace Coeternal Spirit had run out of money: Phala stopped its running CVMs and suspended the workspace until it is topped up, and keeps the data of stopped CVMs for 30 days. The production office was unreachable from 16:01:36.",
+  "agent": null,
+  "amount": null,
+  "basis": "observed",
+  "entity": [
+    "spirit"
+  ],
+  "entry_sha256": "93f722cd6e9b8b07334f44c53d14fc83efdb47e7bc03e4fc2a6503a276e13cbd",
+  "evidence": null,
+  "imported": {
+    "edited": true,
+    "from": "operator-sheet",
+    "original_seq": 633,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "read",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "deb547480c7aa989f33c995a30618e64d4281cad5890f226c982f1286701ccd8",
+  "recorded_at": "2026-12-20T19:57:00-05:00",
+  "reference": "Phala emails of 2026-12-17 19:00, 2026-12-18 19:00, 2026-12-19 16:01 (EST)",
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 512,
+  "signatures": [],
+  "source": "email (Phala); company-log mirror observations",
+  "source_id": null,
+  "system": "Phala Cloud workspace Coeternal Spirit; director-office production CVM",
+  "time": "2026-12-19T16:01:15-05:00",
+  "time_quality": "exact",
+  "type": "operator report",
+  "via": "email",
+  "writer": "operator/rachel"
+}

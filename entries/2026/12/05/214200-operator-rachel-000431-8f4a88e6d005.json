@@ -1,0 +1,36 @@
+{
+  "action": "Backfill: added a passkey to the OpenRouter account (login coeternal.word@proton.me).",
+  "agent": null,
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "8f4a88e6d005055d43bea5819cd9364315914f67d489037f775e909f8a95ef06",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 532,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "configure",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "2acf6f39b326672cabfe5564c42b96c5919c7ecba10ed78f463ae4255268ac82",
+  "recorded_at": "2026-12-10T21:26:00-05:00",
+  "reference": null,
+  "refers_to": {
+    "relation": "follows",
+    "seq": 250,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 431,
+  "signatures": [],
+  "source": "email (Proton)",
+  "source_id": null,
+  "system": "OpenRouter",
+  "time": "2026-12-05T16:42:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "OpenRouter web",
+  "writer": "operator/rachel"
+}

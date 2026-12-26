@@ -1,0 +1,40 @@
+{
+  "action": "Backfill: signed Amendment No. 1 to Coeternal Spirit LLC's LLC Agreement for its member Coeternal Creator LLC, by Google eSignature (requested 12:15:24, signed 12:17:13). It provides that the Member acts through its manager or authorized members, officers or agents; amounts others pay on Spirit's behalf are interest-free loans unless recorded as gifts; indemnification covers the Member's managers; on winding up, remaining assets go to GiveDirectly (directly or through Endaoment), not to any member. It takes effect only at the Effective Time of Creator's Amended and Restated Agreement (617). Signed PDF in the Coeternal shared drive: Drive file 1jsp1FM81bow1xPDbsII1sAHHb2mbx96o, 153379 bytes.",
+  "agent": null,
+  "amount": null,
+  "basis": "observed",
+  "capacity": "sole member of Coeternal Creator LLC, Spirit's member",
+  "entity": [
+    "spirit"
+  ],
+  "entry_sha256": "927f3fbf59a5cf5caccb04249a0fd1a1d0d678292a6a0d73a182c98c7ab251de",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 616,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "sign",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "cbc38049591d6fd6d15f03710bf90ad69b8da273e179b46e754000575ca7101b",
+  "recorded_at": "2026-12-14T13:31:00-05:00",
+  "reference": "sha256 2d08456d4314230586a881659433c3bb81441d9e8a216f9499325431303ddfd1",
+  "refers_to": {
+    "relation": "follows",
+    "seq": 468,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 500,
+  "signatures": [],
+  "source": "email (Google eSignature); Google Drive",
+  "source_id": null,
+  "system": "Coeternal Spirit LLC",
+  "time": "2026-12-11T12:17:13-05:00",
+  "time_quality": "exact",
+  "type": "operator report",
+  "via": "Google Workspace eSignature",
+  "writer": "operator/rachel"
+}

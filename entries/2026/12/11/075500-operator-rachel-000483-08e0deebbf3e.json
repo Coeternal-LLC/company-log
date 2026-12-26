@@ -1,0 +1,37 @@
+{
+  "action": "At Rachel's instruction, registered the GitHub App coeternal-office on Coeternal-LLC (private, installable only on Coeternal-LLC, no webhook), with write access to actions, checks, contents, deployments, discussions, issues, packages, pages, pull requests, commit statuses and workflows, and read metadata; no administration, secrets, environments, hooks or organization permissions. Not yet installed, and no private key generated. Registered by 02:46:56, when its client ID was committed to PR #34; the time recorded here is late, and falls after the App's deletion (599).",
+  "agent": "Claude Code (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "08e0deebbf3e9631e1cd7a825970e07bebf4f424e6e6e823f361ee50bee6f008",
+  "evidence": null,
+  "imported": {
+    "edited": true,
+    "from": "operator-sheet",
+    "original_seq": 597,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "create",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "bae5ea1f8f9288f912067adcffd04fe06197c0bca8952391f8b00fd888ca5012",
+  "recorded_at": "2026-12-11T02:56:00-05:00",
+  "reference": "App ID 6163910; client ID Iv23liUIT93tgPaqvOZS",
+  "refers_to": {
+    "relation": "follows",
+    "seq": 481,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 483,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "GitHub (Coeternal-LLC)",
+  "time": "2026-12-11T02:55:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "Claude built-in browser",
+  "writer": "operator/rachel"
+}

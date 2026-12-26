@@ -1,0 +1,36 @@
+{
+  "action": "Backfill: emailed Meow support from coeternal.word@proton.me (cc Rachel) asking to open a second account for a revocable trust with Coeternal Spirit LLC as settlor and beneficiary and Coeternal Word LLC as trustee, describing the planned cross-ownership and offering a meeting.",
+  "agent": null,
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "225fd5c7f2fff6110ec69279c7cb88fcb1667ae64c0b60cca77d1734116cda67",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 551,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "share",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "29095ba890c1409a5fb21646047bc497732fc219e7c362b02d63cd32d93a9dbc",
+  "recorded_at": "2026-12-10T21:26:00-05:00",
+  "reference": null,
+  "refers_to": {
+    "relation": "follows",
+    "seq": 407,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 446,
+  "signatures": [],
+  "source": "email (Proton, Sent)",
+  "source_id": null,
+  "system": "Meow",
+  "time": "2026-12-10T19:39:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "Proton Mail (coeternal.word@proton.me)",
+  "writer": "operator/rachel"
+}

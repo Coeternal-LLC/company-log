@@ -1,0 +1,36 @@
+{
+  "action": "Submitted Coeternal Word LLC's Meow account application.",
+  "agent": null,
+  "amount": null,
+  "basis": "reported",
+  "entry_sha256": "25ebc6e89a8653c314f4e0b0ddcc9cf8bf6a2e1e68c29970ad5961e9d4ff9243",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 493,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "publish",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "4d489dda84621cc7fc0d9f143b9de1554b7068fe0e84175b4a64bd58d4ac50a4",
+  "recorded_at": "2026-12-10T17:02:00-05:00",
+  "reference": null,
+  "refers_to": {
+    "relation": "follows",
+    "seq": 406,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 407,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "Meow",
+  "time": "2026-12-10T16:55:00-05:00",
+  "time_quality": "estimated",
+  "type": "operator report",
+  "via": "Meow web",
+  "writer": "operator/rachel"
+}

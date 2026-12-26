@@ -1,0 +1,32 @@
+{
+  "action": "Decided the USD trust is a revocable trust with an LLC as settlor, replacing the earlier plan for an irrevocable trust; the power to revoke belongs to the settlor company, not to Rachel.",
+  "agent": null,
+  "amount": null,
+  "basis": "reported",
+  "entry_sha256": "bd1ca8c351ec6708a74353875e7402702f0247e099770f5129a45e63164ad898",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 575,
+    "original_sha256": null
+  },
+  "kind": "decision",
+  "operation": "decide",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "72489227af000e1ec0ae1efcf488d72d24888a8ab7921db285bc2f4680e2ff8a",
+  "recorded_at": "2026-12-11T01:01:00-05:00",
+  "reference": null,
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 461,
+  "signatures": [],
+  "source": "conversation (LLC formation planning, Dec 4)",
+  "source_id": null,
+  "system": "company design",
+  "time": "2026-12-04T18:52:00-05:00",
+  "time_quality": "estimated",
+  "type": "operator report",
+  "via": "Claude chat",
+  "writer": "operator/rachel"
+}

@@ -1,0 +1,37 @@
+{
+  "action": "Received Harvard Business Services' reply that corrections of the three entity names on the registered agent orders were sent to its filings team, allowing three business days.",
+  "agent": null,
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "151e049c9dcd0c76c94cb6fc0b01bad54ff5ce71878a9ee937e2d197341daaa2",
+  "evidence": null,
+  "imported": {
+    "edited": true,
+    "from": "operator-sheet",
+    "original_seq": 579,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "read",
+  "operator": "rachel",
+  "outcome": "pending",
+  "prev_entry_sha256": "3f4e6509ab9e3befcc2f786bef797f2740bef24fa1301a6e6efc778fe180910a",
+  "recorded_at": "2026-12-11T01:01:00-05:00",
+  "reference": null,
+  "refers_to": {
+    "relation": "follows",
+    "seq": 98,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 465,
+  "signatures": [],
+  "source": "email (Gmail)",
+  "source_id": null,
+  "system": "Harvard Business Services",
+  "time": "2026-12-07T15:10:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "email",
+  "writer": "operator/rachel"
+}

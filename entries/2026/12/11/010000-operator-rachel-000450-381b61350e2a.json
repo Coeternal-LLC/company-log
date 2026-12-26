@@ -1,0 +1,33 @@
+{
+  "action": "Backfill: 0.00038705 ETH from Coinbase reached the owner wallet on Ethereum at 19:58:11, block 26603538. The amount recorded here, 0.00040805 ETH, is Coinbase's figure; the 0.000021 difference did not arrive and is presumed to be its network fee.",
+  "agent": null,
+  "amount": "0.00040805 ETH",
+  "basis": "observed",
+  "entry_sha256": "381b61350e2ae80505d22a5bde8dcb11f3a2c511260ba01e04ff9c469e4558b2",
+  "evidence": null,
+  "imported": {
+    "edited": true,
+    "from": "operator-sheet",
+    "original_seq": 555,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "transfer",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "e90bac18fbfd05973e5d177fc3bdfc038e9592116f3071d2c1626a9519dfacc6",
+  "recorded_at": "2026-12-10T21:26:00-05:00",
+  "reference": "Coinbase transaction 2e1da8b7-9edf-4d48-8330-8a5e796adef7",
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 450,
+  "signatures": [],
+  "source": "email (Coinbase)",
+  "source_id": null,
+  "system": "owner wallet",
+  "time": "2026-12-10T20:00:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "Coinbase",
+  "writer": "operator/rachel"
+}

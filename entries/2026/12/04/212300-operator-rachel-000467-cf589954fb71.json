@@ -1,0 +1,36 @@
+{
+  "action": "Corrects 105 reference: the signed Coeternal Creator LLC Agreement is the PDF in the Coeternal shared drive, Drive file 1rat3P1lZ-ZrMYLV7sovIM-WYCGoL2ST8, 168749 bytes, sha256 8dbfdf577bbaf421ebd35e2ab8d2b1a2e114bf116244051dc8cb5cbf3f837cb0.",
+  "agent": null,
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "cf589954fb71ce3fd9609d373172642ec112992b85ce3205de5be34f200ea601",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 581,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "sign",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "bcfb2e022696cfa50966494dc78befa82ce274a18906469341e20d513fb21aa2",
+  "recorded_at": "2026-12-11T01:01:00-05:00",
+  "reference": "sha256 8dbfdf577bbaf421ebd35e2ab8d2b1a2e114bf116244051dc8cb5cbf3f837cb0",
+  "refers_to": {
+    "relation": "corrects",
+    "seq": 104,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 467,
+  "signatures": [],
+  "source": "Google Drive",
+  "source_id": null,
+  "system": "Coeternal Creator LLC",
+  "time": "2026-12-04T16:23:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "Google Workspace eSignature",
+  "writer": "operator/rachel"
+}

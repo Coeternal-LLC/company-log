@@ -1,0 +1,32 @@
+{
+  "action": "Merged director-office PR #14 (GitHub collector limited to director-office and company-log) into main as e89d2e3. Ship run 49913478897 built the image and left pin branch ship/pin-2b20ac8b068d undeployed.",
+  "agent": null,
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "c26fd5cb806d7a258a1f9926be8d99361862624c34bb3515c89ffa5eae871cd5",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 622,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "approve",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "5e66c126498e9b83e5a4492f9ab3803b8fa2cbfb876f7e977392f69bef23aa23",
+  "recorded_at": "2026-12-16T17:10:00-05:00",
+  "reference": "PR 14, merge e89d2e3, run 49913478897",
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 505,
+  "signatures": [],
+  "source": "GitHub",
+  "source_id": null,
+  "system": "Coeternal-LLC/director-office",
+  "time": "2026-12-16T16:49:42-05:00",
+  "time_quality": "exact",
+  "type": "operator report",
+  "via": "GitHub web",
+  "writer": "operator/rachel"
+}

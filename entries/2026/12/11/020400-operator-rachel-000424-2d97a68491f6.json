@@ -1,0 +1,36 @@
+{
+  "action": "At Rachel's request, turned on the GitHub ruleset Protect Main on Coeternal-LLC/director-office (target: main), which had been set to Disabled, and added require a pull request before merging (0 approvals) and require conversation resolution; kept restrict deletions and block force pushes; linear history left off because the staging workflow uses merge commits; bypass list empty.",
+  "agent": "Claude Code (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "2d97a68491f69b79e135d85ad0a893d95a975c128e61305403176b2732ce3d51",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 525,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "configure",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "d7161b99b400509bfbc875bc121d968c0ed9b443cc74509e68144b72d269dc52",
+  "recorded_at": "2026-12-10T21:09:00-05:00",
+  "reference": "ruleset 28883310",
+  "refers_to": {
+    "relation": "follows",
+    "seq": 423,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 424,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "Coeternal-LLC/director-office",
+  "time": "2026-12-10T21:04:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "GitHub web",
+  "writer": "operator/rachel"
+}

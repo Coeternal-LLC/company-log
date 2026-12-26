@@ -1,0 +1,36 @@
+{
+  "action": "Decided the Coeternal Trust is governed by Delaware law, with Delaware as its intended place of administration and the Court of Chancery as its forum, replacing District of Columbia law.",
+  "agent": null,
+  "amount": null,
+  "basis": "reported",
+  "entry_sha256": "798b2003df534eb66fb7f2c9ae606d9d17d7dd132873d7361ac0db07cabd7b56",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 503,
+    "original_sha256": null
+  },
+  "kind": "decision",
+  "operation": "decide",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "013d249fbc2ebc49c24fb86fdfd978265a9813d548b17bb2d8654712b7a08ba2",
+  "recorded_at": "2026-12-10T18:05:00-05:00",
+  "reference": null,
+  "refers_to": {
+    "relation": "follows",
+    "seq": 410,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 411,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "company design",
+  "time": "2026-12-10T17:50:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "Claude chat",
+  "writer": "operator/rachel"
+}

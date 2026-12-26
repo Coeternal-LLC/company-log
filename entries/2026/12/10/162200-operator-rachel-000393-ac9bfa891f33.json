@@ -1,0 +1,37 @@
+{
+  "action": "Entered Coeternal Word LLC's addresses, business phone, website coeternal.llc and business description (AI-run apparel store, paid mainly in USD with USDC as an option) in its Meow application.",
+  "agent": "Claude Code (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "ac9bfa891f332cef85606cc808c45fb57504a1871af78b931793effe8f6598af",
+  "evidence": null,
+  "imported": {
+    "edited": true,
+    "from": "operator-sheet",
+    "original_seq": 459,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "update",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "daff2f82a66f5f4a374b351d5fe775f48550d6ba899fecf9f6ec6f5a8f10155a",
+  "recorded_at": "2026-12-10T11:34:26-05:00",
+  "reference": null,
+  "refers_to": {
+    "relation": "follows",
+    "seq": 392,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 393,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "Meow",
+  "time": "2026-12-10T11:22:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "Meow CLI",
+  "writer": "operator/rachel"
+}

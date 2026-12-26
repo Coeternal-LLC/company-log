@@ -1,0 +1,32 @@
+{
+  "action": "signed her operator key registration and the cover attestation for her imported entries in the company record; pushed to company-log record-cutover",
+  "agent": null,
+  "amount": null,
+  "basis": "reported",
+  "entry_sha256": "ebb51944162b51a19be3dadaab5da5707f521bd99dab5e330864abbc8e580ea8",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 383,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "sign",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "47d1a54f70e8bf2b08273f873ec9c572d594997b37ae06208fbc0f0a165a42e9",
+  "recorded_at": "2026-12-06T17:00:00-05:00",
+  "reference": "2da581c",
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 372,
+  "signatures": [],
+  "source": "git",
+  "source_id": null,
+  "system": "Coeternal-LLC/company-log",
+  "time": "2026-12-06T16:52:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "Terminal; git push",
+  "writer": "operator/rachel"
+}

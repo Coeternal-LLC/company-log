@@ -1,0 +1,32 @@
+{
+  "action": "Backfill: created a NameSilo account with coeternal.word@proton.me; NameSilo sent a WHOIS verification request.",
+  "agent": null,
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "ec996093b5d431a2fbbc87ef294c54036ffbee236ba702c3d6c289c07d5f39fb",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 552,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "create",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "225fd5c7f2fff6110ec69279c7cb88fcb1667ae64c0b60cca77d1734116cda67",
+  "recorded_at": "2026-12-10T21:26:00-05:00",
+  "reference": null,
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 447,
+  "signatures": [],
+  "source": "email (Proton)",
+  "source_id": null,
+  "system": "NameSilo",
+  "time": "2026-12-10T19:42:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "NameSilo web",
+  "writer": "operator/rachel"
+}

@@ -1,0 +1,36 @@
+{
+  "action": "Merged director-office PR #20 (computer: the manager's Linux sandbox in Coeternal Core, egress proxy and Manager token broker, computer toolset; with the manager showing what it may do and did, and personal data kept out of the log) into main as 1954a52. Ship run 50067344017 built the image and left pin branch ship/pin-0f9ae9325e2e undeployed. The manager-computer Worker itself is not deployed; COMPUTER_URL is empty, so the toolset stays off.",
+  "agent": null,
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "de79f78a070b8af20c04670d0183c059848aec18711950b45eb3bd9443617b4b",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 626,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "approve",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "12f5147908c61e43cd8e315d9ab77cb51a4934006ee1fe14f67d7f4877f78368",
+  "recorded_at": "2026-12-17T09:10:00-05:00",
+  "reference": "merge 1954a52; pin ship/pin-0f9ae9325e2e 0d1887e",
+  "refers_to": {
+    "relation": "follows",
+    "seq": 507,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 508,
+  "signatures": [],
+  "source": "GitHub",
+  "source_id": "PR #20",
+  "system": "Coeternal-LLC/director-office",
+  "time": "2026-12-17T08:45:44-05:00",
+  "time_quality": "exact",
+  "type": "operator report",
+  "via": "GitHub web; GitHub Actions ship",
+  "writer": "operator/rachel"
+}

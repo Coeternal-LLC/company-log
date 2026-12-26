@@ -1,0 +1,33 @@
+{
+  "action": "Merged company-log PR #6 (compliance calendar: issues ahead of each due date, closed only by checked proofs) into main as f6e1c10, with Rachel's corrections (Delaware LLC tax $400, 1099 dates, issues assigned to wearsshoes). The first run (49913452665) succeeded: created the compliance, overdue, company and owner labels and opened no issues, since none of the 10 seeded obligations is within its lead time; the first two (Creator's and Word's Form 1099-NEC) open Jan 1, 2027, and Creator's Form 8832 opens Jan 3.",
+  "agent": null,
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "0e76a46eb9c72c8911e76cb40c6a61c562a8cfa15b7dd60970167aeadc30d5c8",
+  "evidence": null,
+  "imported": {
+    "edited": true,
+    "from": "operator-sheet",
+    "original_seq": 620,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "approve",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "d2421f59f034fbfc2c6c0446cd374b869ddd985012c17d5c936dc366ea9ba32b",
+  "recorded_at": "2026-12-16T16:55:00-05:00",
+  "reference": "PR 6, merge f6e1c10, run 49913452665",
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 503,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "Coeternal-LLC/company-log",
+  "time": "2026-12-16T16:49:34-05:00",
+  "time_quality": "exact",
+  "type": "operator report",
+  "via": "GitHub web",
+  "writer": "operator/rachel"
+}

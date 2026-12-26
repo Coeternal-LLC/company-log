@@ -1,0 +1,32 @@
+{
+  "action": "Closed director-office PR #21 (Sites dispatcher, outbound Worker, sites-control) without merging: company websites will be ordinary Cloudflare sites, so the Workers for Platforms dispatcher isn't needed; branch feature/sites-platform kept in case there are ever enough sites to want it.",
+  "agent": null,
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "4f4eb68ed388f2db9b702919744c4440e68747c3bf038ed67136d702c641280f",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 624,
+    "original_sha256": null
+  },
+  "kind": "decision",
+  "operation": "decide",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "c26fd5cb806d7a258a1f9926be8d99361862624c34bb3515c89ffa5eae871cd5",
+  "recorded_at": "2026-12-16T17:35:00-05:00",
+  "reference": "PR #21; branch feature/sites-platform 85210a1",
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 506,
+  "signatures": [],
+  "source": "GitHub",
+  "source_id": "comment 7787959526",
+  "system": "Coeternal-LLC/director-office",
+  "time": "2026-12-16T17:33:14-05:00",
+  "time_quality": "exact",
+  "type": "operator report",
+  "via": "GitHub web",
+  "writer": "operator/rachel"
+}

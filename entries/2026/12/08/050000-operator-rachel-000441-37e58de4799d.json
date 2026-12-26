@@ -1,0 +1,32 @@
+{
+  "action": "Backfill: decided private record material is archived in R2 on Coeternal Core, with company-log keeping the public entries plus hashes of the private objects (replaces the Dec 5 placement in company-log).",
+  "agent": null,
+  "amount": null,
+  "basis": "reported",
+  "entry_sha256": "37e58de4799db5f2e7e8914260ac4869947c3ef4c95b9cb55a78e87ab1016d10",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 542,
+    "original_sha256": null
+  },
+  "kind": "decision",
+  "operation": "decide",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "ac4538134077b06df39d75b904f810b6a99e6bd5dd7aa344f8e0264bfa098867",
+  "recorded_at": "2026-12-10T21:26:00-05:00",
+  "reference": null,
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 441,
+  "signatures": [],
+  "source": "conversation; project memory",
+  "source_id": null,
+  "system": "company design",
+  "time": "2026-12-08T00:00:00-05:00",
+  "time_quality": "estimated",
+  "type": "operator report",
+  "via": "Claude chat",
+  "writer": "operator/rachel"
+}

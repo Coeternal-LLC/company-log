@@ -1,0 +1,33 @@
+{
+  "action": "Chose Coeternal Word's head office address for Stripe Tax, and approved building card payments on a feature/stripe branch of the office.",
+  "agent": null,
+  "amount": null,
+  "basis": "reported",
+  "entry_sha256": "3a6efb1e0cf28e9464f3a1731315fddb16296e5df4f342e2b5ff42879e1ebdb7",
+  "evidence": null,
+  "imported": {
+    "edited": true,
+    "from": "operator-sheet",
+    "original_seq": 481,
+    "original_sha256": null
+  },
+  "kind": "decision",
+  "operation": "approve",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "c8da21dff83435f7f6a138cf4c41dd919372c579d15a911dd9e06b6d76a33648",
+  "recorded_at": "2026-12-10T16:17:00-05:00",
+  "reference": null,
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 404,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "Stripe (Coeternal Word sandbox)",
+  "time": "2026-12-10T16:07:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "Claude chat",
+  "writer": "operator/rachel"
+}

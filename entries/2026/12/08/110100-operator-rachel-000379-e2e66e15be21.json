@@ -1,0 +1,36 @@
+{
+  "action": "corrects 394: the API key created was a Printify personal access token, not Printful; value not logged",
+  "agent": null,
+  "amount": null,
+  "basis": "reported",
+  "entry_sha256": "e2e66e15be21a339cbf81a5cea8bc4e216da678e34ad3f3219adcf61bbb4d1bf",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 398,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "create",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "abfc1ba4481b4bc7f550baaca84b9928c327efdb05f0a1da632d7c5ec67a8d3d",
+  "recorded_at": "2026-12-08T06:12:00-05:00",
+  "reference": null,
+  "refers_to": {
+    "relation": "corrects",
+    "seq": 377,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 379,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "Printify",
+  "time": "2026-12-08T06:01:00-05:00",
+  "time_quality": "estimated",
+  "type": "operator report",
+  "via": "Printify web",
+  "writer": "operator/rachel"
+}

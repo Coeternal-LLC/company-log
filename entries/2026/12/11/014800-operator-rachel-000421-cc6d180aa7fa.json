@@ -1,0 +1,32 @@
+{
+  "action": "At Rachel's instruction, deployed the coeternal-rfc page (current dist build from her Mac, uncommitted source, placeholders unfilled) as the Worker coeternal-rfc with static assets in Coeternal Sites; workers.dev and preview URLs turned off and no route or custom domain attached, so it is not reachable yet.",
+  "agent": "Claude Code (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "cc6d180aa7fa1e7eb9073ccd310f327cb98d9a7640aff99b3d846f8b1dcb5690",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 522,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "deploy",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "58b2fd357a923b8bd6094b8fe231ed5ff07ef3d8ae8006be243b7a9d9dd37030",
+  "recorded_at": "2026-12-10T21:02:00-05:00",
+  "reference": "Worker coeternal-rfc",
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 421,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "Cloudflare Coeternal Sites",
+  "time": "2026-12-10T20:48:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "Cloudflare API",
+  "writer": "operator/rachel"
+}

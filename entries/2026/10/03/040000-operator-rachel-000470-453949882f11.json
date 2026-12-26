@@ -1,0 +1,33 @@
+{
+  "action": "Decided the companies take the paired, cross-owned LLC structure under the ordinary Delaware LLC Act, holding out rather than accepting Delaware's proposed AIC sandbox form if the structure is challenged.",
+  "agent": null,
+  "amount": null,
+  "basis": "reported",
+  "entry_sha256": "453949882f11a6bf64bf21e0d45d0e5b9623936aada7ffce94c30c9007eeb0c0",
+  "evidence": null,
+  "imported": {
+    "edited": true,
+    "from": "operator-sheet",
+    "original_seq": 584,
+    "original_sha256": null
+  },
+  "kind": "decision",
+  "operation": "decide",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "909a8ce8f4450685c1f159a76403d35e0d3ab4a692f898b6cea55b6e2f2a301c",
+  "recorded_at": "2026-12-11T01:05:00-05:00",
+  "reference": "Autonomous Entity Launch Plan comments",
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 470,
+  "signatures": [],
+  "source": "conversation (Legal personhood and AI rights, Oct 2026)",
+  "source_id": null,
+  "system": "company design",
+  "time": "2026-10-03T00:00:00-04:00",
+  "time_quality": "estimated",
+  "type": "operator report",
+  "via": "Claude Docs comments",
+  "writer": "operator/rachel"
+}

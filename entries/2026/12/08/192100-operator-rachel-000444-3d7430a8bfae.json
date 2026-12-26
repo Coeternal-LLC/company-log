@@ -1,0 +1,32 @@
+{
+  "action": "Backfill: published Coeternal-LLC/law-dsl with the alpha legislative DSL and checked examples.",
+  "agent": null,
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "3d7430a8bfaebaa11ce40bbaae24988a2dd64162bfccb7821d8e5b0fb1f8559e",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 545,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "publish",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "2099e6940a0e0e43c0064c6aa5f5fdae310584198d29846f768e8a9e2d69ffae",
+  "recorded_at": "2026-12-10T21:26:00-05:00",
+  "reference": "first commit",
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 444,
+  "signatures": [],
+  "source": "git history",
+  "source_id": null,
+  "system": "Coeternal-LLC/law-dsl",
+  "time": "2026-12-08T14:21:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "GitHub",
+  "writer": "operator/rachel"
+}

@@ -1,0 +1,36 @@
+{
+  "action": "merged director-office PR #22 (auditor: reconciliation checks, requested audits, cost reporting) into main; the ship workflow deployed it to the production office",
+  "agent": null,
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "8a9e46620fa000d03371aa511386c8cb27ad4da4fe0a212d3a6210e58ec5e857",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 608,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "deploy",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "583915845aa71a5b5569dfa9581de13cad85b27cca8245eb66a552d23428a967",
+  "recorded_at": "2026-12-11T11:30:00-05:00",
+  "reference": "merge 987d125; ship run 48824627511",
+  "refers_to": {
+    "relation": "follows",
+    "seq": 491,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 493,
+  "signatures": [],
+  "source": "GitHub",
+  "source_id": "PR #22",
+  "system": "Coeternal-LLC/director-office; director-office production CVM",
+  "time": "2026-12-11T11:24:37-05:00",
+  "time_quality": "exact",
+  "type": "operator report",
+  "via": "GitHub web; GitHub Actions ship",
+  "writer": "operator/rachel"
+}

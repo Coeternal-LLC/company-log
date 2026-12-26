@@ -1,0 +1,36 @@
+{
+  "action": "Corrects 187 reference: compose hash 0x22ce808297167460bf47b51586d444fb92163397a10c2bd140b18aff7da61d92 was registered on the app contract in Base transaction 0xf5cf455ecd2a16bf531543870d5dd610b5d7b38a5241f49e97738bf94ea3a5c0.",
+  "agent": null,
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "909a8ce8f4450685c1f159a76403d35e0d3ab4a692f898b6cea55b6e2f2a301c",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 583,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "sign",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "e370f694c222c5826b45a6050fb05df86708efb024086289c264341829b5bbc1",
+  "recorded_at": "2026-12-11T01:01:00-05:00",
+  "reference": "0xf5cf455ecd2a16bf531543870d5dd610b5d7b38a5241f49e97738bf94ea3a5c0",
+  "refers_to": {
+    "relation": "corrects",
+    "seq": 180,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 469,
+  "signatures": [],
+  "source": "chain watcher",
+  "source_id": null,
+  "system": "DstackApp 0x3e3b98d2063fe0568e0ad99763e49527023dac72",
+  "time": "2026-12-04T17:59:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "Base",
+  "writer": "operator/rachel"
+}

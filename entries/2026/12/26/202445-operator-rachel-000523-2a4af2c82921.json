@@ -1,0 +1,39 @@
+{
+  "action": "vouched for this chain so far, imported entries included",
+  "agent": null,
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "2a4af2c829210034ef0a443c56e7c15b95f9c2f1b38c9660efe267c38c832c78",
+  "evidence": {
+    "covers": {
+      "entry_sha256": "2c1fe11c64fc56767e8f4d4b9a7726bc0cc29c3d0d9f9976702057644588b4a6",
+      "seq": 522
+    }
+  },
+  "imported": null,
+  "kind": "attestation",
+  "operation": "attest",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "2c1fe11c64fc56767e8f4d4b9a7726bc0cc29c3d0d9f9976702057644588b4a6",
+  "recorded_at": "2026-12-26T20:24:45.692+00:00",
+  "reference": null,
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 523,
+  "signatures": [
+    {
+      "alg": "ssh-ed25519",
+      "public_key": "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIPmBGo32iulZOezRgtmqFFne+kJYyORNEB/MKjixoBU0",
+      "sig": "-----BEGIN SSH SIGNATURE-----\nU1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAg+YEajfaK6Vk57NGC2aoUWd76Ql\njI5E0QH8wqOLGgFTQAAAASY29ldGVybmFsLW9wZXJhdG9yAAAAAAAAAAZzaGE1MTIAAABT\nAAAAC3NzaC1lZDI1NTE5AAAAQFMwYdPvIuFl7+NxOeMXyY3RRpXfFvC220o8xMR6bT8Kx2\nx06+HMHcw9tE2ip/dfq/W00GzhXqHxZXEzZkHvEAk=\n-----END SSH SIGNATURE-----\n"
+    }
+  ],
+  "source": null,
+  "source_id": null,
+  "system": "company record",
+  "time": "2026-12-26T20:24:45.692+00:00",
+  "time_quality": "exact",
+  "type": "operator act",
+  "via": "record-op",
+  "writer": "operator/rachel"
+}

@@ -1,0 +1,32 @@
+{
+  "action": "Created the dedicated coeternal-storefront-staging R2 bucket in Coeternal Sites, enabled the managed public URL, and saved and verified the bucket and URL in the GitHub staging environment. No storefront object has been uploaded.",
+  "agent": "Astra (Codex)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "a73de8c1e1f34c9b5d37a8d6bd1bb024fbc753a76ba5870d62b9dab996442565",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 430,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "create",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "fc0a6aee2949f122424eb04488bc3d0bf7577432bcdaaca24214834d68916916",
+  "recorded_at": "2026-12-08T19:13:44Z",
+  "reference": "coeternal-storefront-staging",
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 386,
+  "signatures": [],
+  "source": "R2 bucket",
+  "source_id": null,
+  "system": "Coeternal Sites",
+  "time": "2026-12-08T19:13:44Z",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "Cloudflare API and GitHub",
+  "writer": "operator/rachel"
+}

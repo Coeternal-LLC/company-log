@@ -1,0 +1,36 @@
+{
+  "action": "The ship workflow built the image for d33ab3b but could not push its compose pin to main, because the Protect Main ruleset (last changed Dec 10 21:01) requires changes through a pull request; the on-chain registration and CVM update were skipped, so production still runs the previous image.",
+  "agent": "coeternal-ship (GitHub Actions)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "0d8ecab24dd5ff9422edbe0af11d8ef7214adf58aa6cda8acdd2a2fc7e728599",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 590,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "deploy",
+  "operator": "rachel",
+  "outcome": "failure",
+  "prev_entry_sha256": "28ab34e582c092507faf2f2e5ff9a7029154130e8edf87108d5295846882474d",
+  "recorded_at": "2026-12-11T01:40:00-05:00",
+  "reference": "run 48728455459; unpinned image sha256:5af3aef74c2a28aaba439e0fa5fb1a919f942d911f0ec958a97d53c49db5c284",
+  "refers_to": {
+    "relation": "follows",
+    "seq": 475,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 476,
+  "signatures": [],
+  "source": "GitHub Actions",
+  "source_id": null,
+  "system": "director-office production CVM",
+  "time": "2026-12-11T01:31:34-05:00",
+  "time_quality": "exact",
+  "type": "operator report",
+  "via": "GitHub Actions",
+  "writer": "operator/rachel"
+}

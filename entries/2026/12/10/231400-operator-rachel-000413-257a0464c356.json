@@ -1,0 +1,36 @@
+{
+  "action": "Decided Coeternal Spirit LLC's vendors will be paid from the Coeternal Trust's account, operated under Coeternal Word LLC's login as trustee at Spirit's direction, rather than from Word's own account. Applies to Spirit's vendors only.",
+  "agent": null,
+  "amount": null,
+  "basis": "reported",
+  "entry_sha256": "257a0464c356f64c4f0f3af289e01272bedc36e448d69066921dd20f73cd4e20",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 509,
+    "original_sha256": null
+  },
+  "kind": "decision",
+  "operation": "decide",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "e73a6307ca8cc875861578ed945b4a8f04f514ec7f4e175c5ff472b47195cebb",
+  "recorded_at": "2026-12-10T18:17:00-05:00",
+  "reference": null,
+  "refers_to": {
+    "relation": "follows",
+    "seq": 412,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 413,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "Coeternal Trust",
+  "time": "2026-12-10T18:14:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "Claude chat",
+  "writer": "operator/rachel"
+}

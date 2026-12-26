@@ -1,0 +1,32 @@
+{
+  "action": "On Rachel's approval, merged director-office PR #47 into main as 341341c: the staging office shuts down after two hours without use and is started again by the staging-wake workflow, by staging deploys and by the decide, manager, audit and collect workflows. No production deploy.",
+  "agent": "Claude Code (claude-opus-5-6)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "c240c79debee1a5d6dc2a4ca066b935e0e6b023ea0ba873ceddaf05b59b52bf5",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 640,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "approve",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "ba0133c0261ff70baa376b58b9b435011ed1229af93f702654ad070e2ff100e7",
+  "recorded_at": "2026-12-26T14:44:00-05:00",
+  "reference": "PR #47; 341341c",
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 518,
+  "signatures": [],
+  "source": "GitHub",
+  "source_id": "341341c0f17dfa42bbb6ae6e4b10aab6b17800bf",
+  "system": "Coeternal-LLC/director-office",
+  "time": "2026-12-26T14:27:44-05:00",
+  "time_quality": "exact",
+  "type": "operator report",
+  "via": "GitHub API",
+  "writer": "operator/rachel"
+}

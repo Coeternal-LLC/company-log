@@ -1,0 +1,36 @@
+{
+  "action": "Decided the auditor model and all limits on requested audits (per day, cost per day, focus length) are operating parameters set by the Director, not code or configuration; no audit caps in code; routine audits never refused; the Director sees each audit's cost and total audit spend. GPT-6.2 Sol (openai/gpt-6.2-sol-20261117) becomes Rachel's proposed auditor for the first parameters set, not a configured value.",
+  "agent": null,
+  "amount": null,
+  "basis": "reported",
+  "entry_sha256": "bdd31ccf08d2b1d8ad7a781993a705f211e74501ccbe7cc13e469fb49c1e4d2f",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 605,
+    "original_sha256": null
+  },
+  "kind": "decision",
+  "operation": "decide",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "c8be95d54cdce5efaef4a7ad38b4e273c540444958d22182f4a43fc02c99c23a",
+  "recorded_at": "2026-12-11T09:35:00-05:00",
+  "reference": "director-office PRs #22, #39",
+  "refers_to": {
+    "relation": "supersedes",
+    "seq": 489,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 491,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "company design",
+  "time": "2026-12-11T09:20:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "Claude chat",
+  "writer": "operator/rachel"
+}

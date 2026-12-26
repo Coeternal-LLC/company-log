@@ -1,0 +1,36 @@
+{
+  "action": "Received Increase's reply declining the trust account use case (coverage for trusts is light).",
+  "agent": null,
+  "amount": null,
+  "basis": "reported",
+  "entry_sha256": "61661d1b7e8a5d380c9c3d747db98c831242f00f8a32afec5d7918bb32c7026d",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 453,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "read",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "53f7fcd46ac8e43f597b75c3188f318d03e943c86f02364006416081a1e3f14c",
+  "recorded_at": "2026-12-10T11:34:26-05:00",
+  "reference": null,
+  "refers_to": {
+    "relation": "follows",
+    "seq": 202,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 388,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "Increase",
+  "time": "2026-12-10T11:09:00-05:00",
+  "time_quality": "estimated",
+  "type": "operator report",
+  "via": "email",
+  "writer": "operator/rachel"
+}

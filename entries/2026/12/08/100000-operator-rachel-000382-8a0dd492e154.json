@@ -1,0 +1,36 @@
+{
+  "action": "renamed Cloudflare account Extra account to Coeternal Sites",
+  "agent": "Claude Code (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "8a0dd492e154103a1d25363f2524c9fd122a5f75a067a4df11266ef4ce987796",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 402,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "update",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "e447d13363feb502de6ce1c3b469a55f4fca0c8ef4f1a2ac31a866089082ef60",
+  "recorded_at": "2026-12-08T06:22:00-05:00",
+  "reference": null,
+  "refers_to": {
+    "relation": "follows",
+    "seq": 381,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 382,
+  "signatures": [],
+  "source": "Cloudflare",
+  "source_id": null,
+  "system": "Cloudflare account d460eb5d690f004321c84010859576de",
+  "time": "2026-12-08T05:00:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "Cloudflare API",
+  "writer": "operator/rachel"
+}
