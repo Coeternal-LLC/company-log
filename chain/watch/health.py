@@ -7,6 +7,8 @@ it is down. Run every 10 minutes by health.yml (started by the outside scheduler
   everyone watching the repo.
 - Up and an issue is open: comment with how long it was down, and close it.
 - The status page (docs/index.html) reads these issues, so it needs nothing committed.
+- Staging is not watched: it sleeps when idle, so being unreachable is normal there. A failed
+  staging-idle run in director-office is its down alert.
 Stdlib only. Needs GITHUB_TOKEN and GITHUB_REPOSITORY (both set in Actions).
 """
 import datetime
