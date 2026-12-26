@@ -1,0 +1,32 @@
+{
+  "action": "Backfill: decided the company credential vault starts as sops/age encrypted files, encrypted to Rachel and the kill switch key holders; TEE keys never go in.",
+  "agent": null,
+  "amount": null,
+  "basis": "reported",
+  "entry_sha256": "ebde5fb91214fc73928c6878a1871aaff64e74570e0e90fbc698c018ab8456ff",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 543,
+    "original_sha256": null
+  },
+  "kind": "decision",
+  "operation": "decide",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "37e58de4799db5f2e7e8914260ac4869947c3ef4c95b9cb55a78e87ab1016d10",
+  "recorded_at": "2026-12-10T21:26:00-05:00",
+  "reference": null,
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 442,
+  "signatures": [],
+  "source": "conversation; project memory",
+  "source_id": null,
+  "system": "company design",
+  "time": "2026-12-08T00:00:00-05:00",
+  "time_quality": "estimated",
+  "type": "operator report",
+  "via": "Claude chat",
+  "writer": "operator/rachel"
+}

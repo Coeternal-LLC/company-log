@@ -1,0 +1,36 @@
+{
+  "action": "At Rachel's request, updated the GitHub ruleset Protect main on Coeternal-LLC/governing-documents (target: main): added require a pull request before merging (0 approvals), require conversation resolution and require linear history, limited merge methods to squash and rebase; kept restrict deletions and block force pushes; bypass list left empty.",
+  "agent": "Claude Code (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "d7161b99b400509bfbc875bc121d968c0ed9b443cc74509e68144b72d269dc52",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 524,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "configure",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "e9dea09440ce0aadefce7808e5ca0200940b60519a62a5d54d8eb96f5b7fb75c",
+  "recorded_at": "2026-12-10T21:04:00-05:00",
+  "reference": "ruleset 29247492",
+  "refers_to": {
+    "relation": "follows",
+    "seq": 419,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 423,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "Coeternal-LLC/governing-documents",
+  "time": "2026-12-10T21:00:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "GitHub web",
+  "writer": "operator/rachel"
+}

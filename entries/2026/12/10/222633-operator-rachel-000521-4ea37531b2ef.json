@@ -1,0 +1,33 @@
+{
+  "action": "Ship run 48657698783 deployed director-office PR #29 to production and finished successfully; the office booted on it at 17:26:22 (company log entry 114).",
+  "agent": "coeternal-ship (GitHub Actions)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "4ea37531b2ef5ff8502b61d7267643711109ade607d8259970da4e9dee7b75a2",
+  "evidence": null,
+  "imported": {
+    "edited": true,
+    "from": "operator-sheet",
+    "original_seq": 643,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "deploy",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "54975a83fb027dbec6079007d889b0e64f6a15afb2d92b4b036dc152ed7e46d4",
+  "recorded_at": "2026-12-26T14:52:00-05:00",
+  "reference": "run 48657698783; company log seq 114",
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 521,
+  "signatures": [],
+  "source": "GitHub Actions; company log",
+  "source_id": "run 48657698783",
+  "system": "director-office production CVM",
+  "time": "2026-12-10T17:26:33-05:00",
+  "time_quality": "exact",
+  "type": "operator report",
+  "via": "GitHub Actions",
+  "writer": "operator/rachel"
+}

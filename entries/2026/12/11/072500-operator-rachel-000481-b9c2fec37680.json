@@ -1,0 +1,36 @@
+{
+  "action": "Decided the design of the office-held GitHub App: tokens may be requested by the deploy job (by its GitHub OIDC identity), Claude and Astra; the Director approves standing grants (requester, repositories, permissions, until a date, tokens per day) rather than each token; the App may do everything but administration, and code refuses administration, secrets, environments, webhooks and organization scopes whatever the App holds.",
+  "agent": null,
+  "amount": null,
+  "basis": "reported",
+  "entry_sha256": "b9c2fec37680f0c7fdd8ba8112ee1799ba0a6e83bf736c83ba8e2b789283b6b6",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 595,
+    "original_sha256": null
+  },
+  "kind": "decision",
+  "operation": "decide",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "802f3ae6e78ff4243e1790fcf05120e171663728cab6ca0cd5dfbc9d92d58281",
+  "recorded_at": "2026-12-11T02:40:00-05:00",
+  "reference": null,
+  "refers_to": {
+    "relation": "follows",
+    "seq": 478,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 481,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "company design",
+  "time": "2026-12-11T02:25:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "Claude chat",
+  "writer": "operator/rachel"
+}

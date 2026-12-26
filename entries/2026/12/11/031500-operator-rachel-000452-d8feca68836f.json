@@ -1,0 +1,36 @@
+{
+  "action": "Created the Cloudflare Access application \"coeternal.llc draft\" in Coeternal Sites covering coeternal.llc and www.coeternal.llc, allowing only Rachel's email by one-time PIN; the zone had gone active at 21:22.",
+  "agent": "Claude Code (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "d8feca68836fa49a6abb86ee6599f18fbb4ca1f06fd960341f2ffdb6c0651fb3",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 559,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "configure",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "65dca04255935a1f0fa368df6600e330eb7a3643b779a68531578a4587162f4a",
+  "recorded_at": "2026-12-10T22:18:00-05:00",
+  "reference": "Access app b002f7ae-35a2-4cb5-9cf4-27c5dae9a6b5",
+  "refers_to": {
+    "relation": "follows",
+    "seq": 422,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 452,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "Cloudflare Coeternal Sites",
+  "time": "2026-12-10T22:15:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "Cloudflare API",
+  "writer": "operator/rachel"
+}

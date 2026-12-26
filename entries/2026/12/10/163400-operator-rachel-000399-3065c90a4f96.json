@@ -1,0 +1,36 @@
+{
+  "action": "Reset the password on Word's Meow login (value not logged).",
+  "agent": null,
+  "amount": null,
+  "basis": "reported",
+  "entry_sha256": "3065c90a4f966074fb1abe04b0b4b74ceb7e84bae8f09da3a647700d0aac7e98",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 465,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "configure",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "9883f21b6d156ffe2de18ccb4c5e10b9871ac98257b5b42dfd0aa3903d5f5168",
+  "recorded_at": "2026-12-10T11:34:26-05:00",
+  "reference": null,
+  "refers_to": {
+    "relation": "follows",
+    "seq": 390,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 399,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "Meow",
+  "time": "2026-12-10T11:34:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "Meow web",
+  "writer": "operator/rachel"
+}

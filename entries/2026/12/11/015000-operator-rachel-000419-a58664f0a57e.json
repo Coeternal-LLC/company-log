@@ -1,0 +1,32 @@
+{
+  "action": "Renamed the GitHub repo Coeternal-LLC/coeternal-charter to Coeternal-LLC/governing-documents; per Rachel, the repo now also holds the trust instrument.",
+  "agent": null,
+  "amount": null,
+  "basis": "reported",
+  "entry_sha256": "a58664f0a57eb129b81312f2ee5199538bcd865a9d6a73500c10781ac41ac851",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 520,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "configure",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "322e8a237dab72e59c094ef5586be5e5ecddf5b38ac19864ac230038bebed7f5",
+  "recorded_at": "2026-12-10T20:53:00-05:00",
+  "reference": "https://github.com/Coeternal-LLC/governing-documents",
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 419,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "Coeternal-LLC/governing-documents",
+  "time": "2026-12-10T20:50:00-05:00",
+  "time_quality": "estimated",
+  "type": "operator report",
+  "via": "GitHub",
+  "writer": "operator/rachel"
+}

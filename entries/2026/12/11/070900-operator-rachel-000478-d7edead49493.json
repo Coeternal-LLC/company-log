@@ -1,0 +1,36 @@
+{
+  "action": "Decided the office (TEE), not a GitHub secret, will hold the private key of the GitHub App that pins production deploys; the Director can have it issue limited tokens but not the App's full range, accepting that the Director could be talked into misuse and limiting the blast radius instead. Until the office can issue tokens, Rachel merges each deploy's pin PR by hand.",
+  "agent": null,
+  "amount": null,
+  "basis": "reported",
+  "entry_sha256": "d7edead494931ff9d198cdcfa0de949681d16c2371103bd3458bc161ce887224",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 592,
+    "original_sha256": null
+  },
+  "kind": "decision",
+  "operation": "decide",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "c5c62df68744e3b7dbb14027199b48d6bb74f3c82332239ed25a80e30c4788bc",
+  "recorded_at": "2026-12-11T02:12:00-05:00",
+  "reference": "director-office PR #31",
+  "refers_to": {
+    "relation": "follows",
+    "seq": 476,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 478,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "company design",
+  "time": "2026-12-11T02:09:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "Claude chat",
+  "writer": "operator/rachel"
+}

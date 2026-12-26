@@ -1,0 +1,32 @@
+{
+  "action": "Tentatively decided agent-to-agent communication starts open: the Director may talk directly with the manager, with the auditor seeing all exchanges; channels to be tightened as problems show up.",
+  "agent": null,
+  "amount": null,
+  "basis": "reported",
+  "entry_sha256": "9181cf040e5b3796bc78e782c00aeb2a9ceb48151de6037a60d4c6c5fe2a689e",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 528,
+    "original_sha256": null
+  },
+  "kind": "decision",
+  "operation": "decide",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "ad571a457996fc601e7784ec0ada9a2b1f6442f32581cfb8c96674c8c78a11a5",
+  "recorded_at": "2026-12-10T21:24:00-05:00",
+  "reference": null,
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 427,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "Director, manager, auditor",
+  "time": "2026-12-10T21:14:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "Claude chat",
+  "writer": "operator/rachel"
+}

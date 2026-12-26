@@ -1,0 +1,32 @@
+{
+  "action": "Backfill: decided Coeternal Creator LLC elects corporate tax treatment (Form 8832), effective 2026-12-04; form not yet filed.",
+  "agent": null,
+  "amount": null,
+  "basis": "reported",
+  "entry_sha256": "aa1edf81b401a1b9da29e61ac9bf4b3363ddee8f1b079eb3f7edfa45fe05a088",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 540,
+    "original_sha256": null
+  },
+  "kind": "decision",
+  "operation": "decide",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "ed271d850a9604d2625e28db7dcb436ce54a3d99952087341710ca66718d2bec",
+  "recorded_at": "2026-12-10T21:26:00-05:00",
+  "reference": null,
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 439,
+  "signatures": [],
+  "source": "conversation; project memory",
+  "source_id": null,
+  "system": "company design",
+  "time": "2026-12-08T00:00:00-05:00",
+  "time_quality": "estimated",
+  "type": "operator report",
+  "via": "Claude chat",
+  "writer": "operator/rachel"
+}

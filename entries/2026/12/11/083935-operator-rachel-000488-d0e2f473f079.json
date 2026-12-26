@@ -1,0 +1,36 @@
+{
+  "action": "Ship run 48742755843 deployed production from 7949504 after a rerun (the first attempt's build attestation hit a transparency log 500). The Phala CLI reported the CVM operation as failed (operation 48c228f7912aeee61a21fbb19b909447), but the office then reported healthy on version e16582a (PR #34) with the GitHub routes live and no App held yet.",
+  "agent": "coeternal-ship (GitHub Actions)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "d0e2f473f079a666bf3822f431124e28938e4ba78da5aac04283afad1feebe41",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 602,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "deploy",
+  "operator": "rachel",
+  "outcome": "other",
+  "prev_entry_sha256": "4bd3a8f6815e82da252b02d72fec32a3a3e5e45a070faae754f09bf5d1cc8938",
+  "recorded_at": "2026-12-11T03:42:00-05:00",
+  "reference": "run 48742755843; sha256:e92b24ee9ac38e821dfabbf665394993c6866cb18833b6e164a6532d903c999b",
+  "refers_to": {
+    "relation": "completes",
+    "seq": 487,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 488,
+  "signatures": [],
+  "source": "GitHub Actions; office /health",
+  "source_id": null,
+  "system": "director-office production CVM",
+  "time": "2026-12-11T03:39:35-05:00",
+  "time_quality": "exact",
+  "type": "operator report",
+  "via": "GitHub Actions",
+  "writer": "operator/rachel"
+}

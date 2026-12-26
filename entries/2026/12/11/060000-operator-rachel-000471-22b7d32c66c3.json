@@ -1,0 +1,32 @@
+{
+  "action": "Decided AI agents (Claude, Astra) act on company repositories and systems under their own identities going forward, not through Rachel's personal GitHub account, so each act can be attributed.",
+  "agent": null,
+  "amount": null,
+  "basis": "reported",
+  "entry_sha256": "22b7d32c66c372569cdce45027b1b307545ba917c77622416d33bbe9c89343ee",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 585,
+    "original_sha256": null
+  },
+  "kind": "decision",
+  "operation": "decide",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "453949882f11a6bf64bf21e0d45d0e5b9623936aada7ffce94c30c9007eeb0c0",
+  "recorded_at": "2026-12-11T01:05:00-05:00",
+  "reference": null,
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 471,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "company design",
+  "time": "2026-12-11T01:00:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "Claude chat",
+  "writer": "operator/rachel"
+}

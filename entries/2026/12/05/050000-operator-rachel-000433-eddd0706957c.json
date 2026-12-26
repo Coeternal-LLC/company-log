@@ -1,0 +1,32 @@
+{
+  "action": "Backfill: decided post-handover governance for Coeternal Creator and Coeternal Spirit: the member is the manager, management is procedural, and the procedure delegates certain tasks to Coeternal Word.",
+  "agent": null,
+  "amount": null,
+  "basis": "reported",
+  "entry_sha256": "eddd0706957c81798aed4fcf3359f6e81854ad46e8588c7be35c73316976201c",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 534,
+    "original_sha256": null
+  },
+  "kind": "decision",
+  "operation": "decide",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "8e1a42a22accff4113aae8879356ebdc2fe27fe8817fb4a821c1760261ba3170",
+  "recorded_at": "2026-12-10T21:26:00-05:00",
+  "reference": null,
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 433,
+  "signatures": [],
+  "source": "conversation; project memory",
+  "source_id": null,
+  "system": "company design",
+  "time": "2026-12-05T00:00:00-05:00",
+  "time_quality": "estimated",
+  "type": "operator report",
+  "via": "Claude chat",
+  "writer": "operator/rachel"
+}

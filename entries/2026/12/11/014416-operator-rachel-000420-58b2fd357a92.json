@@ -1,0 +1,36 @@
+{
+  "action": "Added coeternal.llc as a zone in the Coeternal Sites Cloudflare account (Free plan); pending until NameSilo's nameservers are changed to Cloudflare's.",
+  "agent": null,
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "58b2fd357a923b8bd6094b8fe231ed5ff07ef3d8ae8006be243b7a9d9dd37030",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 521,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "create",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "a58664f0a57eb129b81312f2ee5199538bcd865a9d6a73500c10781ac41ac851",
+  "recorded_at": "2026-12-10T21:02:00-05:00",
+  "reference": "zone 56a52e7eeac4cd20da73b836350b6f5e",
+  "refers_to": {
+    "relation": "follows",
+    "seq": 416,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 420,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "Cloudflare Coeternal Sites",
+  "time": "2026-12-10T20:44:16-05:00",
+  "time_quality": "exact",
+  "type": "operator report",
+  "via": "Cloudflare dashboard",
+  "writer": "operator/rachel"
+}

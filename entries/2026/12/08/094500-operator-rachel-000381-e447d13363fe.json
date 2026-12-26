@@ -1,0 +1,32 @@
+{
+  "action": "renamed the duplicate Cloudflare account Coeternal Persons to Extra account",
+  "agent": null,
+  "amount": null,
+  "basis": "reported",
+  "entry_sha256": "e447d13363feb502de6ce1c3b469a55f4fca0c8ef4f1a2ac31a866089082ef60",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 401,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "update",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "95935e03206996371928e3bb3f09bff99071e0d08c805471989e28f495a4d334",
+  "recorded_at": "2026-12-08T06:22:00-05:00",
+  "reference": null,
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 381,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "Cloudflare account d460eb5d690f004321c84010859576de",
+  "time": "2026-12-08T04:45:00-05:00",
+  "time_quality": "estimated",
+  "type": "operator report",
+  "via": "Cloudflare dashboard",
+  "writer": "operator/rachel"
+}

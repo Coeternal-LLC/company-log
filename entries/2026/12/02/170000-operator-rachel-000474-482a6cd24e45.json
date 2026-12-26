@@ -1,0 +1,36 @@
+{
+  "action": "Decided the Director's role is board-style: it periodically decides whether to keep or replace the manager, or defers the review, instead of approving each action; replacing the manager stops it. Reserved matters and hiring by interview were discussed but not decided.",
+  "agent": null,
+  "amount": null,
+  "basis": "reported",
+  "entry_sha256": "482a6cd24e454a5785b57cdd2e95a2c6dd0c673d6ca5a9727b80ac6b54bc85cc",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 588,
+    "original_sha256": null
+  },
+  "kind": "decision",
+  "operation": "decide",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "40c2a6ed99d9a424e34deb4bfdebabb99a3db552daeae767a81532df94d4c75f",
+  "recorded_at": "2026-12-11T01:40:00-05:00",
+  "reference": null,
+  "refers_to": {
+    "relation": "follows",
+    "seq": 222,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 474,
+  "signatures": [],
+  "source": "conversation (Organization name change to coeternal, Dec 2); confirmed by Rachel Dec 11",
+  "source_id": null,
+  "system": "company design",
+  "time": "2026-12-02T12:00:00-05:00",
+  "time_quality": "estimated",
+  "type": "operator report",
+  "via": "Claude chat",
+  "writer": "operator/rachel"
+}

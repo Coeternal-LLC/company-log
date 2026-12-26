@@ -1,0 +1,36 @@
+{
+  "action": "Checked Word's Meow application: business verification (KYB) shows approved; next step is Meow's monitoring review.",
+  "agent": "Claude Code (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "106f7ff026c715abf290bc2269f8cc0c00295836668dfe1b85e879c42838aa53",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 494,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "read",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "25ebc6e89a8653c314f4e0b0ddcc9cf8bf6a2e1e68c29970ad5961e9d4ff9243",
+  "recorded_at": "2026-12-10T17:02:00-05:00",
+  "reference": null,
+  "refers_to": {
+    "relation": "follows",
+    "seq": 407,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 408,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "Meow",
+  "time": "2026-12-10T17:01:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "Meow CLI",
+  "writer": "operator/rachel"
+}

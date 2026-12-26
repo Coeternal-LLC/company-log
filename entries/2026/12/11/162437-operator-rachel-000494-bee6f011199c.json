@@ -1,0 +1,32 @@
+{
+  "action": "On Rachel's approval, merged director-office PR #22 (auditor: reconciliation checks, requested audits, per-audit cost) into main as 987d125; not deployed.",
+  "agent": "Claude Code (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "bee6f011199c36635bd3eedcac5f112ff7c26609b990e478439819fcd5cdc1fc",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 609,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "approve",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "8a9e46620fa000d03371aa511386c8cb27ad4da4fe0a212d3a6210e58ec5e857",
+  "recorded_at": "2026-12-11T12:19:00-05:00",
+  "reference": "987d125",
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 494,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "Coeternal-LLC/director-office",
+  "time": "2026-12-11T11:24:37-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "GitHub API",
+  "writer": "operator/rachel"
+}

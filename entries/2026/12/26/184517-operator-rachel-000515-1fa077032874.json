@@ -1,0 +1,40 @@
+{
+  "action": "Topped up the Phala Cloud balance of the workspace Coeternal Spirit by 0.50 USD with the saved prepaid card.",
+  "agent": null,
+  "amount": "0.50 USD",
+  "basis": "observed",
+  "entity": [
+    "spirit"
+  ],
+  "entry_sha256": "1fa0770328745173c09d83d4a729b612ca322733230b8a5ae444b6734d06bda0",
+  "evidence": null,
+  "imported": {
+    "edited": true,
+    "from": "operator-sheet",
+    "original_seq": 637,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "pay",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "ad56d061612f6f448c4853e71b732c311d3a19f53d458b96c5160345781d5ced",
+  "recorded_at": "2026-12-26T14:09:00-05:00",
+  "reference": "receipt 1992-2829",
+  "refers_to": {
+    "relation": "follows",
+    "seq": 512,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 515,
+  "signatures": [],
+  "source": "email (Stripe receipt); conversation",
+  "source_id": null,
+  "system": "Phala Cloud workspace Coeternal Spirit",
+  "time": "2026-12-26T13:45:17-05:00",
+  "time_quality": "exact",
+  "type": "operator report",
+  "via": "Phala dashboard; Stripe",
+  "writer": "operator/rachel"
+}

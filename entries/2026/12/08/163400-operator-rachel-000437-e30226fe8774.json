@@ -1,0 +1,37 @@
+{
+  "action": "Backfill, clarifies 453: Increase's reply declining the trust account arrived in the Word inbox on Dec 8 at 11:34; row 453 records when it was read.",
+  "agent": null,
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "e30226fe87747a5176f3aee659d6eda2e7379fd8e69858045c4c27e83261f97b",
+  "evidence": null,
+  "imported": {
+    "edited": true,
+    "from": "operator-sheet",
+    "original_seq": 538,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "update",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "ffd89967293d08624446fd5b9e282d3a69d53a179df9c5d5c0c1d7e03d093703",
+  "recorded_at": "2026-12-10T21:26:00-05:00",
+  "reference": null,
+  "refers_to": {
+    "relation": "follows",
+    "seq": 388,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 437,
+  "signatures": [],
+  "source": "email (Proton)",
+  "source_id": null,
+  "system": "Increase",
+  "time": "2026-12-08T11:34:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "Proton Mail (coeternal.word@proton.me)",
+  "writer": "operator/rachel"
+}

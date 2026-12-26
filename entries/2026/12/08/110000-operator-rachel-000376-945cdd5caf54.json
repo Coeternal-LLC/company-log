@@ -1,0 +1,32 @@
+{
+  "action": "created a Printful account for print-on-demand fulfillment",
+  "agent": null,
+  "amount": null,
+  "basis": "reported",
+  "entry_sha256": "945cdd5caf5410cf8e79e2ba90f9ccbc2a30f485fe33dbb65a0b5eaed1a22e2e",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 393,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "create",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "f02c0bbfb87de6e44cdb64391dd02246c2e9f1bcc25f02d4adbdd9e39798676b",
+  "recorded_at": "2026-12-08T06:05:00-05:00",
+  "reference": null,
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 376,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "Printful",
+  "time": "2026-12-08T06:00:00-05:00",
+  "time_quality": "estimated",
+  "type": "operator report",
+  "via": "Printful web",
+  "writer": "operator/rachel"
+}

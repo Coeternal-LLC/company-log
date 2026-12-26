@@ -1,0 +1,36 @@
+{
+  "action": "Backfill: merged company-log PR #18 into main as 58faf30a: the compliance calendar's Form 8832 entry now records that Creator's Form 8832 was mailed to the IRS by certified mail on December 11, 2026, effective December 4, with the IRS acceptance letter still to come.",
+  "agent": null,
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "deb547480c7aa989f33c995a30618e64d4281cad5890f226c982f1286701ccd8",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 631,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "approve",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "e592f33c67f9d10d2fc32f818a1df5290a613789c825987dbb21920547b2d72e",
+  "recorded_at": "2026-12-20T19:57:00-05:00",
+  "reference": "PR #18; 58faf30a",
+  "refers_to": {
+    "relation": "follows",
+    "seq": 499,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 511,
+  "signatures": [],
+  "source": "git history",
+  "source_id": "58faf30a",
+  "system": "Coeternal-LLC/company-log",
+  "time": "2026-12-17T08:45:48-05:00",
+  "time_quality": "exact",
+  "type": "operator report",
+  "via": "GitHub",
+  "writer": "operator/rachel"
+}

@@ -1,0 +1,32 @@
+{
+  "action": "Decided the auditor is GPT-6.2 Sol via OpenRouter for now (pinned snapshot openai/gpt-6.2-sol-20261117), a different model family from the manager (Gemini) and the Director (Qwen); takes effect when director-office PR #22 merges and an auditor API key is set.",
+  "agent": null,
+  "amount": null,
+  "basis": "reported",
+  "entry_sha256": "0a2ea521cb864490058c879558d45ff88552368bd4ed0a9a4ad5e2ef9b7ca2d7",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 603,
+    "original_sha256": null
+  },
+  "kind": "decision",
+  "operation": "decide",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "d0e2f473f079a666bf3822f431124e28938e4ba78da5aac04283afad1feebe41",
+  "recorded_at": "2026-12-11T04:16:00-05:00",
+  "reference": "director-office PR #22",
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 489,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "company design",
+  "time": "2026-12-11T04:02:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "Claude chat",
+  "writer": "operator/rachel"
+}

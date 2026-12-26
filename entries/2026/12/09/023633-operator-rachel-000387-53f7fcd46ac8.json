@@ -1,0 +1,32 @@
+{
+  "action": "Changed standard order approval for shop 30068673 from automatic after 24 hours to Manual. Saved, reloaded, and verified Manual selected. The Printify orders view showed no orders. Dispatched staging held-read-only deployment.",
+  "agent": "Astra (Codex)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "53f7fcd46ac8e43f597b75c3188f318d03e943c86f02364006416081a1e3f14c",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 438,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "configure",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "a73de8c1e1f34c9b5d37a8d6bd1bb024fbc753a76ba5870d62b9dab996442565",
+  "recorded_at": "2026-12-09T02:36:33Z",
+  "reference": "48214412781",
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 387,
+  "signatures": [],
+  "source": "workflow run",
+  "source_id": null,
+  "system": "Printify",
+  "time": "2026-12-09T02:36:33Z",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "Chrome and GitHub Actions",
+  "writer": "operator/rachel"
+}

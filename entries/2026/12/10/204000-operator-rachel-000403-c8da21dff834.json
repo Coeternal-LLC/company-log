@@ -1,0 +1,32 @@
+{
+  "action": "Reworded the code rule on keys: Claude may use a key or token when it stays encrypted at rest or only in memory, replacing the rule that Claude never handles keys.",
+  "agent": null,
+  "amount": null,
+  "basis": "reported",
+  "entry_sha256": "c8da21dff83435f7f6a138cf4c41dd919372c579d15a911dd9e06b6d76a33648",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 473,
+    "original_sha256": null
+  },
+  "kind": "decision",
+  "operation": "decide",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "9f1aa1171dc9e46a43b1b8b243431e756e3512d1cef4e4c176622969600bab53",
+  "recorded_at": "2026-12-10T15:48:00-05:00",
+  "reference": null,
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 403,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "Claude memory (Coeternal project)",
+  "time": "2026-12-10T15:40:00-05:00",
+  "time_quality": "estimated",
+  "type": "operator report",
+  "via": "Claude chat",
+  "writer": "operator/rachel"
+}

@@ -1,0 +1,36 @@
+{
+  "action": "At Rachel's instruction (\"authorize you to merge\"), merged director-office PR #32 into main as 2384baa, pinning the compose file to the image built for d33ab3b (sha256:5af3aef7...c284); this starts the production deploy.",
+  "agent": "Claude Code (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "78f20c8dbf582630594c63efbaf240caf198813ed69c158759afab3ebb4dafa0",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 593,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "approve",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "d7edead494931ff9d198cdcfa0de949681d16c2371103bd3458bc161ce887224",
+  "recorded_at": "2026-12-11T02:40:00-05:00",
+  "reference": "PR #32; 2384baa",
+  "refers_to": {
+    "relation": "follows",
+    "seq": 476,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 479,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "Coeternal-LLC/director-office",
+  "time": "2026-12-11T02:16:48-05:00",
+  "time_quality": "exact",
+  "type": "operator report",
+  "via": "GitHub API",
+  "writer": "operator/rachel"
+}

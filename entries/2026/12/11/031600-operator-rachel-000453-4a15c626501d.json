@@ -1,0 +1,36 @@
+{
+  "action": "Attached the Worker coeternal-rfc (the draft RFC page) to coeternal.llc and www.coeternal.llc as custom domains, behind the Access login; checked that signed-out requests to both and to an asset are redirected to the login.",
+  "agent": "Claude Code (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "4a15c626501d99f333528586f6cf286d04fbd84292fd30e85e656883a2e41e3b",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 560,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "publish",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "d8feca68836fa49a6abb86ee6599f18fbb4ca1f06fd960341f2ffdb6c0651fb3",
+  "recorded_at": "2026-12-10T22:18:00-05:00",
+  "reference": null,
+  "refers_to": {
+    "relation": "follows",
+    "seq": 421,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 453,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "Cloudflare Coeternal Sites",
+  "time": "2026-12-10T22:16:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "Cloudflare API",
+  "writer": "operator/rachel"
+}

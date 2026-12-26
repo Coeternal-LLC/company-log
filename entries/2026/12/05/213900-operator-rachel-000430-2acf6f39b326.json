@@ -1,0 +1,37 @@
+{
+  "action": "Backfill, clarifies 262: 11 USDC from Coinbase reached the owner wallet 0x3C001df9765d2B8e7a99053D11141b4207101c32 on Ethereum at 16:37:11, transaction 0x0ba11a403d97efa723f4be891653f08484f6095394d7fce870e35471ec9d4032. The amount recorded here, 11.082795 USDC, is Coinbase's figure; the 0.082795 difference did not arrive and is presumed to be its network fee.",
+  "agent": null,
+  "amount": "11.082795",
+  "basis": "observed",
+  "entry_sha256": "2acf6f39b326672cabfe5564c42b96c5919c7ecba10ed78f463ae4255268ac82",
+  "evidence": null,
+  "imported": {
+    "edited": true,
+    "from": "operator-sheet",
+    "original_seq": 531,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "update",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "301c965c88903b3d8670813602002cf351d393e57f41934c9d05d1a42e2e66d3",
+  "recorded_at": "2026-12-10T21:26:00-05:00",
+  "reference": "Coinbase transaction b6763675-933b-48e6-8e7a-c001ae38f200",
+  "refers_to": {
+    "relation": "follows",
+    "seq": 253,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 430,
+  "signatures": [],
+  "source": "email (Coinbase)",
+  "source_id": null,
+  "system": "owner wallet",
+  "time": "2026-12-05T16:39:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "Coinbase",
+  "writer": "operator/rachel"
+}

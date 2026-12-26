@@ -1,0 +1,39 @@
+{
+  "action": "Topped up the Phala Cloud balance of the workspace Coeternal Spirit by 97.00 USD, paid with 97 USDC on Base from the owner wallet 0x3C001df9765d2B8e7a99053D11141b4207101c32 through Stripe (merchant Hashforest Technology LLC).",
+  "agent": null,
+  "amount": "97 USDC",
+  "basis": "observed",
+  "entity": [
+    "spirit"
+  ],
+  "entry_sha256": "ad56d061612f6f448c4853e71b732c311d3a19f53d458b96c5160345781d5ced",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 636,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "pay",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "227487914a30673c3201b0758ff4270d11b1a33689a27f798de3356767d72084",
+  "recorded_at": "2026-12-26T14:06:00-05:00",
+  "reference": "0x0e7622526ff8c2a3f4aabec909ace24866928733aa329f9f6d86319090993a9f; receipt 1223-2821",
+  "refers_to": {
+    "relation": "follows",
+    "seq": 513,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 514,
+  "signatures": [],
+  "source": "Base; email (Stripe receipt)",
+  "source_id": "block 75607205",
+  "system": "Phala Cloud workspace Coeternal Spirit",
+  "time": "2026-12-26T14:03:36-05:00",
+  "time_quality": "exact",
+  "type": "operator report",
+  "via": "Phala dashboard; Stripe",
+  "writer": "operator/rachel"
+}

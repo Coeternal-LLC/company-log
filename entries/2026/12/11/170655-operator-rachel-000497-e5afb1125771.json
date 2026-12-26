@@ -1,0 +1,36 @@
+{
+  "action": "On Rachel's approval, merged director-office PR #40 (manager model, step limit and open-intent threshold as operating parameters) into main as 3453c7a; ship run built the image and left pin branch ship/pin-30d65c2749c4 undeployed.",
+  "agent": "Claude Code (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "e5afb11257712d6c128309ecf153612bdaa010144f6600a546e0e615e88c9177",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 612,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "approve",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "36dc61d99296f6af2f9023fa7bc3511c5df1973f89a757be00838c4efc06dda0",
+  "recorded_at": "2026-12-11T12:19:00-05:00",
+  "reference": "3453c7a; run 48832601665",
+  "refers_to": {
+    "relation": "follows",
+    "seq": 492,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 497,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "Coeternal-LLC/director-office",
+  "time": "2026-12-11T12:06:55-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "GitHub API",
+  "writer": "operator/rachel"
+}

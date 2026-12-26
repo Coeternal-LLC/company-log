@@ -1,0 +1,32 @@
+{
+  "action": "Backfill: published Coeternal-LLC/coeternal-charter (now governing-documents) with the alpha Coeternal charter, executable provisions and checked examples.",
+  "agent": null,
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "2099e6940a0e0e43c0064c6aa5f5fdae310584198d29846f768e8a9e2d69ffae",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 544,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "publish",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "ebde5fb91214fc73928c6878a1871aaff64e74570e0e90fbc698c018ab8456ff",
+  "recorded_at": "2026-12-10T21:26:00-05:00",
+  "reference": "first commit",
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 443,
+  "signatures": [],
+  "source": "git history",
+  "source_id": null,
+  "system": "Coeternal-LLC/coeternal-charter",
+  "time": "2026-12-08T14:21:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "GitHub",
+  "writer": "operator/rachel"
+}

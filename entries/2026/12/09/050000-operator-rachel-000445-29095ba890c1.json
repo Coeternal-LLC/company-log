@@ -1,0 +1,32 @@
+{
+  "action": "Backfill: decided the manager maintains the compliance calendar as entries in the company record, with fixed plumbing opening GitHub issues; Coeternal Word's own obligations stay with Word's director.",
+  "agent": null,
+  "amount": null,
+  "basis": "reported",
+  "entry_sha256": "29095ba890c1409a5fb21646047bc497732fc219e7c362b02d63cd32d93a9dbc",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 550,
+    "original_sha256": null
+  },
+  "kind": "decision",
+  "operation": "decide",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "3d7430a8bfaebaa11ce40bbaae24988a2dd64162bfccb7821d8e5b0fb1f8559e",
+  "recorded_at": "2026-12-10T21:26:00-05:00",
+  "reference": null,
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 445,
+  "signatures": [],
+  "source": "conversation; project memory",
+  "source_id": null,
+  "system": "company design",
+  "time": "2026-12-09T00:00:00-05:00",
+  "time_quality": "estimated",
+  "type": "operator report",
+  "via": "Claude chat",
+  "writer": "operator/rachel"
+}

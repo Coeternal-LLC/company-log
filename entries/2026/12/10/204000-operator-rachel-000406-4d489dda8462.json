@@ -1,0 +1,37 @@
+{
+  "action": "Prefilled Coeternal Word LLC's Meow crypto due diligence questionnaire; org chart, attestation and submission left to Rachel; not submitted.",
+  "agent": "Claude Code (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "4d489dda84621cc7fc0d9f143b9de1554b7068fe0e84175b4a64bd58d4ac50a4",
+  "evidence": null,
+  "imported": {
+    "edited": true,
+    "from": "operator-sheet",
+    "original_seq": 489,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "update",
+  "operator": "rachel",
+  "outcome": "other",
+  "prev_entry_sha256": "72456b4fe60033c306f68cbcb1650647855c28268cb9b06dd6d47360caa63f2c",
+  "recorded_at": "2026-12-10T16:52:00-05:00",
+  "reference": null,
+  "refers_to": {
+    "relation": "follows",
+    "seq": 405,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 406,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "Meow",
+  "time": "2026-12-10T15:40:00-05:00",
+  "time_quality": "estimated",
+  "type": "operator report",
+  "via": "Claude in Chrome",
+  "writer": "operator/rachel"
+}

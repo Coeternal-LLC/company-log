@@ -1,0 +1,36 @@
+{
+  "action": "Chose the existing-entity path in Word's Meow application and entered its legal name, EIN, Delaware LLC structure, formation date 2026-12-04, and Rachel's name as primary user.",
+  "agent": "Claude Code (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "daff2f82a66f5f4a374b351d5fe775f48550d6ba899fecf9f6ec6f5a8f10155a",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 458,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "update",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "e9a3934906486d98b3999db495694df58cafcedaa6ab1b7a46c9f33a4441aa82",
+  "recorded_at": "2026-12-10T11:34:26-05:00",
+  "reference": null,
+  "refers_to": {
+    "relation": "follows",
+    "seq": 390,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 392,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "Meow",
+  "time": "2026-12-10T11:18:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "Meow CLI",
+  "writer": "operator/rachel"
+}

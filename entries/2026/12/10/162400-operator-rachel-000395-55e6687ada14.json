@@ -1,0 +1,36 @@
+{
+  "action": "Uploaded Coeternal Word LLC's EIN letter (CP 575) to its Meow application.",
+  "agent": "Claude Code (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "55e6687ada146abc0278a79d2b251fcffa46d530adf63ca4f970921eb6b27c1b",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 461,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "create",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "45fd09c7f4571ab28c722436cd46785b2cb1fdd00964023e7e20b06278aabd90",
+  "recorded_at": "2026-12-10T11:34:26-05:00",
+  "reference": null,
+  "refers_to": {
+    "relation": "follows",
+    "seq": 392,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 395,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "Meow",
+  "time": "2026-12-10T11:24:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "Meow CLI",
+  "writer": "operator/rachel"
+}

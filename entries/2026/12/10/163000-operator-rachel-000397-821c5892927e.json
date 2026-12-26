@@ -1,0 +1,36 @@
+{
+  "action": "Completed Meow identity verification as Word's primary representative; Meow shows it complete.",
+  "agent": null,
+  "amount": null,
+  "basis": "reported",
+  "entry_sha256": "821c5892927e7f02df614c6ca057bc5266cc6a5a3678c845428c88eaee4a3858",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 463,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "authenticate",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "6d15e006cabce31a981e8ff0729394635c5e2c1f96e71dc8037eb3dec16ebe75",
+  "recorded_at": "2026-12-10T11:34:26-05:00",
+  "reference": null,
+  "refers_to": {
+    "relation": "follows",
+    "seq": 394,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 397,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "Meow",
+  "time": "2026-12-10T11:30:00-05:00",
+  "time_quality": "estimated",
+  "type": "operator report",
+  "via": "Meow web",
+  "writer": "operator/rachel"
+}

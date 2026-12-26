@@ -1,0 +1,36 @@
+{
+  "action": "Created a Meow login for Coeternal Word LLC with coeternal.word@proton.me; Meow emailed a verification code.",
+  "agent": "Claude Code (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "41f617aab17555485824044557bce7e45041ce5788e4fe352d2625b72b8c0b1b",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 456,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "create",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "a754c48f9585d0110cff92230408a367d4d4cab54ff17bf0adcaf97d1bd5090c",
+  "recorded_at": "2026-12-10T11:34:26-05:00",
+  "reference": null,
+  "refers_to": {
+    "relation": "follows",
+    "seq": 389,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 390,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "Meow",
+  "time": "2026-12-10T11:16:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "Meow CLI",
+  "writer": "operator/rachel"
+}

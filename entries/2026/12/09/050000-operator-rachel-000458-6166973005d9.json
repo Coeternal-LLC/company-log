@@ -1,0 +1,36 @@
+{
+  "action": "Added the director-office secrets STAGING_PRINTIFY_API_TOKEN (Printify token) and STAGING_TEST_SHIP_TO (test ship-to address) (values not logged); sometime between Dec 8 21:50, when Astra's run still awaited a staging read token (435), and Dec 9 02:10, when it used the stored token (436).",
+  "agent": null,
+  "amount": null,
+  "basis": "reported",
+  "entry_sha256": "6166973005d99fd44e9b869478e633b1613ba598935a8841329b2eb4ae9941ad",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 569,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "configure",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "8cd52c996185c79a53a7ece5bc0b15ee8fe9d75295fb487b87a6b99de39b5950",
+  "recorded_at": "2026-12-11T00:39:00-05:00",
+  "reference": null,
+  "refers_to": {
+    "relation": "follows",
+    "seq": 379,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 458,
+  "signatures": [],
+  "source": "conversation; operator log 435, 436",
+  "source_id": null,
+  "system": "Coeternal-LLC/director-office",
+  "time": "2026-12-09T00:00:00-05:00",
+  "time_quality": "estimated",
+  "type": "operator report",
+  "via": "GitHub web",
+  "writer": "operator/rachel"
+}

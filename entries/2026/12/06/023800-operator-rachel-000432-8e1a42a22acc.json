@@ -1,0 +1,32 @@
+{
+  "action": "Backfill: created a fine-grained GitHub personal access token named coeternal office read (production) on Rachel's personal account wearsshoes (value not logged).",
+  "agent": null,
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "8e1a42a22accff4113aae8879356ebdc2fe27fe8817fb4a821c1760261ba3170",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 533,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "create",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "8f4a88e6d005055d43bea5819cd9364315914f67d489037f775e909f8a95ef06",
+  "recorded_at": "2026-12-10T21:26:00-05:00",
+  "reference": "token 24332472",
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 432,
+  "signatures": [],
+  "source": "email (GitHub)",
+  "source_id": null,
+  "system": "GitHub account wearsshoes",
+  "time": "2026-12-05T21:38:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "GitHub web",
+  "writer": "operator/rachel"
+}

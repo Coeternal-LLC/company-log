@@ -1,0 +1,32 @@
+{
+  "action": "Decided the Coeternal Trust's trustee is Coeternal Word LLC (not Word's manager personally), with Coeternal Spirit LLC as settlor and sole beneficiary; replaces the Dec 6 decision naming Word's manager.",
+  "agent": null,
+  "amount": null,
+  "basis": "reported",
+  "entry_sha256": "013d249fbc2ebc49c24fb86fdfd978265a9813d548b17bb2d8654712b7a08ba2",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 499,
+    "original_sha256": null
+  },
+  "kind": "decision",
+  "operation": "decide",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "188fab9b00bbd066f11c2fd6ee6830e85cca7de6f0eb0fa792db3d03c7fcc09e",
+  "recorded_at": "2026-12-10T17:40:00-05:00",
+  "reference": null,
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 410,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "company design",
+  "time": "2026-12-10T17:36:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "Claude chat",
+  "writer": "operator/rachel"
+}

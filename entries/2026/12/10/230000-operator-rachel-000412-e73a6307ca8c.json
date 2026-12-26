@@ -1,0 +1,32 @@
+{
+  "action": "Decided the Coeternal Trust will get its own EIN before the handover instead of reporting under Coeternal Spirit LLC's EIN.",
+  "agent": null,
+  "amount": null,
+  "basis": "reported",
+  "entry_sha256": "e73a6307ca8cc875861578ed945b4a8f04f514ec7f4e175c5ff472b47195cebb",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 507,
+    "original_sha256": null
+  },
+  "kind": "decision",
+  "operation": "decide",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "798b2003df534eb66fb7f2c9ae606d9d17d7dd132873d7361ac0db07cabd7b56",
+  "recorded_at": "2026-12-10T18:12:00-05:00",
+  "reference": null,
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 412,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "Coeternal Trust",
+  "time": "2026-12-10T18:00:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "Claude chat",
+  "writer": "operator/rachel"
+}

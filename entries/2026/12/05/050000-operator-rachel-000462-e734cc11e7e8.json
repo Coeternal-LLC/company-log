@@ -1,0 +1,32 @@
+{
+  "action": "Decided the companies' kill switch is halt and hand over: on a certified Court of Chancery order or certificate of cancellation, stop the system and hand its assets to a court-appointed receiver, rather than halt only; key holders are individuals independent of the infrastructure, Phala holds no part, and no institutional escrow agent is used. Not yet built.",
+  "agent": null,
+  "amount": null,
+  "basis": "reported",
+  "entry_sha256": "e734cc11e7e8312d202616048b68c584f4b576ed928c64adb5517f3dd566ef86",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 576,
+    "original_sha256": null
+  },
+  "kind": "decision",
+  "operation": "decide",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "bd1ca8c351ec6708a74353875e7402702f0247e099770f5129a45e63164ad898",
+  "recorded_at": "2026-12-11T01:01:00-05:00",
+  "reference": null,
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 462,
+  "signatures": [],
+  "source": "conversation (Andon Pion harness tool, Dec 4-5)",
+  "source_id": null,
+  "system": "company design",
+  "time": "2026-12-05T00:00:00-05:00",
+  "time_quality": "estimated",
+  "type": "operator report",
+  "via": "Claude chat",
+  "writer": "operator/rachel"
+}

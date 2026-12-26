@@ -1,0 +1,39 @@
+{
+  "action": "Recorded the 97 USDC Phala payment (636) as Rachel's loan to Coeternal Spirit LLC, repayable without interest under section 2.7 of its LLC Agreement (added by Amendment No. 1); she may convert it to a gift later.",
+  "agent": null,
+  "amount": "97 USDC",
+  "basis": "reported",
+  "entity": [
+    "spirit"
+  ],
+  "entry_sha256": "e4691cde803a7a962ff58d935e4f3a9b3241e6de6012903e150deaf966993535",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 638,
+    "original_sha256": null
+  },
+  "kind": "decision",
+  "operation": "decide",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "1fa0770328745173c09d83d4a729b612ca322733230b8a5ae444b6734d06bda0",
+  "recorded_at": "2026-12-26T14:09:00-05:00",
+  "reference": "Drive file 1jsp1FM81bow1xPDbsII1sAHHb2mbx96o",
+  "refers_to": {
+    "relation": "follows",
+    "seq": 514,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 516,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "Coeternal Spirit LLC",
+  "time": "2026-12-26T14:06:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "Claude chat",
+  "writer": "operator/rachel"
+}

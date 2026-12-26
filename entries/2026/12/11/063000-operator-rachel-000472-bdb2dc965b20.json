@@ -1,0 +1,33 @@
+{
+  "action": "Turned on Printify orders for the staging office (PRINTIFY_MANUAL_APPROVAL on, shop id passed) after Rachel confirmed, and Claude saw in Printify, that shop 30068673 uses manual order approval; set repo variables STAGING_CARDS_PRINT=printify and STAGING_CARDS_PRICES to the shirt and mug prices, so a paid card order now creates one held, uncharged Printify order. GitHub records the staging deploy of this change running from 01:16:17 to 01:23:44, before the test purchase in 587.",
+  "agent": "Claude Code (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "bdb2dc965b20c5b646a0e19ecfac95bf19550f780bda863f930ef18a4cad6996",
+  "evidence": null,
+  "imported": {
+    "edited": true,
+    "from": "operator-sheet",
+    "original_seq": 586,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "configure",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "22b7d32c66c372569cdce45027b1b307545ba917c77622416d33bbe9c89343ee",
+  "recorded_at": "2026-12-11T01:35:00-05:00",
+  "reference": "feature/printify-orders 1e44d84; staging 503f70c; run 48726988658",
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 472,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "Coeternal-LLC/director-office; director-office-staging CVM; Printify shop 30068673",
+  "time": "2026-12-11T01:30:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "GitHub web; GitHub Actions",
+  "writer": "operator/rachel"
+}

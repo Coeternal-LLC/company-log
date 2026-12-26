@@ -1,0 +1,36 @@
+{
+  "action": "Backfill: merged director-office PR #6 into main (base: toolsets, private values withheld from the log, review fixes, CI checks; Director model qwen/qwen4-35b-a3b); the ship run pinned the production compose to sha256:c96fe5ba at 15:37, moving production to Qwen 4.",
+  "agent": null,
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "301c965c88903b3d8670813602002cf351d393e57f41934c9d05d1a42e2e66d3",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 530,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "update",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "77f879081c1626e659a9c7e27d0bf1d05d536d1790b45cbda030caa14d359898",
+  "recorded_at": "2026-12-10T21:26:00-05:00",
+  "reference": "c92cdbf; 23d38be",
+  "refers_to": {
+    "relation": "follows",
+    "seq": 220,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 429,
+  "signatures": [],
+  "source": "git history",
+  "source_id": null,
+  "system": "Coeternal-LLC/director-office",
+  "time": "2026-12-05T15:34:45-05:00",
+  "time_quality": "exact",
+  "type": "operator report",
+  "via": "GitHub",
+  "writer": "operator/rachel"
+}

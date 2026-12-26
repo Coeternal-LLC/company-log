@@ -1,0 +1,32 @@
+{
+  "action": "granted Claude's Cloudflare connector access to the Coeternal and Coeternal Persons accounts",
+  "agent": null,
+  "amount": null,
+  "basis": "reported",
+  "entry_sha256": "95935e03206996371928e3bb3f09bff99071e0d08c805471989e28f495a4d334",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 400,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "configure",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "e2e66e15be21a339cbf81a5cea8bc4e216da678e34ad3f3219adcf61bbb4d1bf",
+  "recorded_at": "2026-12-08T06:22:00-05:00",
+  "reference": null,
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 380,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "Cloudflare",
+  "time": "2026-12-08T04:42:00-05:00",
+  "time_quality": "estimated",
+  "type": "operator report",
+  "via": "Cloudflare OAuth consent",
+  "writer": "operator/rachel"
+}

@@ -1,0 +1,36 @@
+{
+  "action": "Added Rachel to Word's Meow application as managing member, 100% beneficial owner and primary representative; Meow emailed her the identity verification link.",
+  "agent": "Claude Code (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "45fd09c7f4571ab28c722436cd46785b2cb1fdd00964023e7e20b06278aabd90",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 460,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "create",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "ac9bfa891f332cef85606cc808c45fb57504a1871af78b931793effe8f6598af",
+  "recorded_at": "2026-12-10T11:34:26-05:00",
+  "reference": null,
+  "refers_to": {
+    "relation": "follows",
+    "seq": 392,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 394,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "Meow",
+  "time": "2026-12-10T11:23:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "Meow CLI",
+  "writer": "operator/rachel"
+}
