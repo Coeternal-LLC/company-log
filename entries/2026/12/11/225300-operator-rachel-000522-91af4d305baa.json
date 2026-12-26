@@ -1,0 +1,32 @@
+{
+  "action": "Restates 615, whose Operation was not a log verb and whose Outcome and Basis were left empty: at Rachel's request, made coeternal.llc and www.coeternal.llc public by adding the Cloudflare Access policy \"Public (demo)\" (bypass, everyone) ahead of the inbox-only policy; both hosts still answered without sign-in on Dec 26.",
+  "agent": "Claude Code (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "91af4d305baa400bcc0d9d7ea1a87708ff507fc6adc4f7160fe9e6537e07d3c2",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 644,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "configure",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "6440fe0f40e0627e33d78a1c0df597e8d323f725492135460f2832104027b51b",
+  "recorded_at": "2026-12-26T14:52:00-05:00",
+  "reference": "Access app b002f7ae-35a2-4cb5-9cf4-27c5dae9a6b5; policy db227043-bdaa-4db9-b417-0989cf76c497",
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 522,
+  "signatures": [],
+  "source": "Cloudflare; conversation",
+  "source_id": null,
+  "system": "Coeternal Sites (Cloudflare)",
+  "time": "2026-12-11T17:53:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "Cloudflare API",
+  "writer": "operator/rachel"
+}

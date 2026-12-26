@@ -1,0 +1,32 @@
+{
+  "action": "Backfill: decided to raise the overflow rule from 10,000 USD to 250,000 USD, with cash overflow going to GiveDirectly (EIN 27-1661997) through Endaoment.",
+  "agent": null,
+  "amount": null,
+  "basis": "reported",
+  "entry_sha256": "5903dffb1810069aa8d97b5d7f8a1f9ece872e986e4c2267c92a7b2db1692841",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 539,
+    "original_sha256": null
+  },
+  "kind": "decision",
+  "operation": "decide",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "f43ea33529520e23a97f9de1c95f5bfe1064faae9f262c99f7c0f22e018ad699",
+  "recorded_at": "2026-12-10T21:26:00-05:00",
+  "reference": null,
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 438,
+  "signatures": [],
+  "source": "conversation; project memory",
+  "source_id": null,
+  "system": "company design",
+  "time": "2026-12-08T00:00:00-05:00",
+  "time_quality": "estimated",
+  "type": "operator report",
+  "via": "Claude chat",
+  "writer": "operator/rachel"
+}

@@ -1,0 +1,32 @@
+{
+  "action": "Prefilled the Stripe sign-up form for Coeternal Word LLC (login coeternal.word@proton.me, country US) in the built-in browser; setting the password and creating the account left to Rachel.",
+  "agent": "Claude Code (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "af9157840ccc88ea3222d9c505f91e2602a658c925bb2889c843b54bfc8392b0",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 469,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "create",
+  "operator": "rachel",
+  "outcome": "other",
+  "prev_entry_sha256": "daea0d383df7c598a78c517837513ef74aa148243675139f87c3926185f949cc",
+  "recorded_at": "2026-12-10T15:20:05-05:00",
+  "reference": null,
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 400,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "Stripe (Coeternal Word)",
+  "time": "2026-12-10T11:40:00-05:00",
+  "time_quality": "estimated",
+  "type": "operator report",
+  "via": "Claude desktop built-in browser",
+  "writer": "operator/rachel"
+}

@@ -1,0 +1,36 @@
+{
+  "action": "Staging manager created one unpublished Printify product, \"STAGING TEST tee (do not sell)\" (Bella+Canvas 3001 black S to XL, Monster Digital, $30 retail, $11.77 cost), in the company's only Printify shop, under a Director approval checked by the new shared approval code; to be deleted when card testing ends.",
+  "agent": "Claude Code (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "8fb4c2bb034439dfdc2ef3dd1dc6463bf40959605bae06a7e5b80c7fe46bf3eb",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 591,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "create",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "cb4a8e1b602eb10ee7b059591966bcddf7e12bce7427b5a926ae0ae70d92502b",
+  "recorded_at": "2026-12-11T02:09:40-05:00",
+  "reference": "Printify product 6b1ba187a433100a310a7c32; Director approval staging seq 1555; tool call seq 1559/1560; staging commit 93d5d7a",
+  "refers_to": {
+    "relation": "follows",
+    "seq": 473,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 477,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": "staging seq 1560",
+  "system": "Printify (shop 30068673) via staging director-office",
+  "time": "2026-12-11T02:08:54-05:00",
+  "time_quality": "exact",
+  "type": "operator report",
+  "via": "staging manager tool printify_create_product",
+  "writer": "operator/rachel"
+}

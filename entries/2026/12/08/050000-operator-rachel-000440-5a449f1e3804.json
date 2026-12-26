@@ -1,0 +1,32 @@
+{
+  "action": "Backfill: decided two Cloudflare accounts, Coeternal Core (archive and infrastructure, no Director access) and Coeternal Sites (managers' websites); the Director grants each manager it hires a token limited by its harness; managers get broad Sites access short of anything that could shut the Director out; the harness holds the Increase card numbers.",
+  "agent": null,
+  "amount": null,
+  "basis": "reported",
+  "entry_sha256": "5a449f1e3804e62d5487750ef00616752e4479a9d6a9dd3c262e163f1503c7e4",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 541,
+    "original_sha256": null
+  },
+  "kind": "decision",
+  "operation": "decide",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "f74d81df84e0f03ea2be6075c3933df22a9859886d9fd9a12de745d6dc814478",
+  "recorded_at": "2026-12-10T21:26:00-05:00",
+  "reference": null,
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 440,
+  "signatures": [],
+  "source": "conversation; project memory",
+  "source_id": null,
+  "system": "company design",
+  "time": "2026-12-08T00:00:00-05:00",
+  "time_quality": "estimated",
+  "type": "operator report",
+  "via": "Claude chat",
+  "writer": "operator/rachel"
+}

@@ -1,0 +1,32 @@
+{
+  "action": "Decided to drop StableMerch (print on demand) and Increase (bank) as company vendors; their toolsets, clients and settings are removed from the office code.",
+  "agent": null,
+  "amount": null,
+  "basis": "reported",
+  "entry_sha256": "4e5785344f013c1348ecafb1a6ed8cd4ed4546dd323d74d6d18f59d3ff40061e",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 604,
+    "original_sha256": null
+  },
+  "kind": "decision",
+  "operation": "decide",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "1963758ffc9e976d419965f446b7ff2d674b635b55a224157a35c82e31ac71f9",
+  "recorded_at": "2026-12-11T04:25:00-05:00",
+  "reference": "removal in commit 10db4f5 on PR #38 (not yet merged)",
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 490,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "Coeternal-LLC/director-office",
+  "time": "2026-12-11T04:09:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "Claude chat",
+  "writer": "operator/rachel"
+}

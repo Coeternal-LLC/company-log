@@ -1,0 +1,36 @@
+{
+  "action": "Backfill: production deploy from fa0fbed: the deploy key 0x4c79fcd2a4fbdbcd72458a1cfab9b9a3bd907dc2 registered compose hash 0x1995a2e2f8168ba018a50dbefcd722976efdbe58e550118fad1d346d2f78fc1b on the app contract at 14:14:25; Phala reported the CVM update complete at 14:33:07 (CVM 065c070e-433e-4384-8ec5-c8965526d162, operation 5b3aa49847e0641dd6d731ec0f4c6ce4); the office health check reported version ebf9d249 from 14:43:01 (e16582a before). This carries PRs #22, #38, #39 and #40 to production, which rows 609 to 612 recorded as not deployed.",
+  "agent": null,
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "66cf21a8667ea1c8fdeb2c38ff4aa711c356dad2d22acf93e6daa0ec4c5d6774",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 629,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "deploy",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "52c06f5f0ebb9d444c5ac051d31f7307b0fbf4b3471a9b5a70a5869a43ce9168",
+  "recorded_at": "2026-12-20T19:57:00-05:00",
+  "reference": "Base tx 0x88ef8d105be48b15228a88b0c5bcf1c3b5e54a4a6d509057856886f243ab0f0e; Phala operation 5b3aa49847e0641dd6d731ec0f4c6ce4",
+  "refers_to": {
+    "relation": "completes",
+    "seq": 509,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 510,
+  "signatures": [],
+  "source": "chain watcher; email (Phala); company-log mirror observations",
+  "source_id": "chain event 181",
+  "system": "director-office production CVM; DstackApp 0x3e3b98d2063fe0568e0ad99763e49527023dac72",
+  "time": "2026-12-16T14:33:07-05:00",
+  "time_quality": "exact",
+  "type": "operator report",
+  "via": "Base; Phala Cloud",
+  "writer": "operator/rachel"
+}

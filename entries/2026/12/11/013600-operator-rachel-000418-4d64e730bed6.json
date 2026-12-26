@@ -1,0 +1,36 @@
+{
+  "action": "Corrects row 517: the sending wallet 0x3C001df9765d2B8e7a99053D11141b4207101c32 is the project's owner wallet (created Dec 2), used for company spending, but no legal owner of it has been established yet; the record should not say which company, if any, paid for coeternal.llc.",
+  "agent": null,
+  "amount": null,
+  "basis": "reported",
+  "entry_sha256": "4d64e730bed6f7e908c0799568510ac9ee286c4aa2588a26903e4b358c4fd49c",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 518,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "update",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "2f135c86b54cc8dd3206adce052f4d7ba8825479e9bf60b09e84de877963783b",
+  "recorded_at": "2026-12-10T20:39:00-05:00",
+  "reference": "0x35904dc9887eb6b19664910a84f476326e67090ed2659a307d1953a90d60389a",
+  "refers_to": {
+    "relation": "follows",
+    "seq": 417,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 418,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "NameSilo",
+  "time": "2026-12-10T20:36:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "Claude chat",
+  "writer": "operator/rachel"
+}

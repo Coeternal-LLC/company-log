@@ -1,0 +1,36 @@
+{
+  "action": "Verified the Meow login email with the code Rachel relayed and issued an onboarding-only Meow key, held in Claude's workspace (value not logged).",
+  "agent": "Claude Code (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "1ab262b6269aa56f8ae9e343ec3fdc83d9b8d7f2721bd2ade120a77246f7e25b",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 457,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "authenticate",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "70034e4e247a57f5cd1447fc76cbfb3fa4219a280b7106c683e9182e5b635011",
+  "recorded_at": "2026-12-10T11:34:26-05:00",
+  "reference": null,
+  "refers_to": {
+    "relation": "follows",
+    "seq": 390,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 391,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "Meow",
+  "time": "2026-12-10T11:17:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "Meow CLI",
+  "writer": "operator/rachel"
+}

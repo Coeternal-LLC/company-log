@@ -1,0 +1,32 @@
+{
+  "action": "Backfill: sent 5.089989 USDC from Coinbase to the owner wallet via the Ethereum network.",
+  "agent": null,
+  "amount": "5.089989",
+  "basis": "observed",
+  "entry_sha256": "5f25d72c2f5846700fafd606ead8ac3125d8de8e1b13733aa42653ce63a8ab6c",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 554,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "transfer",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "e240346a56862e24be1f365975a9e2f7a245f07c6ea92b59846dd1c08a665e9d",
+  "recorded_at": "2026-12-10T21:26:00-05:00",
+  "reference": "Coinbase transaction c270a1c6-b686-4b4f-9745-116d59ce95ec",
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 449,
+  "signatures": [],
+  "source": "email (Coinbase)",
+  "source_id": null,
+  "system": "owner wallet",
+  "time": "2026-12-10T19:58:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "Coinbase",
+  "writer": "operator/rachel"
+}

@@ -1,0 +1,36 @@
+{
+  "action": "Corrects 608: ship run 48824627511 for 987d125 (PR #22) built the image and pushed its compose pin to branch ship/pin-b3d05c62feb5 (commit fecd644, sha256:b3d05c62feb577c120966276d8adc8ec2d60da52942f2c79bb42927a29852847) and stopped without deploying. The pin was never merged into main (main HEAD 3453c7a as of Dec 14 13:30), no ComposeHashAdded event on the app contract followed (the last was Dec 11 03:18) and no Phala CVM update email followed (the last was Dec 11 03:39), so production was not updated with PR #22; row 609 (not deployed) stands.",
+  "agent": "coeternal-ship (GitHub Actions)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "003db74701d1ab6e73ff0f21e4c6a37f4ba56236682bedeef9fe3f52acfbe036",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 618,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "build",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "521c97040beeda2cdd8d5ccc92cc8ee39d3e7a6406ba3efd236f750a041de0c4",
+  "recorded_at": "2026-12-14T13:31:00-05:00",
+  "reference": "run 48824627511; fecd644; ship/pin-b3d05c62feb5",
+  "refers_to": {
+    "relation": "corrects",
+    "seq": 493,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 502,
+  "signatures": [],
+  "source": "git history; chain watcher; email (Phala)",
+  "source_id": null,
+  "system": "Coeternal-LLC/director-office; director-office production CVM",
+  "time": "2026-12-11T11:28:49-05:00",
+  "time_quality": "exact",
+  "type": "operator report",
+  "via": "GitHub Actions",
+  "writer": "operator/rachel"
+}

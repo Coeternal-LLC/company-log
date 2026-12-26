@@ -1,0 +1,36 @@
+{
+  "action": "Decided to pursue Meow for banking, opening the account through Meow's agent onboarding tools; Coeternal Word LLC's operating account and the trust account to be raised together, Word's application first.",
+  "agent": null,
+  "amount": null,
+  "basis": "reported",
+  "entry_sha256": "02b76fe3ac40da532f9b0fc198ef46133e0c6f1f461c5ca049796965598a1aa2",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 454,
+    "original_sha256": null
+  },
+  "kind": "decision",
+  "operation": "decide",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "e487650629a41ad822f1fda1d88e77d339f82c0f78f8582cb08d7894b1d1ddd6",
+  "recorded_at": "2026-12-10T11:34:26-05:00",
+  "reference": null,
+  "refers_to": {
+    "relation": "follows",
+    "seq": 388,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 389,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "Meow",
+  "time": "2026-12-10T11:14:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "Claude chat",
+  "writer": "operator/rachel"
+}

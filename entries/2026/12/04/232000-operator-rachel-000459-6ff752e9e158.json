@@ -1,0 +1,37 @@
+{
+  "action": "Confirmed from Delaware's receipts and entity search that Coeternal Word LLC (file 10862268), Coeternal Creator LLC (file 10862280) and Coeternal Spirit LLC (file 10862411) were formed effective 2026-12-04, on the corrected certificates of formation filed with same-day fees.",
+  "agent": null,
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "6ff752e9e158bcf5b0b625c5987f0c1cf7dcf6bbcd2b021437c6e2d0477b80f1",
+  "evidence": null,
+  "imported": {
+    "edited": true,
+    "from": "operator-sheet",
+    "original_seq": 573,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "read",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "8132f3b015604a6bafb3df60ddd20188560ab68318d6400c47e46a8ec81c7fca",
+  "recorded_at": "2026-12-11T01:01:00-05:00",
+  "reference": "file numbers 10862268, 10862280, 10862411",
+  "refers_to": {
+    "relation": "completes",
+    "seq": 97,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 459,
+  "signatures": [],
+  "source": "email (Delaware ICIS payment receipts); Delaware entity search",
+  "source_id": null,
+  "system": "Delaware Division of Corporations",
+  "time": "2026-12-04T18:20:00-05:00",
+  "time_quality": "estimated",
+  "type": "operator report",
+  "via": "Delaware ICIS",
+  "writer": "operator/rachel"
+}

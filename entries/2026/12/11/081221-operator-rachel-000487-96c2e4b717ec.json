@@ -1,0 +1,36 @@
+{
+  "action": "At Rachel's instruction, merged the deploy pin PR #36 into main as 7949504, pinning production to the PR #34 image sha256:e92b24ee...999b pushed by ship run 48741292779 to the ship/pin- branch (the first deploy through the #31 flow).",
+  "agent": "Claude Code (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "96c2e4b717ec86010172796ad714e6ccc6f9b584e5dab232f49e0f440f0fdf5b",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 601,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "approve",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "144ecd221b38e7185e8a7033e9ffd8178da989d26ce5675e60113b27652c2618",
+  "recorded_at": "2026-12-11T03:42:00-05:00",
+  "reference": "PR #36; 7949504",
+  "refers_to": {
+    "relation": "follows",
+    "seq": 486,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 487,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "Coeternal-LLC/director-office",
+  "time": "2026-12-11T03:12:21-05:00",
+  "time_quality": "exact",
+  "type": "operator report",
+  "via": "GitHub API",
+  "writer": "operator/rachel"
+}

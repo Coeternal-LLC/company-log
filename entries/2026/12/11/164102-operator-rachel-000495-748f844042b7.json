@@ -1,0 +1,32 @@
+{
+  "action": "On Rachel's approval, merged main into PR #38 (one conflict in routes.go, kept both) and merged #38 (consolidated staging work: shops, Printify, Printful, Stripe sandbox, approvals and operating parameters, Director context; Increase and StableMerch removed) into main as e7c63ed; closed #37 as superseded by it; not deployed.",
+  "agent": "Claude Code (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "748f844042b72fd3e5adb99533d4864738c0e80f86dd8635687436083390ed93",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 610,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "approve",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "f97e720f2c91f6fd6e8c5243a511a020e8d8a33cc1f2cfbf6053c8c550a2e092",
+  "recorded_at": "2026-12-11T12:19:00-05:00",
+  "reference": "e7c63ed",
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 495,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "Coeternal-LLC/director-office",
+  "time": "2026-12-11T11:41:02-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "GitHub API",
+  "writer": "operator/rachel"
+}

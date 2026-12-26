@@ -1,0 +1,37 @@
+{
+  "action": "Updated coeternal.llc's registrant contact in NameSilo's Contact Manager (organization Coeternal Spirit LLC).",
+  "agent": null,
+  "amount": null,
+  "basis": "reported",
+  "entry_sha256": "24d40b63e85645ddbe9e4ffbf3115cee0d8627fd108f5c8d28d7e74d64d1f876",
+  "evidence": null,
+  "imported": {
+    "edited": true,
+    "from": "operator-sheet",
+    "original_seq": 563,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "update",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "3aafd6f7df695486b5175de4e8279726285c24fcc8e9708df4da64c053888003",
+  "recorded_at": "2026-12-11T00:06:00-05:00",
+  "reference": null,
+  "refers_to": {
+    "relation": "follows",
+    "seq": 416,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 455,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "NameSilo",
+  "time": "2026-12-10T23:56:00-05:00",
+  "time_quality": "estimated",
+  "type": "operator report",
+  "via": "NameSilo web",
+  "writer": "operator/rachel"
+}

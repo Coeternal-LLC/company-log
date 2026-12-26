@@ -1,0 +1,32 @@
+{
+  "action": "renamed Cloudflare account Coeternal to Coeternal Core",
+  "agent": "Claude Code (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "ef0378be02d50d2725fdd772e21cd45b314e798e9b097f2f1e13f0d14a099466",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 403,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "update",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "55c34b5effd0e501a610b8c15309c726243454e60ca0ad12378852a854db411d",
+  "recorded_at": "2026-12-08T06:22:00-05:00",
+  "reference": null,
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 383,
+  "signatures": [],
+  "source": "Cloudflare",
+  "source_id": null,
+  "system": "Cloudflare account 3d93b7eaf6bb5ac9039688a5540b82f3",
+  "time": "2026-12-08T05:00:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "Cloudflare API",
+  "writer": "operator/rachel"
+}

@@ -1,0 +1,32 @@
+{
+  "action": "At Rachel's instruction (\"go ahead with the merge\"), merged director-office PR #30 into main as d33ab3b: operator entries may carry optional entity and capacity fields, the Sheet import reads the Log's new Entity and Capacity columns, and record-op takes -entity and -capacity.",
+  "agent": "Claude Code (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "da51af9b8106af8dcdb4cd849d97b2d0ac5388dfe590250857539c8ba691179a",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 589,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "approve",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "d7c5b4dcd2d724db9b1832ff824db7b24a56a7bf156daf8309178078ae30b066",
+  "recorded_at": "2026-12-11T01:40:00-05:00",
+  "reference": "PR #30; d33ab3b",
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 475,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "Coeternal-LLC/director-office",
+  "time": "2026-12-11T01:27:34-05:00",
+  "time_quality": "exact",
+  "type": "operator report",
+  "via": "GitHub API",
+  "writer": "operator/rachel"
+}

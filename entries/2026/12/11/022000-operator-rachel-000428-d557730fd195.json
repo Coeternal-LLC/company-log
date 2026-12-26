@@ -1,0 +1,36 @@
+{
+  "action": "At Rachel's request, set up the Coeternal-LLC org project 1: renamed it Coeternal Tracker, added a description and README, set default repository to Coeternal-LLC/company-log, and added fields Proof (text), Due date (date) and Entity (single select: Word, Creator, Spirit, Trust, All). Visibility and access unchanged (internal, org base role Write).",
+  "agent": "Claude in Chrome (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "d557730fd195f1f676e9e5ad3de3b31c2424b58a4c36d86232947106931e0732",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 529,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "configure",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "26a87ce0c7799380580fac22941964f4f9fe28f3a63170f051bc92a4dbcb3ebb",
+  "recorded_at": "2026-12-10T21:24:00-05:00",
+  "reference": "github.com/orgs/Coeternal-LLC/projects/1",
+  "refers_to": {
+    "relation": "follows",
+    "seq": 427,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 428,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "Coeternal-LLC GitHub project 1",
+  "time": "2026-12-10T21:20:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "GitHub web",
+  "writer": "operator/rachel"
+}

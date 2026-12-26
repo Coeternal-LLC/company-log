@@ -1,0 +1,36 @@
+{
+  "action": "Sent 97 USDC on Base from Rachel's Coinbase account to the owner wallet 0x3C001df9765d2B8e7a99053D11141b4207101c32, to fund a Phala Cloud top-up for the workspace Coeternal Spirit.",
+  "agent": null,
+  "amount": "97 USDC",
+  "basis": "observed",
+  "entry_sha256": "d4dd2ac8598465cb6230b73e8e7e8ab03c2c1ef3def504c223f61c63541b8e6b",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 635,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "transfer",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "1c9f932f2714cf82abec7339956957b1746e4a90aea4b004a7f90ace9b37a250",
+  "recorded_at": "2026-12-26T13:58:00-05:00",
+  "reference": "0xaf8ea9af9cc0a0b1326d495fed359b37d4d120c3a4c06ef3697589c049f38147",
+  "refers_to": {
+    "relation": "follows",
+    "seq": 512,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 513,
+  "signatures": [],
+  "source": "Base",
+  "source_id": "block 75605319",
+  "system": "owner wallet",
+  "time": "2026-12-26T13:57:19-05:00",
+  "time_quality": "exact",
+  "type": "operator report",
+  "via": "Coinbase",
+  "writer": "operator/rachel"
+}

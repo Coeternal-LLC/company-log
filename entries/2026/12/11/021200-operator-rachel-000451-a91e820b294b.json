@@ -1,0 +1,36 @@
+{
+  "action": "At Rachel's instruction, changed coeternal.llc's nameservers at NameSilo from NameSilo's (dnsowl) to Cloudflare's martin.ns.cloudflare.com and raquel.ns.cloudflare.com; the Cloudflare zone was still pending activation at record time.",
+  "agent": "Claude Code (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "a91e820b294b808345d1aedfbf15a41e2e7cac1aca86ab470f3b1015fbc3e79f",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 557,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "configure",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "6daebd634a39a521ff25e815b0ef6e0706aff4cfdb623f8bfefd72bf088b3c44",
+  "recorded_at": "2026-12-10T21:30:00-05:00",
+  "reference": null,
+  "refers_to": {
+    "relation": "follows",
+    "seq": 420,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 451,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "NameSilo",
+  "time": "2026-12-10T21:12:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "Claude in Chrome",
+  "writer": "operator/rachel"
+}

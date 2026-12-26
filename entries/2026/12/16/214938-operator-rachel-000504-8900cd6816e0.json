@@ -1,0 +1,32 @@
+{
+  "action": "Merged director-office PR #18 (cmd/observe and verify -observations, checked ahead of the record check) into main as f217bce. Ship run 49913464361 built the image and left pin branch ship/pin-03797e17472f undeployed.",
+  "agent": null,
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "8900cd6816e0e883816c61f6c2a29d6ee40c9a668aa2e337d9dae9d51a6b27d6",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 621,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "approve",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "e948ec77140636277e551cae90bd2b2501e2db3f9afb18e8608a7a7eef048a58",
+  "recorded_at": "2026-12-16T17:10:00-05:00",
+  "reference": "PR 18, merge f217bce, run 49913464361",
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 504,
+  "signatures": [],
+  "source": "GitHub",
+  "source_id": null,
+  "system": "Coeternal-LLC/director-office",
+  "time": "2026-12-16T16:49:38-05:00",
+  "time_quality": "exact",
+  "type": "operator report",
+  "via": "GitHub web",
+  "writer": "operator/rachel"
+}

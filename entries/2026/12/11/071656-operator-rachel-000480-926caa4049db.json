@@ -1,0 +1,36 @@
+{
+  "action": "At Rachel's instruction, merged director-office PR #31 into main as bc48008: after each code merge, the ship workflow now pushes the compose pin to a ship/pin- branch and stops without deploying, and a person's merge of that pin PR deploys.",
+  "agent": "Claude Code (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "926caa4049dbd191b84dcd1df49586eb901db88f5fd5265bae88524569d9ffc9",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 594,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "approve",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "cb45e82d31ca42d894e198819434a3c8fe104996da0706eaa72adc29f39eb90c",
+  "recorded_at": "2026-12-11T02:40:00-05:00",
+  "reference": "PR #31; bc48008",
+  "refers_to": {
+    "relation": "follows",
+    "seq": 478,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 480,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "Coeternal-LLC/director-office",
+  "time": "2026-12-11T02:16:56-05:00",
+  "time_quality": "exact",
+  "type": "operator report",
+  "via": "GitHub API",
+  "writer": "operator/rachel"
+}

@@ -1,0 +1,41 @@
+{
+  "action": "Signed Coeternal Creator LLC's Form 8832 (initial classification as an association taxable as a corporation, effective 2026-12-04) as its sole member, by Google eSignature, on the form Claude prefilled; the signed PDF is kept outside the Coeternal shared drive.",
+  "agent": null,
+  "amount": null,
+  "basis": "observed",
+  "capacity": "sole member",
+  "entity": [
+    "creator"
+  ],
+  "entry_sha256": "73fa824c2fbc3edc0339f4f5a0f8db343682d207486ed75f01442439f917dd12",
+  "evidence": null,
+  "imported": {
+    "edited": true,
+    "from": "operator-sheet",
+    "original_seq": 613,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "sign",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "fcfc5b81b3ecce8ae90f97ddbeee883b85c2a30ab2ef2215693ff3887c7a24fd",
+  "recorded_at": "2026-12-11T17:15:00-05:00",
+  "reference": "sha256 4966a71c4c590dd67ce07e24f9da3d228506fa30ea06bc55d38975dc444fe4a2",
+  "refers_to": {
+    "relation": "follows",
+    "seq": 439,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 498,
+  "signatures": [],
+  "source": "Google Drive",
+  "source_id": null,
+  "system": "Coeternal Creator LLC",
+  "time": "2026-12-11T12:13:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "Google Workspace eSignature",
+  "writer": "operator/rachel"
+}

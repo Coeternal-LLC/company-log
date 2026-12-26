@@ -1,0 +1,36 @@
+{
+  "action": "Decided Increase is the bank for the USD trust, as the best fit for the project's needs (later superseded by 454, Meow, after Increase declined on Dec 8).",
+  "agent": null,
+  "amount": null,
+  "basis": "reported",
+  "entry_sha256": "8c1c11e50ae82329a72da95a6d07e171629b71e1659ecec6f886398abd93b4f0",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 578,
+    "original_sha256": null
+  },
+  "kind": "decision",
+  "operation": "decide",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "835ce81969f80c034dab2c78aa040593f5669fd58fe0442f06981677f1306e7b",
+  "recorded_at": "2026-12-11T01:01:00-05:00",
+  "reference": null,
+  "refers_to": {
+    "relation": "follows",
+    "seq": 200,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 464,
+  "signatures": [],
+  "source": "conversation (AI-run POD t-shirt business, Dec 5)",
+  "source_id": null,
+  "system": "company design",
+  "time": "2026-12-05T12:30:00-05:00",
+  "time_quality": "estimated",
+  "type": "operator report",
+  "via": "Claude chat",
+  "writer": "operator/rachel"
+}

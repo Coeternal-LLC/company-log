@@ -1,0 +1,41 @@
+{
+  "action": "Mailed Coeternal Creator LLC's signed Form 8832 to the IRS (Kansas City, MO 64999) by Certified Mail with a hardcopy return receipt; postmarked 2026-12-11. Paid 11.71 USD with a personal card, as a capital contribution to Creator.",
+  "agent": null,
+  "amount": "11.71 USD",
+  "basis": "observed",
+  "capacity": "sole member",
+  "entity": [
+    "creator"
+  ],
+  "entry_sha256": "3ebeb2f6cd735ec01db6f5b609329d216b5ac2ddc5baeaa2e9336a5edb5718f6",
+  "evidence": null,
+  "imported": {
+    "edited": true,
+    "from": "operator-sheet",
+    "original_seq": 614,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "publish",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "73fa824c2fbc3edc0339f4f5a0f8db343682d207486ed75f01442439f917dd12",
+  "recorded_at": "2026-12-11T17:15:00-05:00",
+  "reference": "Certified Mail 9589 0710 5270 4060 8166 39; return receipt 9590 9402 0218 6148 6452 69; receipt photos Drive files 18D8V8y_qDms0xUEauQroLiq9SeM-0ew_ (sha256 9585e5ffe0a18784fc1b7d86ca69b16429948982d31c45208518d229323c2621) and 1DMThnLQWvjfY4WDRvSZus-E1SxmgUU9d (sha256 5515ab80d7d4220e627417462554594c8ca30a094a2aaaa5e38ff87a2b2113f6)",
+  "refers_to": {
+    "relation": "completes",
+    "seq": 498,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 499,
+  "signatures": [],
+  "source": "USPS receipts (photos)",
+  "source_id": null,
+  "system": "IRS",
+  "time": "2026-12-11T17:11:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "USPS Certified Mail",
+  "writer": "operator/rachel"
+}

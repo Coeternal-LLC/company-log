@@ -1,0 +1,36 @@
+{
+  "action": "Deleted the Meow onboarding-only key (shredded) and the uploaded document copies from Claude's cloud workspace, onboarding being done.",
+  "agent": "Claude Code (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "79d61599dd2f90300b14dc8c00d51156ee4a767f562096969a1ff9f291f174b5",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 495,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "delete",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "b5ae862bad1dca7a389c2022f04b1eea85cf90b63488286319a04c9fdc1fb4ca",
+  "recorded_at": "2026-12-10T17:02:00-05:00",
+  "reference": null,
+  "refers_to": {
+    "relation": "follows",
+    "seq": 391,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 409,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "Claude workspace",
+  "time": "2026-12-10T17:01:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "Claude chat",
+  "writer": "operator/rachel"
+}

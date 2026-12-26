@@ -1,0 +1,33 @@
+{
+  "action": "vouched for this chain so far, imported entries included",
+  "agent": null,
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "fb134e186ae5b8e2a072e52c83a5000296515ec176ba1068579345568a55c93e",
+  "evidence": {
+    "covers": {
+      "entry_sha256": "91af4d305baa400bcc0d9d7ea1a87708ff507fc6adc4f7160fe9e6537e07d3c2",
+      "seq": 522
+    }
+  },
+  "imported": null,
+  "kind": "attestation",
+  "operation": "attest",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "91af4d305baa400bcc0d9d7ea1a87708ff507fc6adc4f7160fe9e6537e07d3c2",
+  "recorded_at": "2026-12-26T19:57:46.310+00:00",
+  "reference": null,
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 523,
+  "signatures": [],
+  "source": null,
+  "source_id": null,
+  "system": "company record",
+  "time": "2026-12-26T19:57:46.310+00:00",
+  "time_quality": "exact",
+  "type": "operator act",
+  "via": "record-op",
+  "writer": "operator/rachel"
+}

@@ -1,0 +1,36 @@
+{
+  "action": "created a Printful API key; value not logged",
+  "agent": null,
+  "amount": null,
+  "basis": "reported",
+  "entry_sha256": "66982769550459ddf4b3f768f0a6a4e0e0b8caed59dbcba9daf1b237dc195899",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 394,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "create",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "4461151a8e250beabdf6171ee220713a1773b05c43394dc255bff5c6b81d2cdd",
+  "recorded_at": "2026-12-08T06:05:00-05:00",
+  "reference": null,
+  "refers_to": {
+    "relation": "follows",
+    "seq": 376,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 377,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "Printful",
+  "time": "2026-12-08T06:01:00-05:00",
+  "time_quality": "estimated",
+  "type": "operator report",
+  "via": "Printful web",
+  "writer": "operator/rachel"
+}

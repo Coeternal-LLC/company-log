@@ -1,0 +1,36 @@
+{
+  "action": "On Rachel's approval, merged director-office PR #39 (Director tools request_audit, list_audits, read_audit; auditor model and audit limits as operating parameters) into main as 323385f; not deployed.",
+  "agent": "Claude Code (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "bdf6f70508bd74c64b1de31df12df4c928a8f997429635b2e505413b20c23549",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 611,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "approve",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "748f844042b72fd3e5adb99533d4864738c0e80f86dd8635687436083390ed93",
+  "recorded_at": "2026-12-11T12:19:00-05:00",
+  "reference": "323385f",
+  "refers_to": {
+    "relation": "follows",
+    "seq": 491,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 496,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "Coeternal-LLC/director-office",
+  "time": "2026-12-11T12:02:22-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "GitHub API",
+  "writer": "operator/rachel"
+}

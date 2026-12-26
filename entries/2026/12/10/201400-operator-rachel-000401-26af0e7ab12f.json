@@ -1,0 +1,32 @@
+{
+  "action": "Decided Coeternal Word LLC is seller of record for Stripe card sales on the t-shirt store, licensing the designs from Coeternal Spirit LLC, replacing the plan for Word to sell as Spirit's agent.",
+  "agent": null,
+  "amount": null,
+  "basis": "reported",
+  "entry_sha256": "26af0e7ab12f7ad05de734872e2b965625177d0a7c5ecbb8e7d4b6a679998ad6",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 470,
+    "original_sha256": null
+  },
+  "kind": "decision",
+  "operation": "decide",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "af9157840ccc88ea3222d9c505f91e2602a658c925bb2889c843b54bfc8392b0",
+  "recorded_at": "2026-12-10T15:20:05-05:00",
+  "reference": null,
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 401,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "Stripe (Coeternal Word)",
+  "time": "2026-12-10T15:14:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "Claude chat",
+  "writer": "operator/rachel"
+}

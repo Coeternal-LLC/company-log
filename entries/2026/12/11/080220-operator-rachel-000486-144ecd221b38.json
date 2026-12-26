@@ -1,0 +1,36 @@
+{
+  "action": "At Rachel's instruction (\"merge\"), merged director-office PR #34 into main as c369c88: the office creates and holds its own GitHub App by manifest, seals its key in the TEE, and issues one-hour tokens under Director-approved grants within a permission ceiling in code.",
+  "agent": "Claude Code (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "144ecd221b38e7185e8a7033e9ffd8178da989d26ce5675e60113b27652c2618",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 600,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "approve",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "af68c3f31f0c0467eb0b64eed9fb510677fe72911a755963046cee0b761c1fe7",
+  "recorded_at": "2026-12-11T03:42:00-05:00",
+  "reference": "PR #34; c369c88",
+  "refers_to": {
+    "relation": "follows",
+    "seq": 484,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 486,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "Coeternal-LLC/director-office",
+  "time": "2026-12-11T03:02:20-05:00",
+  "time_quality": "exact",
+  "type": "operator report",
+  "via": "GitHub API",
+  "writer": "operator/rachel"
+}

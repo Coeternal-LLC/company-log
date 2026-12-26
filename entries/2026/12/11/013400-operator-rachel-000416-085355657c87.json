@@ -1,0 +1,37 @@
+{
+  "action": "Registered coeternal.llc at NameSilo for 1 year, paid 14.99 USD from the NameSilo account balance; registrant contact still to be set to Coeternal Spirit LLC in NameSilo's Contact Manager.",
+  "agent": null,
+  "amount": "14.99",
+  "basis": "reported",
+  "entry_sha256": "085355657c8735e3b9b7f1cfc67a1220f1decd6d1d7454894c77f78862bfff4d",
+  "evidence": null,
+  "imported": {
+    "edited": true,
+    "from": "operator-sheet",
+    "original_seq": 516,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "pay",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "03fbc3b6e2e94e64131ab624287c35474319c8d514762761b8854ad2b8370efe",
+  "recorded_at": "2026-12-10T20:37:00-05:00",
+  "reference": "NameSilo order 28673312",
+  "refers_to": {
+    "relation": "follows",
+    "seq": 415,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 416,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "NameSilo",
+  "time": "2026-12-10T20:34:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "NameSilo web",
+  "writer": "operator/rachel"
+}

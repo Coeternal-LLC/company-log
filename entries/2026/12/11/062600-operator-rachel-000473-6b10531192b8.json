@@ -1,0 +1,36 @@
+{
+  "action": "Test card purchase of the sandbox Rehearsal mug on the staging office (21.20 USD sandbox, no real charge) created one real Printify order in shop 30068673, on hold and not sent to production (Printify cost 13.53 USD if ever sent); recorded once in staging's log as card order paid (seq 1539) and card print order (seq 1540, 1541), with the shipping address withheld.",
+  "agent": "director-office-staging CVM",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "6b10531192b826374cae5f8b20debe13ecd9921493b7260309437c0c44b2e58f",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 587,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "create",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "5954a75f3d3851a57de36b133cdf8859597abe580c796a8e90a8b4e56cea6720",
+  "recorded_at": "2026-12-11T01:40:00-05:00",
+  "reference": "Printify order 6b1b978b67c3dcd42a031970; co_49a504876f0dd8346aa87316b50259c4",
+  "refers_to": {
+    "relation": "follows",
+    "seq": 472,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 473,
+  "signatures": [],
+  "source": "staging office; Printify orders page",
+  "source_id": "staging seq 1537 to 1541",
+  "system": "Printify shop 30068673; Stripe (Coeternal Word sandbox)",
+  "time": "2026-12-11T01:26:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "Stripe Checkout; Printify API",
+  "writer": "operator/rachel"
+}

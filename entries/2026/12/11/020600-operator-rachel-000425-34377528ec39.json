@@ -1,0 +1,36 @@
+{
+  "action": "At Rachel's request, created an active GitHub ruleset Protect main on Coeternal-LLC/law-dsl (target: default branch): restrict deletions, block force pushes, require linear history, require a pull request before merging (0 approvals), require conversation resolution, merge methods squash and rebase only; bypass list empty.",
+  "agent": "Claude Code (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "34377528ec39d2b1f6f4ec1c67699358e3b86f0d4ac5e7c3b40f164046aa9be0",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 526,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "create",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "bd2f37740ec8ebb08b88737a202745a3030a9d826493f34719a6d79e0faba854",
+  "recorded_at": "2026-12-10T21:09:00-05:00",
+  "reference": null,
+  "refers_to": {
+    "relation": "follows",
+    "seq": 423,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 425,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "Coeternal-LLC/law-dsl",
+  "time": "2026-12-10T21:06:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "GitHub web",
+  "writer": "operator/rachel"
+}

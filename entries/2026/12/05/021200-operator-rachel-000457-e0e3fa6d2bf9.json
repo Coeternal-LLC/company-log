@@ -1,0 +1,36 @@
+{
+  "action": "Corrects 222: Coinbase sent 0.00345714 ETH via Base to the owner wallet 0x3C001df9765d2B8e7a99053D11141b4207101c32 at 21:12, not to the production anchor account; the chain watcher shows nothing arriving at the anchor account 0x72E5172b1715aF8C4760606428D68052a37F5CB6, which appears unfunded.",
+  "agent": null,
+  "amount": "0.00345714 ETH",
+  "basis": "observed",
+  "entry_sha256": "e0e3fa6d2bf9f1453b74a867e33da6e1cfbfafe64a2030eb4f294290f764cded",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 568,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "transfer",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "d68ef266398d424cfa4d5263d30e8999e7e0048d162e3d043f376ed72e996f77",
+  "recorded_at": "2026-12-11T00:39:00-05:00",
+  "reference": "Coinbase transaction 2411192e-dccc-4858-a439-55aabc53bc02",
+  "refers_to": {
+    "relation": "corrects",
+    "seq": 215,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 457,
+  "signatures": [],
+  "source": "email (Coinbase); chain watcher",
+  "source_id": null,
+  "system": "owner wallet",
+  "time": "2026-12-04T21:12:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "Coinbase",
+  "writer": "operator/rachel"
+}

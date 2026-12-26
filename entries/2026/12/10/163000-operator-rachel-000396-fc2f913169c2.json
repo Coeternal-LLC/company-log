@@ -1,0 +1,36 @@
+{
+  "action": "Accepted Meow's onboarding agreements for Word (Meow terms and privacy, Grasshopper terms and deposit placement, Lead Bank card and privacy, Stripe connected and issuing accountholder, Patriot Act); Meow shows consent complete.",
+  "agent": null,
+  "amount": null,
+  "basis": "reported",
+  "entry_sha256": "fc2f913169c29508be555877f73924496ffa0f087526fb1de555b3bb397dc46e",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 462,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "sign",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "39a66486a1fb30c0294e1dc4712f19de88bd7da714ee0c7b7a11aeaa5ecbf788",
+  "recorded_at": "2026-12-10T11:34:26-05:00",
+  "reference": null,
+  "refers_to": {
+    "relation": "follows",
+    "seq": 392,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 396,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "Meow",
+  "time": "2026-12-10T11:30:00-05:00",
+  "time_quality": "estimated",
+  "type": "operator report",
+  "via": "Meow web",
+  "writer": "operator/rachel"
+}

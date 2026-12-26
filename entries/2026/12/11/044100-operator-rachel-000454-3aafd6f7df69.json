@@ -1,0 +1,37 @@
+{
+  "action": "Changed the coeternal.llc draft's Access policy to allow only coeternal.word@proton.me by one-time PIN, replacing Rachel's address.",
+  "agent": "Claude Code (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "3aafd6f7df695486b5175de4e8279726285c24fcc8e9708df4da64c053888003",
+  "evidence": null,
+  "imported": {
+    "edited": true,
+    "from": "operator-sheet",
+    "original_seq": 562,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "configure",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "206bec5dcf7b6d0e770c87e04065d258b1db28dd84dcca6f383df46f2573b08a",
+  "recorded_at": "2026-12-10T23:42:00-05:00",
+  "reference": "Access app b002f7ae-35a2-4cb5-9cf4-27c5dae9a6b5",
+  "refers_to": {
+    "relation": "corrects",
+    "seq": 452,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 454,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "Cloudflare Coeternal Sites",
+  "time": "2026-12-10T23:41:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "Cloudflare API",
+  "writer": "operator/rachel"
+}

@@ -1,0 +1,36 @@
+{
+  "action": "Backfill: emailed Increase support a follow-up on the trust account: settlor changed to Coeternal Spirit LLC, trustee an individual (Word's manager); asked whether an LLC grantor can be onboarded for a revocable trust, or else an irrevocable trust with its own EIN.",
+  "agent": null,
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "0bcd32834e858acaa4999fadcf0d8f6cf3391d264da650313c69ef5e2e34357f",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 535,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "share",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "1ec01398cdcb38243fa99ab6786300efc4ed80fb711d64959151ca8c499967b7",
+  "recorded_at": "2026-12-10T21:26:00-05:00",
+  "reference": null,
+  "refers_to": {
+    "relation": "follows",
+    "seq": 202,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 434,
+  "signatures": [],
+  "source": "email (Proton, Sent)",
+  "source_id": null,
+  "system": "Increase",
+  "time": "2026-12-06T12:01:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "Proton Mail (coeternal.word@proton.me)",
+  "writer": "operator/rachel"
+}

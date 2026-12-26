@@ -1,0 +1,36 @@
+{
+  "action": "merged director-office PR #19; deploys production",
+  "agent": "Claude Code (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "47d1a54f70e8bf2b08273f873ec9c572d594997b37ae06208fbc0f0a165a42e9",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 381,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "approve",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "64dcedb17c6828b9706ed6a75c890cdc1b7b00ac71454594a15ac2b5a105edb4",
+  "recorded_at": "2026-12-06T16:55:00-05:00",
+  "reference": "PR #19",
+  "refers_to": {
+    "relation": "follows",
+    "seq": 370,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 371,
+  "signatures": [],
+  "source": "GitHub",
+  "source_id": "70fa7d1",
+  "system": "Coeternal-LLC/director-office",
+  "time": "2026-12-06T16:51:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "GitHub API",
+  "writer": "operator/rachel"
+}

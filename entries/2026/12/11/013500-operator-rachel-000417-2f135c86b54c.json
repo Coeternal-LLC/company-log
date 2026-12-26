@@ -1,0 +1,36 @@
+{
+  "action": "Clarifies row 515: the sending wallet 0x3C001df9765d2B8e7a99053D11141b4207101c32 is a Coeternal company wallet, not Rachel's personal wallet, so the company paid for coeternal.llc.",
+  "agent": null,
+  "amount": null,
+  "basis": "reported",
+  "entry_sha256": "2f135c86b54cc8dd3206adce052f4d7ba8825479e9bf60b09e84de877963783b",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 517,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "update",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "085355657c8735e3b9b7f1cfc67a1220f1decd6d1d7454894c77f78862bfff4d",
+  "recorded_at": "2026-12-10T20:38:00-05:00",
+  "reference": "0x35904dc9887eb6b19664910a84f476326e67090ed2659a307d1953a90d60389a",
+  "refers_to": {
+    "relation": "follows",
+    "seq": 415,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 417,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "NameSilo",
+  "time": "2026-12-10T20:35:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "Claude chat",
+  "writer": "operator/rachel"
+}

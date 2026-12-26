@@ -1,0 +1,36 @@
+{
+  "action": "Uploaded the signed Coeternal Word LLC Agreement (e-signed 2026-12-04) to Word's Meow application as its operating agreement.",
+  "agent": "Claude Code (claude-opus-5-5)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "d7517a781905ab32c336397e162a99fa1282c509705e1397b2bcc53e266cb65b",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 464,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "create",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "d06c23890c5353796e08fb4e419073f0e78f107530b753f561d4cb8be1edb61d",
+  "recorded_at": "2026-12-10T11:34:26-05:00",
+  "reference": null,
+  "refers_to": {
+    "relation": "follows",
+    "seq": 392,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 398,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "Meow",
+  "time": "2026-12-10T11:33:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "Meow CLI",
+  "writer": "operator/rachel"
+}

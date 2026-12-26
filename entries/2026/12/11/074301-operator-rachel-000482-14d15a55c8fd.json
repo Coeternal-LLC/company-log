@@ -1,0 +1,36 @@
+{
+  "action": "The ship workflow deployed production from 2384baa: the rebuilt image matched the pin (sha256:5af3aef7...c284), the compose hash was registered on the app contract and the CVM updated; the health check passed with version 9f49d9d (PR #30).",
+  "agent": "coeternal-ship (GitHub Actions)",
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "14d15a55c8fd5a76f8d39868da9b768201ccfafc813d2508e97c8d5474db1d26",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 596,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "deploy",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "987df05c6a36007e4b905d9f0baa68d4605965e86f47de793c761cbbc9382ec4",
+  "recorded_at": "2026-12-11T02:51:00-05:00",
+  "reference": "run 48735018944; sha256:5af3aef74c2a28aaba439e0fa5fb1a919f942d911f0ec958a97d53c49db5c284",
+  "refers_to": {
+    "relation": "completes",
+    "seq": 476,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 482,
+  "signatures": [],
+  "source": "GitHub Actions",
+  "source_id": null,
+  "system": "director-office production CVM",
+  "time": "2026-12-11T02:43:01-05:00",
+  "time_quality": "exact",
+  "type": "operator report",
+  "via": "GitHub Actions",
+  "writer": "operator/rachel"
+}

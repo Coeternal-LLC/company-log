@@ -1,0 +1,36 @@
+{
+  "action": "Decided the office creates its own GitHub App through GitHub's manifest flow, trading the one-time code for the private key itself and sealing it in the TEE, so that no person ever holds the key and the office's log can show it; replaces loading a downloaded key into Phala.",
+  "agent": null,
+  "amount": null,
+  "basis": "reported",
+  "entry_sha256": "7d686ddd0531f24bc38091102fe9bf4ed39fbc1bc1243c0a4f6787bda55e4160",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 598,
+    "original_sha256": null
+  },
+  "kind": "decision",
+  "operation": "decide",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "efe848b6d0716680187060a591833915fd43ed4573500b70f0a56ae49bd0d5c7",
+  "recorded_at": "2026-12-11T03:20:00-05:00",
+  "reference": "director-office PR #34",
+  "refers_to": {
+    "relation": "supersedes",
+    "seq": 478,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 484,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "company design",
+  "time": "2026-12-11T02:49:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "Claude chat",
+  "writer": "operator/rachel"
+}

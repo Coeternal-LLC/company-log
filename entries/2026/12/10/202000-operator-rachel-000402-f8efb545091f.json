@@ -1,0 +1,36 @@
+{
+  "action": "Created Coeternal Word LLC's Stripe account and sandbox, describing the business as an apparel store selling merchandise to US based customers.",
+  "agent": null,
+  "amount": null,
+  "basis": "reported",
+  "entry_sha256": "f8efb545091f1160c16d6982ddadddc40bc0112a9919b81845895fb173a147da",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 472,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "create",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "26af0e7ab12f7ad05de734872e2b965625177d0a7c5ecbb8e7d4b6a679998ad6",
+  "recorded_at": "2026-12-10T15:48:00-05:00",
+  "reference": "acct_1UkyMqHXFDfJj9Fp",
+  "refers_to": {
+    "relation": "follows",
+    "seq": 400,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 402,
+  "signatures": [],
+  "source": "conversation",
+  "source_id": null,
+  "system": "Stripe (Coeternal Word)",
+  "time": "2026-12-10T15:20:00-05:00",
+  "time_quality": "estimated",
+  "type": "operator report",
+  "via": "Stripe dashboard",
+  "writer": "operator/rachel"
+}

@@ -1,0 +1,32 @@
+{
+  "action": "Restates the director-office part of 497, whose System, Via, Outcome details and Basis were left empty: merged director-office PR #29 (record-op: certificate-gated sign-source and attest-instrument; verify -certificates) into main as 1f4f948; this started the production ship run 48657698783.",
+  "agent": null,
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "79e474310d71c1f59dda2664c5e883b806fd96b957a65ebbfebd7410a13fa1cb",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 642,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "approve",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "ed1ac15b740b1b3134b44612befb23ccfb89dad93634d13ab223e0dad111f3d5",
+  "recorded_at": "2026-12-26T14:52:00-05:00",
+  "reference": "PR #29; 1f4f948",
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 520,
+  "signatures": [],
+  "source": "GitHub",
+  "source_id": "1f4f9481febaeecc48c0a15dfef10e4a1162c23d",
+  "system": "Coeternal-LLC/director-office",
+  "time": "2026-12-10T17:00:38-05:00",
+  "time_quality": "exact",
+  "type": "operator report",
+  "via": "GitHub",
+  "writer": "operator/rachel"
+}

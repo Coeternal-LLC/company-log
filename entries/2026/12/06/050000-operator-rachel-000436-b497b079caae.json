@@ -1,0 +1,32 @@
+{
+  "action": "Backfill: decided Coeternal Word approves code alone, for now.",
+  "agent": null,
+  "amount": null,
+  "basis": "reported",
+  "entry_sha256": "b497b079caae1f1f2bda6a1493656227611ad63cdd9e5c05c96a9fa913e3de9c",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 537,
+    "original_sha256": null
+  },
+  "kind": "decision",
+  "operation": "decide",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "331fcbb89225da3824eb33098c78b04d5865b33e7498f99451a9bf2a38f67c63",
+  "recorded_at": "2026-12-10T21:26:00-05:00",
+  "reference": null,
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 436,
+  "signatures": [],
+  "source": "conversation; project memory",
+  "source_id": null,
+  "system": "company design",
+  "time": "2026-12-06T00:00:00-05:00",
+  "time_quality": "estimated",
+  "type": "operator report",
+  "via": "Claude chat",
+  "writer": "operator/rachel"
+}

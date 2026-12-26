@@ -1,0 +1,32 @@
+{
+  "action": "Backfill: sent 10 USDC from Coinbase to the owner wallet 0x3C001df9765d2B8e7a99053D11141b4207101c32 on Base.",
+  "agent": null,
+  "amount": "10",
+  "basis": "observed",
+  "entry_sha256": "e240346a56862e24be1f365975a9e2f7a245f07c6ea92b59846dd1c08a665e9d",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 553,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "transfer",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "51bb71d3fd4482580ced493014cf8139806f6291efc6586462e8d4e1ac2652c9",
+  "recorded_at": "2026-12-10T21:26:00-05:00",
+  "reference": "chain event 99",
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 448,
+  "signatures": [],
+  "source": "email (Coinbase); chain watcher",
+  "source_id": null,
+  "system": "owner wallet",
+  "time": "2026-12-10T19:55:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "Coinbase",
+  "writer": "operator/rachel"
+}

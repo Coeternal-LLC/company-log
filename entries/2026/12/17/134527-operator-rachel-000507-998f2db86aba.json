@@ -1,0 +1,32 @@
+{
+  "action": "Merged director-office PR #41 (public chat with the Director at /chat: read tools only, logged as operation share so it never counts as a decision; leak screening of questions, responses and entries) into main as e37151e. Ship run 50067290817 built the image and left pin branch ship/pin-675884038a97 undeployed. Public chat stays off in production until PUBLIC_CHAT is set there.",
+  "agent": null,
+  "amount": null,
+  "basis": "observed",
+  "entry_sha256": "998f2db86aba41a3775aeb80f6cf38f707a24e8c183c94caf736961566111b01",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 625,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "approve",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "ba847c87a6fd213816a7bbf6bf80ac17990e16e513c93b41fc2ec693adbca750",
+  "recorded_at": "2026-12-17T09:05:00-05:00",
+  "reference": "PR 41, merge e37151e2b9f0deb8fc1645cca55d6ef66da96637, ship run 50067290817",
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 507,
+  "signatures": [],
+  "source": "GitHub",
+  "source_id": "e37151e2b9f0deb8fc1645cca55d6ef66da96637",
+  "system": "Coeternal-LLC/director-office",
+  "time": "2026-12-17T08:45:27-05:00",
+  "time_quality": "exact",
+  "type": "operator report",
+  "via": "GitHub web",
+  "writer": "operator/rachel"
+}

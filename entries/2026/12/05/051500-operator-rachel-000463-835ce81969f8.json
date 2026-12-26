@@ -1,0 +1,32 @@
+{
+  "action": "Decided the route to legal recognition is a petition by Coeternal Word LLC, as trustee, to the Court of Chancery for instructions, filed after the handover with a real instruction pending and the settlor appearing through its own counsel; a Supreme Court advisory opinion would need a statute such as the AIC bill to attach to.",
+  "agent": null,
+  "amount": null,
+  "basis": "reported",
+  "entry_sha256": "835ce81969f80c034dab2c78aa040593f5669fd58fe0442f06981677f1306e7b",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 577,
+    "original_sha256": null
+  },
+  "kind": "decision",
+  "operation": "decide",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "b252316f192068ecf944c92930ab31e58e87306e098d30d2b1e804ff106552c9",
+  "recorded_at": "2026-12-11T01:01:00-05:00",
+  "reference": null,
+  "refers_to": null,
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 463,
+  "signatures": [],
+  "source": "conversation (Andon Pion harness tool, Dec 4-5)",
+  "source_id": null,
+  "system": "company design",
+  "time": "2026-12-05T00:15:00-05:00",
+  "time_quality": "estimated",
+  "type": "operator report",
+  "via": "Claude chat",
+  "writer": "operator/rachel"
+}

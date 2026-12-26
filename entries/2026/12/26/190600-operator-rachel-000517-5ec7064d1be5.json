@@ -1,0 +1,39 @@
+{
+  "action": "Started the stopped production office CVM director-office; it booted at 14:06:42 on the same version (ebf9d249) and compose hash (0x1995a2e2) as before the Dec 19 stop, and its log continued from entry 333 to 334 and verifies with signatures. Workspace balance reported as 102.40 USD.",
+  "agent": null,
+  "amount": null,
+  "basis": "observed",
+  "entity": [
+    "spirit"
+  ],
+  "entry_sha256": "5ec7064d1be5bddd17dd78ecdb014a68cf0d6f446d2fac9bbd65074b868d4653",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 639,
+    "original_sha256": null
+  },
+  "kind": "action",
+  "operation": "run",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "534df3f94823b66585294998117165329d8e3a897b091bd13be7c9cb000038e4",
+  "recorded_at": "2026-12-26T14:09:00-05:00",
+  "reference": "company log seq 334; CVM 065c070e-433e-4384-8ec5-c8965526d162",
+  "refers_to": {
+    "relation": "follows",
+    "seq": 512,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 517,
+  "signatures": [],
+  "source": "company log; conversation",
+  "source_id": null,
+  "system": "director-office production CVM",
+  "time": "2026-12-26T14:06:00-05:00",
+  "time_quality": "minute",
+  "type": "operator report",
+  "via": "Phala dashboard",
+  "writer": "operator/rachel"
+}

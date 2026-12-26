@@ -1,0 +1,36 @@
+{
+  "action": "Backfill: decided only what strictly must be delegated to Coeternal Word is delegated; the Director appoints the successor manager; the USD trust's trustee is Word's manager (superseded by 499).",
+  "agent": null,
+  "amount": null,
+  "basis": "reported",
+  "entry_sha256": "331fcbb89225da3824eb33098c78b04d5865b33e7498f99451a9bf2a38f67c63",
+  "evidence": null,
+  "imported": {
+    "from": "operator-sheet",
+    "original_seq": 536,
+    "original_sha256": null
+  },
+  "kind": "decision",
+  "operation": "decide",
+  "operator": "rachel",
+  "outcome": "success",
+  "prev_entry_sha256": "0bcd32834e858acaa4999fadcf0d8f6cf3391d264da650313c69ef5e2e34357f",
+  "recorded_at": "2026-12-10T21:26:00-05:00",
+  "reference": null,
+  "refers_to": {
+    "relation": "follows",
+    "seq": 433,
+    "writer": "operator/rachel"
+  },
+  "schema": "coeternal.operator.entry/v2",
+  "seq": 435,
+  "signatures": [],
+  "source": "conversation; project memory",
+  "source_id": null,
+  "system": "company design",
+  "time": "2026-12-06T00:00:00-05:00",
+  "time_quality": "estimated",
+  "type": "operator report",
+  "via": "Claude chat",
+  "writer": "operator/rachel"
+}
